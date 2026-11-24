@@ -44,6 +44,10 @@ a { color: var(--gold); }
 .soon span { background: rgba(6, 11, 9, .82); color: var(--dim); border: 1px solid var(--edge); }
 .soon img { opacity: .55; }
 .result { min-width: 0; display: grid; gap: 12px; }
+.held { display: none !important; }
+.hold { min-width: 0; display: grid; gap: 12px; align-content: start; }
+.hold h3 { margin: 0; font: 800 25px/1.05 var(--display); letter-spacing: .02em; text-transform: uppercase; color: var(--dim); }
+.hold p { margin: 0; font: 400 14px/1.5 var(--text); color: var(--dim); }
 .result h3, .class h3 { margin: 0; font: 800 25px/1.05 var(--display); letter-spacing: .02em; text-transform: uppercase; text-wrap: balance; }
 .class h3 small { font: 600 13px/1 var(--text); letter-spacing: .12em; color: var(--dim); margin-left: 8px; }
 .tablewrap { overflow-x: auto; }
@@ -273,7 +277,7 @@ td.model { color: var(--dim); }
       <p>Turn a written order note into exact JSON.</p>
     </header>
     <div class="reel">
-      <div class="screen"><div class="soon" data-video="hcXRpyn9olI" data-at="2026-11-21T04:00:00.000Z" data-title="The Order Book Chase"><img src="posters/json.jpg" alt="" loading="lazy" width="960" height="540"><span>Out Friday 20 November at 10 p.m.</span></div></div>
+      <div class="screen"><a class="play" href="https://www.youtube.com/watch?v=hcXRpyn9olI" data-video="hcXRpyn9olI" aria-label="Watch The Order Book Chase"><img src="posters/json.jpg" alt="" loading="lazy" width="960" height="540"><span class="go">Watch the race</span></a></div>
       <div class="result">
         <h3>Dead heat: Splendid Pascal and Unusual Cello</h3>
         <div class="tablewrap"><table>
@@ -334,7 +338,7 @@ td.model { color: var(--dim); }
       <p>Turn a written order note into exact JSON.</p>
     </header>
     <div class="reel">
-      <div class="screen"><div class="soon" data-video="K-P-CMqt3fo" data-at="2026-11-22T04:00:00.000Z" data-title="The Order Book Gold Cup"><img src="posters/goldcup.jpg" alt="" loading="lazy" width="960" height="540"><span>Out Saturday 21 November at 10 p.m.</span></div></div>
+      <div class="screen"><a class="play" href="https://www.youtube.com/watch?v=K-P-CMqt3fo" data-video="K-P-CMqt3fo" aria-label="Watch The Order Book Gold Cup"><img src="posters/goldcup.jpg" alt="" loading="lazy" width="960" height="540"><span class="go">Watch the race</span></a></div>
       <div class="result">
         <h3>Fourteen Lines wins</h3>
         <div class="tablewrap"><table>
@@ -383,7 +387,7 @@ td.model { color: var(--dim); }
       <p>Trace a short Python program and give what it prints.</p>
     </header>
     <div class="reel">
-      <div class="screen"><div class="soon" data-video="dopdNaIam9I" data-at="2026-11-23T04:00:00.000Z" data-title="The Stack Trace Chase"><img src="posters/code.jpg" alt="" loading="lazy" width="960" height="540"><span>Out Sunday 22 November at 10 p.m.</span></div></div>
+      <div class="screen"><a class="play" href="https://www.youtube.com/watch?v=dopdNaIam9I" data-video="dopdNaIam9I" aria-label="Watch The Stack Trace Chase"><img src="posters/code.jpg" alt="" loading="lazy" width="960" height="540"><span class="go">Watch the race</span></a></div>
       <div class="result">
         <h3>Curly Bracket wins</h3>
         <div class="tablewrap"><table>
@@ -444,7 +448,7 @@ td.model { color: var(--dim); }
       <p>Write a Python function that passes hidden tests.</p>
     </header>
     <div class="reel">
-      <div class="screen"><div class="soon" data-video="1b7697Vxmmw" data-at="2026-11-24T04:00:00.000Z" data-title="The Patchwork Handicap"><img src="posters/codewrite.jpg" alt="" loading="lazy" width="960" height="540"><span>Out Monday 23 November at 10 p.m.</span></div></div>
+      <div class="screen"><a class="play" href="https://www.youtube.com/watch?v=1b7697Vxmmw" data-video="1b7697Vxmmw" aria-label="Watch The Patchwork Handicap"><img src="posters/codewrite.jpg" alt="" loading="lazy" width="960" height="540"><span class="go">Watch the race</span></a></div>
       <div class="result">
         <h3>Curly Bracket wins</h3>
         <div class="tablewrap"><table>
@@ -506,7 +510,8 @@ td.model { color: var(--dim); }
     </header>
     <div class="reel">
       <div class="screen"><div class="soon" data-video="GPRbR2E8-Eg" data-at="2026-11-25T04:00:00.000Z" data-title="The Archive Stakes"><img src="posters/retrieval2.jpg" alt="" loading="lazy" width="960" height="540"><span>Out Tuesday 24 November at 10 p.m.</span></div></div>
-      <div class="result">
+      <div class="hold" data-at="2026-11-25T04:00:00.000Z"><h3>Result after the film</h3><p>The result, the runners' times and the race's record go up here when the film goes out, Tuesday 24 November at 10 p.m. Central.</p></div>
+      <div class="result held" data-at="2026-11-25T04:00:00.000Z">
         <h3>Dead heat: Splendid Pascal and Unusual Cello</h3>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
@@ -567,7 +572,8 @@ td.model { color: var(--dim); }
     </header>
     <div class="reel">
       <div class="screen"><div class="soon" data-video="Xep0l66cCvY" data-at="2026-11-26T04:00:00.000Z" data-title="The Bracket Chase"><img src="posters/json3.jpg" alt="" loading="lazy" width="960" height="540"><span>Out Wednesday 25 November at 10 p.m.</span></div></div>
-      <div class="result">
+      <div class="hold" data-at="2026-11-26T04:00:00.000Z"><h3>Result after the film</h3><p>The result, the runners' times and the race's record go up here when the film goes out, Wednesday 25 November at 10 p.m. Central.</p></div>
+      <div class="result held" data-at="2026-11-26T04:00:00.000Z">
         <h3>Dead heat: Splendid Pascal and Unusual Cello</h3>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
@@ -628,7 +634,8 @@ td.model { color: var(--dim); }
     </header>
     <div class="reel">
       <div class="screen"><div class="soon" data-video="IciH7bgChDs" data-at="2026-11-27T04:00:00.000Z" data-title="The Long Table Stakes"><img src="posters/readingcup.jpg" alt="" loading="lazy" width="960" height="540"><span>Out Thursday 26 November at 10 p.m.</span></div></div>
-      <div class="result">
+      <div class="hold" data-at="2026-11-27T04:00:00.000Z"><h3>Result after the film</h3><p>The result, the runners' times and the race's record go up here when the film goes out, Thursday 26 November at 10 p.m. Central.</p></div>
+      <div class="result held" data-at="2026-11-27T04:00:00.000Z">
         <h3>Quick Couplet wins</h3>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
@@ -677,7 +684,8 @@ td.model { color: var(--dim); }
     </header>
     <div class="reel">
       <div class="screen"><div class="soon" data-video="vmMRvgh90BE" data-at="2026-11-28T04:00:00.000Z" data-title="The Grand National Trial"><img src="posters/gntrial.jpg" alt="" loading="lazy" width="960" height="540"><span>Out Friday 27 November at 10 p.m.</span></div></div>
-      <div class="result">
+      <div class="hold" data-at="2026-11-28T04:00:00.000Z"><h3>Result after the film</h3><p>The result, the runners' times and the race's record go up here when the film goes out, Friday 27 November at 10 p.m. Central.</p></div>
+      <div class="result held" data-at="2026-11-28T04:00:00.000Z">
         <h3>Masterwork wins</h3>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
@@ -738,7 +746,8 @@ td.model { color: var(--dim); }
     </header>
     <div class="reel">
       <div class="screen"><div class="soon" data-video="LcgFKN70O3M" data-at="2026-11-29T04:00:00.000Z" data-title="The Centenary Chase"><img src="posters/centenary.jpg" alt="" loading="lazy" width="960" height="540"><span>Out Saturday 28 November at 10 p.m.</span></div></div>
-      <div class="result">
+      <div class="hold" data-at="2026-11-29T04:00:00.000Z"><h3>Result after the film</h3><p>The result, the runners' times and the race's record go up here when the film goes out, Saturday 28 November at 10 p.m. Central.</p></div>
+      <div class="result held" data-at="2026-11-29T04:00:00.000Z">
         <h3>First Draft wins</h3>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
@@ -795,7 +804,83 @@ td.model { color: var(--dim); }
     <h2>The runners</h2>
     <p>Every runner is a real AI model under a racing name. The breed is the model family and the stable is the company that made it. The small models race each other; the top class is run apart.</p>
     <div class="classes">
-    <div class="class">
+    <div class="class" data-class="local">
+      <h3>Small models <small>after 6 races</small></h3>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Runner</th><th>Breed</th><th>Stable</th><th>The model</th><th class="n">Runs</th><th class="n">Wins</th><th class="n">2nd</th><th class="n">3rd</th><th class="n">Fences clear</th></tr></thead>
+        <tbody>
+        <tr class="lead">
+          <td><span class="no" style="background:#e02f3f;color:#ffffff">&nbsp;</span>Splendid Pascal</td>
+          <td>Gemma</td><td>Google</td><td class="model">Gemma 2 2B</td>
+          <td class="n">6</td><td class="n">2</td><td class="n">2</td><td class="n">1</td><td class="n">51 of 72</td>
+        </tr>
+        <tr>
+          <td><span class="no" style="background:#8a3ffc;color:#ffffff">&nbsp;</span>Curly Bracket</td>
+          <td>Qwen</td><td>Alibaba</td><td class="model">Qwen 2.5 Coder 1.5B</td>
+          <td class="n">6</td><td class="n">2</td><td class="n">1</td><td class="n">0</td><td class="n">43 of 72</td>
+        </tr>
+        <tr>
+          <td><span class="no" style="background:#ff7a1a;color:#ffffff">&nbsp;</span>Unusual Cello</td>
+          <td>Gemma</td><td>Google</td><td class="model">Gemma 2 2B Q5</td>
+          <td class="n">6</td><td class="n">2</td><td class="n">0</td><td class="n">0</td><td class="n">47 of 71</td>
+        </tr>
+        <tr>
+          <td><span class="no" style="background:#ffd21f;color:#141414">&nbsp;</span>Tiny Thunder</td>
+          <td>Llama</td><td>Meta</td><td class="model">Llama 3.2 1B</td>
+          <td class="n">6</td><td class="n">1</td><td class="n">1</td><td class="n">0</td><td class="n">35 of 61</td>
+        </tr>
+        <tr>
+          <td><span class="no" style="background:#35c3f3;color:#141414">&nbsp;</span>Thousand Questions</td>
+          <td>Qwen</td><td>Alibaba</td><td class="model">Qwen 2.5 1.5B</td>
+          <td class="n">6</td><td class="n">1</td><td class="n">0</td><td class="n">1</td><td class="n">41 of 63</td>
+        </tr>
+        <tr>
+          <td><span class="no" style="background:#ff5fa8;color:#ffffff">&nbsp;</span>Quiet Whirlwind</td>
+          <td>Gemma</td><td>Vikhr</td><td class="model">Vikhr Gemma 2B</td>
+          <td class="n">6</td><td class="n">0</td><td class="n">0</td><td class="n">3</td><td class="n">45 of 67</td>
+        </tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div class="class held" data-class="local" data-at="2026-11-25T04:00:00.000Z">
+      <h3>Small models <small>after 7 races</small></h3>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Runner</th><th>Breed</th><th>Stable</th><th>The model</th><th class="n">Runs</th><th class="n">Wins</th><th class="n">2nd</th><th class="n">3rd</th><th class="n">Fences clear</th></tr></thead>
+        <tbody>
+        <tr class="lead">
+          <td><span class="no" style="background:#e02f3f;color:#ffffff">&nbsp;</span>Splendid Pascal</td>
+          <td>Gemma</td><td>Google</td><td class="model">Gemma 2 2B</td>
+          <td class="n">7</td><td class="n">3</td><td class="n">2</td><td class="n">1</td><td class="n">63 of 84</td>
+        </tr>
+        <tr>
+          <td><span class="no" style="background:#ff7a1a;color:#ffffff">&nbsp;</span>Unusual Cello</td>
+          <td>Gemma</td><td>Google</td><td class="model">Gemma 2 2B Q5</td>
+          <td class="n">7</td><td class="n">3</td><td class="n">0</td><td class="n">0</td><td class="n">59 of 83</td>
+        </tr>
+        <tr>
+          <td><span class="no" style="background:#8a3ffc;color:#ffffff">&nbsp;</span>Curly Bracket</td>
+          <td>Qwen</td><td>Alibaba</td><td class="model">Qwen 2.5 Coder 1.5B</td>
+          <td class="n">7</td><td class="n">2</td><td class="n">1</td><td class="n">0</td><td class="n">51 of 84</td>
+        </tr>
+        <tr>
+          <td><span class="no" style="background:#ffd21f;color:#141414">&nbsp;</span>Tiny Thunder</td>
+          <td>Llama</td><td>Meta</td><td class="model">Llama 3.2 1B</td>
+          <td class="n">7</td><td class="n">1</td><td class="n">1</td><td class="n">0</td><td class="n">45 of 73</td>
+        </tr>
+        <tr>
+          <td><span class="no" style="background:#35c3f3;color:#141414">&nbsp;</span>Thousand Questions</td>
+          <td>Qwen</td><td>Alibaba</td><td class="model">Qwen 2.5 1.5B</td>
+          <td class="n">7</td><td class="n">1</td><td class="n">0</td><td class="n">1</td><td class="n">52 of 75</td>
+        </tr>
+        <tr>
+          <td><span class="no" style="background:#ff5fa8;color:#ffffff">&nbsp;</span>Quiet Whirlwind</td>
+          <td>Gemma</td><td>Vikhr</td><td class="model">Vikhr Gemma 2B</td>
+          <td class="n">7</td><td class="n">0</td><td class="n">0</td><td class="n">4</td><td class="n">57 of 79</td>
+        </tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div class="class held" data-class="local" data-at="2026-11-26T04:00:00.000Z">
       <h3>Small models <small>after 8 races</small></h3>
       <div class="tablewrap"><table>
         <thead><tr><th>Runner</th><th>Breed</th><th>Stable</th><th>The model</th><th class="n">Runs</th><th class="n">Wins</th><th class="n">2nd</th><th class="n">3rd</th><th class="n">Fences clear</th></tr></thead>
@@ -833,7 +918,73 @@ td.model { color: var(--dim); }
         </tbody>
       </table></div>
     </div>
-    <div class="class">
+    <div class="class" data-class="feature">
+      <h3>Top class <small>after 2 races</small></h3>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Runner</th><th>Breed</th><th>Stable</th><th>The model</th><th class="n">Runs</th><th class="n">Wins</th><th class="n">2nd</th><th class="n">3rd</th><th class="n">Fences clear</th></tr></thead>
+        <tbody>
+        <tr class="lead">
+          <td><span class="no" style="background:#e02f3f;color:#ffffff">&nbsp;</span>Fourteen Lines</td>
+          <td>Sonnet</td><td>Anthropic</td><td class="model">Claude Sonnet 5.5</td>
+          <td class="n">2</td><td class="n">1</td><td class="n">1</td><td class="n">0</td><td class="n">24 of 24</td>
+        </tr>
+        <tr class="lead">
+          <td><span class="no" style="background:#ffd21f;color:#141414">&nbsp;</span>Quick Couplet</td>
+          <td>Sonnet</td><td>Anthropic</td><td class="model">Claude Sonnet 5.5, low effort</td>
+          <td class="n">2</td><td class="n">1</td><td class="n">1</td><td class="n">0</td><td class="n">22 of 24</td>
+        </tr>
+        <tr>
+          <td><span class="no" style="background:#35c3f3;color:#141414">&nbsp;</span>Still Pond</td>
+          <td>Haiku</td><td>Anthropic</td><td class="model">Claude Haiku 5.5</td>
+          <td class="n">2</td><td class="n">0</td><td class="n">0</td><td class="n">1</td><td class="n">20 of 24</td>
+        </tr>
+        <tr>
+          <td><span class="no" style="background:#8a3ffc;color:#ffffff">&nbsp;</span>Hasty Frog</td>
+          <td>Haiku</td><td>Anthropic</td><td class="model">Claude Haiku 5.5, low effort</td>
+          <td class="n">2</td><td class="n">0</td><td class="n">0</td><td class="n">1</td><td class="n">17 of 24</td>
+        </tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div class="class held" data-class="feature" data-at="2026-11-28T04:00:00.000Z">
+      <h3>Top class <small>after 3 races</small></h3>
+      <div class="tablewrap"><table>
+        <thead><tr><th>Runner</th><th>Breed</th><th>Stable</th><th>The model</th><th class="n">Runs</th><th class="n">Wins</th><th class="n">2nd</th><th class="n">3rd</th><th class="n">Fences clear</th></tr></thead>
+        <tbody>
+        <tr class="lead">
+          <td><span class="no" style="background:#e02f3f;color:#ffffff">&nbsp;</span>Fourteen Lines</td>
+          <td>Sonnet</td><td>Anthropic</td><td class="model">Claude Sonnet 5.5</td>
+          <td class="n">3</td><td class="n">1</td><td class="n">2</td><td class="n">0</td><td class="n">35 of 36</td>
+        </tr>
+        <tr>
+          <td><span class="no" style="background:#ffd21f;color:#141414">&nbsp;</span>Quick Couplet</td>
+          <td>Sonnet</td><td>Anthropic</td><td class="model">Claude Sonnet 5.5, low effort</td>
+          <td class="n">3</td><td class="n">1</td><td class="n">1</td><td class="n">1</td><td class="n">32 of 36</td>
+        </tr>
+        <tr>
+          <td><span class="no" style="background:#1d1d1f;color:#ffffff">&nbsp;</span>Masterwork</td>
+          <td>Opus</td><td>Anthropic</td><td class="model">Claude Opus 5.5</td>
+          <td class="n">1</td><td class="n">1</td><td class="n">0</td><td class="n">0</td><td class="n">12 of 12</td>
+        </tr>
+        <tr>
+          <td><span class="no" style="background:#8a3ffc;color:#ffffff">&nbsp;</span>Hasty Frog</td>
+          <td>Haiku</td><td>Anthropic</td><td class="model">Claude Haiku 5.5, low effort</td>
+          <td class="n">3</td><td class="n">0</td><td class="n">0</td><td class="n">1</td><td class="n">24 of 36</td>
+        </tr>
+        <tr>
+          <td><span class="no" style="background:#35c3f3;color:#141414">&nbsp;</span>Still Pond</td>
+          <td>Haiku</td><td>Anthropic</td><td class="model">Claude Haiku 5.5</td>
+          <td class="n">3</td><td class="n">0</td><td class="n">0</td><td class="n">1</td><td class="n">26 of 35</td>
+        </tr>
+        <tr>
+          <td><span class="no" style="background:#19b37d;color:#ffffff">&nbsp;</span>First Draft</td>
+          <td>Opus</td><td>Anthropic</td><td class="model">Claude Opus 5.5, low effort</td>
+          <td class="n">1</td><td class="n">0</td><td class="n">0</td><td class="n">0</td><td class="n">9 of 12</td>
+        </tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div class="class held" data-class="feature" data-at="2026-11-29T04:00:00.000Z">
       <h3>Top class <small>after 4 races</small></h3>
       <div class="tablewrap"><table>
         <thead><tr><th>Runner</th><th>Breed</th><th>Stable</th><th>The model</th><th class="n">Runs</th><th class="n">Wins</th><th class="n">2nd</th><th class="n">3rd</th><th class="n">Fences clear</th></tr></thead>
@@ -886,6 +1037,13 @@ td.model { color: var(--dim); }
   <p class="foot"><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
 </div>
 <script>
+// A race's result waits for its film: shown once the viewer's clock passes the film's time.
+document.querySelectorAll('.hold[data-at]').forEach(h => { if (Date.now() >= Date.parse(h.dataset.at)) h.remove(); });
+document.querySelectorAll('.result[data-at]').forEach(r => { if (Date.now() >= Date.parse(r.dataset.at)) r.classList.remove('held'); });
+// The standings: for each class, the latest whose race is out.
+const classes = {};
+document.querySelectorAll('.class[data-class]').forEach(c => { if (!c.dataset.at || Date.now() >= Date.parse(c.dataset.at)) classes[c.dataset.class] = c; });
+document.querySelectorAll('.class[data-class]').forEach(c => c.classList.toggle('held', classes[c.dataset.class] !== c));
 document.querySelectorAll('.soon[data-at]').forEach(s => {
   if (Date.now() < Date.parse(s.dataset.at)) return;
   const a = document.createElement('a');
