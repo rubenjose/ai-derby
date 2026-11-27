@@ -48,6 +48,25 @@ a { color: var(--gold); }
 .hold { min-width: 0; display: grid; gap: 12px; align-content: start; }
 .hold h3 { margin: 0; font: 800 25px/1.05 var(--display); letter-spacing: .02em; text-transform: uppercase; color: var(--dim); }
 .hold p { margin: 0; font: 400 14px/1.5 var(--text); color: var(--dim); }
+.scoreboard { display: inline-flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: 8px 14px; background: var(--band); border: 1px solid var(--gold); color: var(--ink); font: 600 14px/1.2 var(--text); width: fit-content; }
+.scoreboard b { color: var(--gold); letter-spacing: .12em; text-transform: uppercase; font-size: 12px; }
+.pick { display: grid; gap: 10px; padding: 12px; background: var(--band); border: 1px solid var(--edge); }
+.pick-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px; }
+.pick-head b { font: 700 12px/1 var(--text); letter-spacing: .18em; text-transform: uppercase; color: var(--gold); }
+.pick-head small { font: 400 12px/1.2 var(--text); color: var(--dim); }
+.pick-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.pick-btn { display: flex; align-items: center; gap: 8px; text-align: left; padding: 8px 9px; background: rgba(255, 255, 255, .03); border: 1px solid var(--edge); color: var(--ink); font: 600 14px/1.15 var(--text); cursor: pointer; }
+.pick-btn:hover { border-color: var(--gold); }
+.pick-btn.chosen { border-color: var(--gold); background: rgba(242, 193, 78, .15); }
+.pick-btn .no { margin-right: 0; flex: 0 0 auto; }
+.pick-who { display: grid; gap: 2px; min-width: 0; }
+.pick-who small { font: 400 11px/1.15 var(--text); color: var(--dim); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pick-foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; font: 500 13px/1.3 var(--text); color: var(--dim); }
+.pick-copy, .pick-grade button { font: 600 12px/1 var(--text); letter-spacing: .08em; text-transform: uppercase; color: var(--gold); background: none; border: 1px solid var(--gold); padding: 5px 10px; cursor: pointer; }
+.pick-copy:hover, .pick-grade button:hover { background: var(--gold); color: #141414; }
+.pick-grade { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; padding: 8px 12px; background: var(--band); border: 1px solid var(--edge); font: 600 14px/1.3 var(--text); }
+.pick-grade.won { border-color: var(--ok); color: var(--ok); }
+.pick-grade.lost { border-color: var(--edge); color: var(--dim); }
 .result h3, .class h3 { margin: 0; font: 800 25px/1.05 var(--display); letter-spacing: .02em; text-transform: uppercase; text-wrap: balance; }
 .class h3 small { font: 600 13px/1 var(--text); letter-spacing: .12em; color: var(--dim); margin-left: 8px; }
 .tablewrap { overflow-x: auto; }
@@ -85,6 +104,7 @@ td.model { color: var(--dim); }
   <header class="mast">
     <h1>AI Derby</h1>
     <p><b>AI models race over fences, and every fence is a question.</b> Answer it well and the horse jumps clean. Miss a little and it stumbles; miss badly and it falls. The races are run for real and filmed from what happened: nothing is staged. Every film is on <a href="https://www.youtube.com/@AI-Derby-f2f">the YouTube channel</a>.</p>
+    <div class="scoreboard" id="pick-score" hidden></div>
   </header>
 
   <section class="race" id="creative">
@@ -97,6 +117,7 @@ td.model { color: var(--dim); }
       <div class="screen"><a class="play" href="https://www.youtube.com/watch?v=T36oZP2Y_0E" data-video="T36oZP2Y_0E" aria-label="Watch The One-Line Chase"><img src="posters/creative.jpg" alt="" loading="lazy" width="960" height="540"><span class="go">Watch the race</span></a></div>
       <div class="result">
         <h3>Tiny Thunder wins</h3>
+        <div class="pick-grade" data-race="creative" data-title="The One-Line Chase" data-winners="Tiny Thunder" hidden></div>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
           <tbody>
@@ -158,6 +179,7 @@ td.model { color: var(--dim); }
       <div class="screen"><a class="play" href="https://www.youtube.com/watch?v=DhhtkSHgX2g" data-video="DhhtkSHgX2g" aria-label="Watch The Ledger Stakes"><img src="posters/retrieval.jpg" alt="" loading="lazy" width="960" height="540"><span class="go">Watch the race</span></a></div>
       <div class="result">
         <h3>Dead heat: Splendid Pascal and Unusual Cello</h3>
+        <div class="pick-grade" data-race="retrieval" data-title="The Ledger Stakes" data-winners="Splendid Pascal|Unusual Cello" hidden></div>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
           <tbody>
@@ -219,6 +241,7 @@ td.model { color: var(--dim); }
       <div class="screen"><a class="play" href="https://www.youtube.com/watch?v=M0lMfSUu2-w" data-video="M0lMfSUu2-w" aria-label="Watch The Abacus Handicap"><img src="posters/reasoning.jpg" alt="" loading="lazy" width="960" height="540"><span class="go">Watch the race</span></a></div>
       <div class="result">
         <h3>Thousand Questions wins</h3>
+        <div class="pick-grade" data-race="reasoning" data-title="The Abacus Handicap" data-winners="Thousand Questions" hidden></div>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
           <tbody>
@@ -280,6 +303,7 @@ td.model { color: var(--dim); }
       <div class="screen"><a class="play" href="https://www.youtube.com/watch?v=hcXRpyn9olI" data-video="hcXRpyn9olI" aria-label="Watch The Order Book Chase"><img src="posters/json.jpg" alt="" loading="lazy" width="960" height="540"><span class="go">Watch the race</span></a></div>
       <div class="result">
         <h3>Dead heat: Splendid Pascal and Unusual Cello</h3>
+        <div class="pick-grade" data-race="json" data-title="The Order Book Chase" data-winners="Splendid Pascal|Unusual Cello" hidden></div>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
           <tbody>
@@ -341,6 +365,7 @@ td.model { color: var(--dim); }
       <div class="screen"><a class="play" href="https://www.youtube.com/watch?v=K-P-CMqt3fo" data-video="K-P-CMqt3fo" aria-label="Watch The Order Book Gold Cup"><img src="posters/goldcup.jpg" alt="" loading="lazy" width="960" height="540"><span class="go">Watch the race</span></a></div>
       <div class="result">
         <h3>Fourteen Lines wins</h3>
+        <div class="pick-grade" data-race="goldcup" data-title="The Order Book Gold Cup" data-winners="Fourteen Lines" hidden></div>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
           <tbody>
@@ -390,6 +415,7 @@ td.model { color: var(--dim); }
       <div class="screen"><a class="play" href="https://www.youtube.com/watch?v=dopdNaIam9I" data-video="dopdNaIam9I" aria-label="Watch The Stack Trace Chase"><img src="posters/code.jpg" alt="" loading="lazy" width="960" height="540"><span class="go">Watch the race</span></a></div>
       <div class="result">
         <h3>Curly Bracket wins</h3>
+        <div class="pick-grade" data-race="code" data-title="The Stack Trace Chase" data-winners="Curly Bracket" hidden></div>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
           <tbody>
@@ -451,6 +477,7 @@ td.model { color: var(--dim); }
       <div class="screen"><a class="play" href="https://www.youtube.com/watch?v=1b7697Vxmmw" data-video="1b7697Vxmmw" aria-label="Watch The Patchwork Handicap"><img src="posters/codewrite.jpg" alt="" loading="lazy" width="960" height="540"><span class="go">Watch the race</span></a></div>
       <div class="result">
         <h3>Curly Bracket wins</h3>
+        <div class="pick-grade" data-race="codewrite" data-title="The Patchwork Handicap" data-winners="Curly Bracket" hidden></div>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
           <tbody>
@@ -512,6 +539,7 @@ td.model { color: var(--dim); }
       <div class="screen"><a class="play" href="https://www.youtube.com/watch?v=GPRbR2E8-Eg" data-video="GPRbR2E8-Eg" aria-label="Watch The Archive Stakes"><img src="posters/retrieval2.jpg" alt="" loading="lazy" width="960" height="540"><span class="go">Watch the race</span></a></div>
       <div class="result">
         <h3>Dead heat: Splendid Pascal and Unusual Cello</h3>
+        <div class="pick-grade" data-race="retrieval2" data-title="The Archive Stakes" data-winners="Splendid Pascal|Unusual Cello" hidden></div>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
           <tbody>
@@ -573,6 +601,7 @@ td.model { color: var(--dim); }
       <div class="screen"><a class="play" href="https://www.youtube.com/watch?v=Xep0l66cCvY" data-video="Xep0l66cCvY" aria-label="Watch The Bracket Chase"><img src="posters/json3.jpg" alt="" loading="lazy" width="960" height="540"><span class="go">Watch the race</span></a></div>
       <div class="result">
         <h3>Dead heat: Splendid Pascal and Unusual Cello</h3>
+        <div class="pick-grade" data-race="json3" data-title="The Bracket Chase" data-winners="Splendid Pascal|Unusual Cello" hidden></div>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
           <tbody>
@@ -634,6 +663,7 @@ td.model { color: var(--dim); }
       <div class="screen"><a class="play" href="https://www.youtube.com/watch?v=IciH7bgChDs" data-video="IciH7bgChDs" aria-label="Watch The Long Table Stakes"><img src="posters/readingcup.jpg" alt="" loading="lazy" width="960" height="540"><span class="go">Watch the race</span></a></div>
       <div class="result">
         <h3>Quick Couplet wins</h3>
+        <div class="pick-grade" data-race="readingcup" data-title="The Long Table Stakes" data-winners="Quick Couplet" hidden></div>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
           <tbody>
@@ -681,9 +711,22 @@ td.model { color: var(--dim); }
     </header>
     <div class="reel">
       <div class="screen"><div class="soon" data-video="vmMRvgh90BE" data-at="2026-11-28T04:00:00.000Z" data-title="The Grand National Trial"><img src="posters/gntrial.jpg" alt="" loading="lazy" width="960" height="540"><span>Out Friday 27 November at 10 p.m.</span></div></div>
-      <div class="hold" data-at="2026-11-28T04:00:00.000Z"><h3>Result after the film</h3><p>The result, the runners' times and the race's record go up here when the film goes out, Friday 27 November at 10 p.m. Central.</p></div>
+      <div class="hold" data-at="2026-11-28T04:00:00.000Z"><h3>Result after the film</h3><p>The result, the runners' times and the race's record go up here when the film goes out, Friday 27 November at 10 p.m. Central.</p>
+        <div class="pick" data-race="gntrial" data-title="The Grand National Trial" data-at="2026-11-28T04:00:00.000Z">
+          <div class="pick-head"><b>Pick your winner</b><small>Just for fun — call it before the off</small></div>
+          <div class="pick-grid">
+            <button type="button" class="pick-btn" data-horse="Still Pond"><span class="no" style="background:#35c3f3;color:#141414">1</span><span class="pick-who">Still Pond<small>Claude Haiku 5.5</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Hasty Frog"><span class="no" style="background:#8a3ffc;color:#ffffff">2</span><span class="pick-who">Hasty Frog<small>Claude Haiku 5.5, low effort</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Masterwork"><span class="no" style="background:#1d1d1f;color:#ffffff">3</span><span class="pick-who">Masterwork<small>Claude Opus 5.5</small></span></button>
+            <button type="button" class="pick-btn" data-horse="First Draft"><span class="no" style="background:#19b37d;color:#ffffff">4</span><span class="pick-who">First Draft<small>Claude Opus 5.5, low effort</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Fourteen Lines"><span class="no" style="background:#e02f3f;color:#ffffff">5</span><span class="pick-who">Fourteen Lines<small>Claude Sonnet 5.5</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Quick Couplet"><span class="no" style="background:#ffd21f;color:#141414">6</span><span class="pick-who">Quick Couplet<small>Claude Sonnet 5.5, low effort</small></span></button>
+          </div>
+          <div class="pick-foot"><span class="pick-msg">Tap a runner to lock in your call.</span><button type="button" class="pick-copy" hidden>Copy pick</button></div>
+        </div></div>
       <div class="result held" data-at="2026-11-28T04:00:00.000Z">
         <h3>Masterwork wins</h3>
+        <div class="pick-grade" data-race="gntrial" data-title="The Grand National Trial" data-winners="Masterwork" hidden></div>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
           <tbody>
@@ -743,9 +786,22 @@ td.model { color: var(--dim); }
     </header>
     <div class="reel">
       <div class="screen"><div class="soon" data-video="LcgFKN70O3M" data-at="2026-11-29T04:00:00.000Z" data-title="The Centenary Chase"><img src="posters/centenary.jpg" alt="" loading="lazy" width="960" height="540"><span>Out Saturday 28 November at 10 p.m.</span></div></div>
-      <div class="hold" data-at="2026-11-29T04:00:00.000Z"><h3>Result after the film</h3><p>The result, the runners' times and the race's record go up here when the film goes out, Saturday 28 November at 10 p.m. Central.</p></div>
+      <div class="hold" data-at="2026-11-29T04:00:00.000Z"><h3>Result after the film</h3><p>The result, the runners' times and the race's record go up here when the film goes out, Saturday 28 November at 10 p.m. Central.</p>
+        <div class="pick" data-race="centenary" data-title="The Centenary Chase" data-at="2026-11-29T04:00:00.000Z">
+          <div class="pick-head"><b>Pick your winner</b><small>Just for fun — call it before the off</small></div>
+          <div class="pick-grid">
+            <button type="button" class="pick-btn" data-horse="Still Pond"><span class="no" style="background:#35c3f3;color:#141414">1</span><span class="pick-who">Still Pond<small>Claude Haiku 5.5</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Hasty Frog"><span class="no" style="background:#8a3ffc;color:#ffffff">2</span><span class="pick-who">Hasty Frog<small>Claude Haiku 5.5, low effort</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Masterwork"><span class="no" style="background:#19b37d;color:#ffffff">3</span><span class="pick-who">Masterwork<small>Claude Opus 5.5</small></span></button>
+            <button type="button" class="pick-btn" data-horse="First Draft"><span class="no" style="background:#1d1d1f;color:#ffffff">4</span><span class="pick-who">First Draft<small>Claude Opus 5.5, low effort</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Fourteen Lines"><span class="no" style="background:#e02f3f;color:#ffffff">5</span><span class="pick-who">Fourteen Lines<small>Claude Sonnet 5.5</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Quick Couplet"><span class="no" style="background:#ffd21f;color:#141414">6</span><span class="pick-who">Quick Couplet<small>Claude Sonnet 5.5, low effort</small></span></button>
+          </div>
+          <div class="pick-foot"><span class="pick-msg">Tap a runner to lock in your call.</span><button type="button" class="pick-copy" hidden>Copy pick</button></div>
+        </div></div>
       <div class="result held" data-at="2026-11-29T04:00:00.000Z">
         <h3>First Draft wins</h3>
+        <div class="pick-grade" data-race="centenary" data-title="The Centenary Chase" data-winners="First Draft" hidden></div>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
           <tbody>
@@ -805,9 +861,22 @@ td.model { color: var(--dim); }
     </header>
     <div class="reel">
       <div class="screen"><div class="soon" data-video="F-LP8CxnZyU" data-at="2026-11-30T04:00:00.000Z" data-title="The Paperclip Stakes"><img src="posters/pony_retrieval.jpg" alt="" loading="lazy" width="960" height="540"><span>Out Sunday 29 November at 10 p.m.</span></div></div>
-      <div class="hold" data-at="2026-11-30T04:00:00.000Z"><h3>Result after the film</h3><p>The result, the runners' times and the race's record go up here when the film goes out, Sunday 29 November at 10 p.m. Central.</p></div>
+      <div class="hold" data-at="2026-11-30T04:00:00.000Z"><h3>Result after the film</h3><p>The result, the runners' times and the race's record go up here when the film goes out, Sunday 29 November at 10 p.m. Central.</p>
+        <div class="pick" data-race="pony_retrieval" data-title="The Paperclip Stakes" data-at="2026-11-30T04:00:00.000Z">
+          <div class="pick-head"><b>Pick your winner</b><small>Just for fun — call it before the off</small></div>
+          <div class="pick-grid">
+            <button type="button" class="pick-btn" data-horse="Pebble Dash"><span class="no" style="background:#1d1d1f;color:#ffffff">1</span><span class="pick-who">Pebble Dash<small>Gemma 3 270M</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Tiny Thunder"><span class="no" style="background:#ffd21f;color:#141414">2</span><span class="pick-who">Tiny Thunder<small>Llama 3.2 1B</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Five Hundred"><span class="no" style="background:#9c6b3f;color:#ffffff">3</span><span class="pick-who">Five Hundred<small>Qwen 2.5 0.5B</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Deep Thimble"><span class="no" style="background:#1d1d1f;color:#ffffff">4</span><span class="pick-who">Deep Thimble<small>Qwen 3 0.6B</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Pocket Rocket"><span class="no" style="background:#2f55d4;color:#ffffff">5</span><span class="pick-who">Pocket Rocket<small>SmolLM2 135M</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Half Pint"><span class="no" style="background:#19b37d;color:#ffffff">6</span><span class="pick-who">Half Pint<small>SmolLM2 360M</small></span></button>
+          </div>
+          <div class="pick-foot"><span class="pick-msg">Tap a runner to lock in your call.</span><button type="button" class="pick-copy" hidden>Copy pick</button></div>
+        </div></div>
       <div class="result held" data-at="2026-11-30T04:00:00.000Z">
         <h3>Deep Thimble wins</h3>
+        <div class="pick-grade" data-race="pony_retrieval" data-title="The Paperclip Stakes" data-winners="Deep Thimble" hidden></div>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
           <tbody>
@@ -867,9 +936,22 @@ td.model { color: var(--dim); }
     </header>
     <div class="reel">
       <div class="screen"><div class="soon" data-video="uN1ipUsmENQ" data-at="2026-12-01T04:00:00.000Z" data-title="The Haiku Handicap"><img src="posters/pony_creative.jpg" alt="" loading="lazy" width="960" height="540"><span>Out Monday 30 November at 10 p.m.</span></div></div>
-      <div class="hold" data-at="2026-12-01T04:00:00.000Z"><h3>Result after the film</h3><p>The result, the runners' times and the race's record go up here when the film goes out, Monday 30 November at 10 p.m. Central.</p></div>
+      <div class="hold" data-at="2026-12-01T04:00:00.000Z"><h3>Result after the film</h3><p>The result, the runners' times and the race's record go up here when the film goes out, Monday 30 November at 10 p.m. Central.</p>
+        <div class="pick" data-race="pony_creative" data-title="The Haiku Handicap" data-at="2026-12-01T04:00:00.000Z">
+          <div class="pick-head"><b>Pick your winner</b><small>Just for fun — call it before the off</small></div>
+          <div class="pick-grid">
+            <button type="button" class="pick-btn" data-horse="Pebble Dash"><span class="no" style="background:#2f55d4;color:#ffffff">1</span><span class="pick-who">Pebble Dash<small>Gemma 3 270M</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Tiny Thunder"><span class="no" style="background:#ffd21f;color:#141414">2</span><span class="pick-who">Tiny Thunder<small>Llama 3.2 1B</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Five Hundred"><span class="no" style="background:#1d1d1f;color:#ffffff">3</span><span class="pick-who">Five Hundred<small>Qwen 2.5 0.5B</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Deep Thimble"><span class="no" style="background:#19b37d;color:#ffffff">4</span><span class="pick-who">Deep Thimble<small>Qwen 3 0.6B</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Pocket Rocket"><span class="no" style="background:#1d1d1f;color:#ffffff">5</span><span class="pick-who">Pocket Rocket<small>SmolLM2 135M</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Half Pint"><span class="no" style="background:#9c6b3f;color:#ffffff">6</span><span class="pick-who">Half Pint<small>SmolLM2 360M</small></span></button>
+          </div>
+          <div class="pick-foot"><span class="pick-msg">Tap a runner to lock in your call.</span><button type="button" class="pick-copy" hidden>Copy pick</button></div>
+        </div></div>
       <div class="result held" data-at="2026-12-01T04:00:00.000Z">
         <h3>Tiny Thunder wins</h3>
+        <div class="pick-grade" data-race="pony_creative" data-title="The Haiku Handicap" data-winners="Tiny Thunder" hidden></div>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
           <tbody>
@@ -929,9 +1011,22 @@ td.model { color: var(--dim); }
     </header>
     <div class="reel">
       <div class="screen"><div class="soon" data-video="OARE3f_IXew" data-at="2026-12-02T04:00:00.000Z" data-title="The Counting Cup"><img src="posters/pony_reasoning.jpg" alt="" loading="lazy" width="960" height="540"><span>Out Tuesday 1 December at 10 p.m.</span></div></div>
-      <div class="hold" data-at="2026-12-02T04:00:00.000Z"><h3>Result after the film</h3><p>The result, the runners' times and the race's record go up here when the film goes out, Tuesday 1 December at 10 p.m. Central.</p></div>
+      <div class="hold" data-at="2026-12-02T04:00:00.000Z"><h3>Result after the film</h3><p>The result, the runners' times and the race's record go up here when the film goes out, Tuesday 1 December at 10 p.m. Central.</p>
+        <div class="pick" data-race="pony_reasoning" data-title="The Counting Cup" data-at="2026-12-02T04:00:00.000Z">
+          <div class="pick-head"><b>Pick your winner</b><small>Just for fun — call it before the off</small></div>
+          <div class="pick-grid">
+            <button type="button" class="pick-btn" data-horse="Pebble Dash"><span class="no" style="background:#2f55d4;color:#ffffff">1</span><span class="pick-who">Pebble Dash<small>Gemma 3 270M</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Tiny Thunder"><span class="no" style="background:#ffd21f;color:#141414">2</span><span class="pick-who">Tiny Thunder<small>Llama 3.2 1B</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Five Hundred"><span class="no" style="background:#19b37d;color:#ffffff">3</span><span class="pick-who">Five Hundred<small>Qwen 2.5 0.5B</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Deep Thimble"><span class="no" style="background:#1d1d1f;color:#ffffff">4</span><span class="pick-who">Deep Thimble<small>Qwen 3 0.6B</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Pocket Rocket"><span class="no" style="background:#1d1d1f;color:#ffffff">5</span><span class="pick-who">Pocket Rocket<small>SmolLM2 135M</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Half Pint"><span class="no" style="background:#9c6b3f;color:#ffffff">6</span><span class="pick-who">Half Pint<small>SmolLM2 360M</small></span></button>
+          </div>
+          <div class="pick-foot"><span class="pick-msg">Tap a runner to lock in your call.</span><button type="button" class="pick-copy" hidden>Copy pick</button></div>
+        </div></div>
       <div class="result held" data-at="2026-12-02T04:00:00.000Z">
         <h3>Deep Thimble wins</h3>
+        <div class="pick-grade" data-race="pony_reasoning" data-title="The Counting Cup" data-winners="Deep Thimble" hidden></div>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
           <tbody>
@@ -991,9 +1086,22 @@ td.model { color: var(--dim); }
     </header>
     <div class="reel">
       <div class="screen"><div class="soon" data-video="zhAiEQmBl4M" data-at="2026-12-03T04:00:00.000Z" data-title="The Tiny Schema Chase"><img src="posters/pony_json.jpg" alt="" loading="lazy" width="960" height="540"><span>Out Wednesday 2 December at 10 p.m.</span></div></div>
-      <div class="hold" data-at="2026-12-03T04:00:00.000Z"><h3>Result after the film</h3><p>The result, the runners' times and the race's record go up here when the film goes out, Wednesday 2 December at 10 p.m. Central.</p></div>
+      <div class="hold" data-at="2026-12-03T04:00:00.000Z"><h3>Result after the film</h3><p>The result, the runners' times and the race's record go up here when the film goes out, Wednesday 2 December at 10 p.m. Central.</p>
+        <div class="pick" data-race="pony_json" data-title="The Tiny Schema Chase" data-at="2026-12-03T04:00:00.000Z">
+          <div class="pick-head"><b>Pick your winner</b><small>Just for fun — call it before the off</small></div>
+          <div class="pick-grid">
+            <button type="button" class="pick-btn" data-horse="Pebble Dash"><span class="no" style="background:#2f55d4;color:#ffffff">1</span><span class="pick-who">Pebble Dash<small>Gemma 3 270M</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Tiny Thunder"><span class="no" style="background:#ffd21f;color:#141414">2</span><span class="pick-who">Tiny Thunder<small>Llama 3.2 1B</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Five Hundred"><span class="no" style="background:#19b37d;color:#ffffff">3</span><span class="pick-who">Five Hundred<small>Qwen 2.5 0.5B</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Deep Thimble"><span class="no" style="background:#1d1d1f;color:#ffffff">4</span><span class="pick-who">Deep Thimble<small>Qwen 3 0.6B</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Pocket Rocket"><span class="no" style="background:#1d1d1f;color:#ffffff">5</span><span class="pick-who">Pocket Rocket<small>SmolLM2 135M</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Half Pint"><span class="no" style="background:#9c6b3f;color:#ffffff">6</span><span class="pick-who">Half Pint<small>SmolLM2 360M</small></span></button>
+          </div>
+          <div class="pick-foot"><span class="pick-msg">Tap a runner to lock in your call.</span><button type="button" class="pick-copy" hidden>Copy pick</button></div>
+        </div></div>
       <div class="result held" data-at="2026-12-03T04:00:00.000Z">
         <h3>Deep Thimble wins</h3>
+        <div class="pick-grade" data-race="pony_json" data-title="The Tiny Schema Chase" data-winners="Deep Thimble" hidden></div>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
           <tbody>
@@ -1053,9 +1161,22 @@ td.model { color: var(--dim); }
     </header>
     <div class="reel">
       <div class="screen"><div class="soon" data-video="G3x_3I4ddL0" data-at="2026-12-04T04:00:00.000Z" data-title="The Footnote Stakes"><img src="posters/pony_reading.jpg" alt="" loading="lazy" width="960" height="540"><span>Out Thursday 3 December at 10 p.m.</span></div></div>
-      <div class="hold" data-at="2026-12-04T04:00:00.000Z"><h3>Result after the film</h3><p>The result, the runners' times and the race's record go up here when the film goes out, Thursday 3 December at 10 p.m. Central.</p></div>
+      <div class="hold" data-at="2026-12-04T04:00:00.000Z"><h3>Result after the film</h3><p>The result, the runners' times and the race's record go up here when the film goes out, Thursday 3 December at 10 p.m. Central.</p>
+        <div class="pick" data-race="pony_reading" data-title="The Footnote Stakes" data-at="2026-12-04T04:00:00.000Z">
+          <div class="pick-head"><b>Pick your winner</b><small>Just for fun — call it before the off</small></div>
+          <div class="pick-grid">
+            <button type="button" class="pick-btn" data-horse="Pebble Dash"><span class="no" style="background:#1d1d1f;color:#ffffff">1</span><span class="pick-who">Pebble Dash<small>Gemma 3 270M</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Tiny Thunder"><span class="no" style="background:#ffd21f;color:#141414">2</span><span class="pick-who">Tiny Thunder<small>Llama 3.2 1B</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Five Hundred"><span class="no" style="background:#2f55d4;color:#ffffff">3</span><span class="pick-who">Five Hundred<small>Qwen 2.5 0.5B</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Deep Thimble"><span class="no" style="background:#9c6b3f;color:#ffffff">4</span><span class="pick-who">Deep Thimble<small>Qwen 3 0.6B</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Pocket Rocket"><span class="no" style="background:#1d1d1f;color:#ffffff">5</span><span class="pick-who">Pocket Rocket<small>SmolLM2 135M</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Half Pint"><span class="no" style="background:#19b37d;color:#ffffff">6</span><span class="pick-who">Half Pint<small>SmolLM2 360M</small></span></button>
+          </div>
+          <div class="pick-foot"><span class="pick-msg">Tap a runner to lock in your call.</span><button type="button" class="pick-copy" hidden>Copy pick</button></div>
+        </div></div>
       <div class="result held" data-at="2026-12-04T04:00:00.000Z">
         <h3>Pebble Dash wins</h3>
+        <div class="pick-grade" data-race="pony_reading" data-title="The Footnote Stakes" data-winners="Pebble Dash" hidden></div>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
           <tbody>
@@ -1115,9 +1236,22 @@ td.model { color: var(--dim); }
     </header>
     <div class="reel">
       <div class="screen"><div class="soon" data-video="4xCI7hQez5I" data-at="2026-12-05T04:00:00.000Z" data-title="The Bug Hunt Chase"><img src="posters/pony_code.jpg" alt="" loading="lazy" width="960" height="540"><span>Out Friday 4 December at 10 p.m.</span></div></div>
-      <div class="hold" data-at="2026-12-05T04:00:00.000Z"><h3>Result after the film</h3><p>The result, the runners' times and the race's record go up here when the film goes out, Friday 4 December at 10 p.m. Central.</p></div>
+      <div class="hold" data-at="2026-12-05T04:00:00.000Z"><h3>Result after the film</h3><p>The result, the runners' times and the race's record go up here when the film goes out, Friday 4 December at 10 p.m. Central.</p>
+        <div class="pick" data-race="pony_code" data-title="The Bug Hunt Chase" data-at="2026-12-05T04:00:00.000Z">
+          <div class="pick-head"><b>Pick your winner</b><small>Just for fun — call it before the off</small></div>
+          <div class="pick-grid">
+            <button type="button" class="pick-btn" data-horse="Pebble Dash"><span class="no" style="background:#1d1d1f;color:#ffffff">1</span><span class="pick-who">Pebble Dash<small>Gemma 3 270M</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Tiny Thunder"><span class="no" style="background:#ffd21f;color:#141414">2</span><span class="pick-who">Tiny Thunder<small>Llama 3.2 1B</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Five Hundred"><span class="no" style="background:#9c6b3f;color:#ffffff">3</span><span class="pick-who">Five Hundred<small>Qwen 2.5 0.5B</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Deep Thimble"><span class="no" style="background:#1d1d1f;color:#ffffff">4</span><span class="pick-who">Deep Thimble<small>Qwen 3 0.6B</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Pocket Rocket"><span class="no" style="background:#19b37d;color:#ffffff">5</span><span class="pick-who">Pocket Rocket<small>SmolLM2 135M</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Half Pint"><span class="no" style="background:#2f55d4;color:#ffffff">6</span><span class="pick-who">Half Pint<small>SmolLM2 360M</small></span></button>
+          </div>
+          <div class="pick-foot"><span class="pick-msg">Tap a runner to lock in your call.</span><button type="button" class="pick-copy" hidden>Copy pick</button></div>
+        </div></div>
       <div class="result held" data-at="2026-12-05T04:00:00.000Z">
         <h3>Deep Thimble wins</h3>
+        <div class="pick-grade" data-race="pony_code" data-title="The Bug Hunt Chase" data-winners="Deep Thimble" hidden></div>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
           <tbody>
@@ -1177,9 +1311,22 @@ td.model { color: var(--dim); }
     </header>
     <div class="reel">
       <div class="screen"><div class="soon" data-video="BRi-Irvcp7A" data-at="2026-12-06T04:00:00.000Z" data-title="The Sandbox Sprint"><img src="posters/pony_codewrite.jpg" alt="" loading="lazy" width="960" height="540"><span>Out Saturday 5 December at 10 p.m.</span></div></div>
-      <div class="hold" data-at="2026-12-06T04:00:00.000Z"><h3>Result after the film</h3><p>The result, the runners' times and the race's record go up here when the film goes out, Saturday 5 December at 10 p.m. Central.</p></div>
+      <div class="hold" data-at="2026-12-06T04:00:00.000Z"><h3>Result after the film</h3><p>The result, the runners' times and the race's record go up here when the film goes out, Saturday 5 December at 10 p.m. Central.</p>
+        <div class="pick" data-race="pony_codewrite" data-title="The Sandbox Sprint" data-at="2026-12-06T04:00:00.000Z">
+          <div class="pick-head"><b>Pick your winner</b><small>Just for fun — call it before the off</small></div>
+          <div class="pick-grid">
+            <button type="button" class="pick-btn" data-horse="Pebble Dash"><span class="no" style="background:#19b37d;color:#ffffff">1</span><span class="pick-who">Pebble Dash<small>Gemma 3 270M</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Tiny Thunder"><span class="no" style="background:#ffd21f;color:#141414">2</span><span class="pick-who">Tiny Thunder<small>Llama 3.2 1B</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Five Hundred"><span class="no" style="background:#9c6b3f;color:#ffffff">3</span><span class="pick-who">Five Hundred<small>Qwen 2.5 0.5B</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Deep Thimble"><span class="no" style="background:#1d1d1f;color:#ffffff">4</span><span class="pick-who">Deep Thimble<small>Qwen 3 0.6B</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Pocket Rocket"><span class="no" style="background:#1d1d1f;color:#ffffff">5</span><span class="pick-who">Pocket Rocket<small>SmolLM2 135M</small></span></button>
+            <button type="button" class="pick-btn" data-horse="Half Pint"><span class="no" style="background:#2f55d4;color:#ffffff">6</span><span class="pick-who">Half Pint<small>SmolLM2 360M</small></span></button>
+          </div>
+          <div class="pick-foot"><span class="pick-msg">Tap a runner to lock in your call.</span><button type="button" class="pick-copy" hidden>Copy pick</button></div>
+        </div></div>
       <div class="result held" data-at="2026-12-06T04:00:00.000Z">
         <h3>No finishers</h3>
+        <div class="pick-grade" data-race="pony_codewrite" data-title="The Sandbox Sprint" data-winners="" hidden></div>
         <div class="tablewrap"><table>
           <thead><tr><th>Pos</th><th>Horse</th><th class="n">Time</th><th class="n">Clear</th><th class="n">Stumbles</th><th class="n">Falls</th></tr></thead>
           <tbody>
@@ -1658,6 +1805,70 @@ document.querySelectorAll('.record').forEach(box => box.querySelector('button').
     out.textContent = same ? 'the file matches' : 'the file does NOT match: ' + sum;
   } catch (err) { out.className = 'bad'; out.textContent = 'not checked: ' + err.message; }
 }));
+// Pick Your Winner: saved locally in the browser, graded once each race's film goes out.
+(() => {
+  const KEY = 'ai_derby_picks_v1';
+  const load = () => { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch { return {}; } };
+  const save = (p) => { try { localStorage.setItem(KEY, JSON.stringify(p)); } catch {} };
+  const copyText = async (btn, text) => {
+    try { await navigator.clipboard.writeText(text); const old = btn.textContent; btn.textContent = 'Copied!'; setTimeout(() => { btn.textContent = old; }, 1800); } catch {}
+  };
+  const render = () => {
+    const picks = load();
+    let right = 0, graded = 0, pending = 0;
+    document.querySelectorAll('.pick[data-race]').forEach(box => {
+      const id = box.dataset.race, cur = picks[id]?.horse ?? null;
+      if (cur) pending++;
+      box.querySelectorAll('.pick-btn').forEach(b => b.classList.toggle('chosen', b.dataset.horse === cur));
+      const msg = box.querySelector('.pick-msg'), cp = box.querySelector('.pick-copy');
+      if (cur) { msg.textContent = 'Your pick: ' + cur; cp.hidden = false; }
+      else { msg.textContent = 'Tap a runner to lock in your call.'; cp.hidden = true; }
+    });
+    document.querySelectorAll('.pick-grade[data-race]').forEach(box => {
+      if (box.closest('.held')) return;
+      const id = box.dataset.race, cur = picks[id]?.horse ?? null;
+      if (!cur) { box.hidden = true; return; }
+      const winners = (box.dataset.winners || '').split('|').filter(Boolean);
+      const won = winners.includes(cur);
+      graded++; if (won) right++;
+      box.hidden = false;
+      box.className = 'pick-grade ' + (won ? 'won' : 'lost');
+      box.textContent = '';
+      const span = document.createElement('span');
+      span.textContent = won ? ('✓ You called it! ' + cur + ' won.') : ('✗ You picked ' + cur + (winners.length ? ' (won by ' + winners.join(' & ') + ')' : ' (no finishers)') + '.');
+      const btn = document.createElement('button');
+      btn.type = 'button'; btn.textContent = 'Copy result';
+      const url = location.origin + location.pathname + '#' + id;
+      btn.addEventListener('click', () => copyText(btn, 'AI Derby — ' + box.dataset.title + ': ' + (won ? 'Called it! Picked ' + cur + ' before the off.' : 'Picked ' + cur + ' before the off.') + ' ' + url));
+      box.append(span, btn);
+    });
+    const board = document.getElementById('pick-score');
+    if (board) {
+      if (graded || pending) {
+        board.hidden = false;
+        const parts = [];
+        if (graded) parts.push(right + '/' + graded + ' called right');
+        if (pending) parts.push(pending + ' upcoming');
+        board.innerHTML = '<b>Your picks</b> ' + parts.join(' · ');
+      } else board.hidden = true;
+    }
+  };
+  document.querySelectorAll('.pick[data-race]').forEach(box => {
+    const id = box.dataset.race;
+    box.querySelectorAll('.pick-btn').forEach(btn => btn.addEventListener('click', () => {
+      const picks = load();
+      picks[id] = { horse: btn.dataset.horse, at: new Date().toISOString() };
+      save(picks); render();
+    }));
+    box.querySelector('.pick-copy').addEventListener('click', (e) => {
+      const cur = load()[id]?.horse;
+      if (!cur) return;
+      const url = location.origin + location.pathname + '#' + id;
+      copyText(e.currentTarget, 'AI Derby — ' + box.dataset.title + ': My pick is ' + cur + '! Call yours before the off: ' + url);
+    });
+  });
+  render();
+})();
 </script>
 </body>
 </html>
