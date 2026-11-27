@@ -1,0 +1,3525 @@
+{
+  "raceId": "race-9f12c6461410ef46bfe891b9eb493d36",
+  "seed": "pony_code_20261204",
+  "trackType": "code",
+  "grade": "standard",
+  "distance": "mile",
+  "fences": 12,
+  "raceClass": "pony",
+  "provider": "lmstudio",
+  "timestamp": "2026-11-27T09:36:38.678Z",
+  "raceConditions": {
+    "scoringVersion": 3,
+    "order": [
+      "clears",
+      "partial",
+      "tokens",
+      "seconds"
+    ],
+    "faultsPerKnock": 4,
+    "partial": "each clear counts 1; a knocked fence counts constraintsEarned/constraintsEarnable (rules a blank reply would fail) or testsPassed/testsTotal",
+    "tokensBasis": "completion tokens over every fence; a failed call or a missing count is charged the token cap",
+    "unraced": "a horse with no judged fences places behind every horse that ran",
+    "voidRule": "no horse clears a fence or earns partial credit: the race is void",
+    "formAffectsTime": false
+  },
+  "entrants": [
+    {
+      "position": 1,
+      "horseId": "qwen3_06b",
+      "name": "Qwen 3 0.6B",
+      "accuracy": 0.75,
+      "clears": 9,
+      "fences": 12,
+      "faults": 12,
+      "partial": 9,
+      "tokens": 8490,
+      "avgLatencyMs": 5201,
+      "judgeScore": 34.006,
+      "finalTimeSeconds": 62.41,
+      "tasks": [
+        {
+          "taskId": "CODE_TASK_1",
+          "latencyMs": 2668,
+          "accuracy": 1,
+          "score": 5.622,
+          "output": "ANSWER: 33",
+          "ttftMs": 65,
+          "completionTokens": 363,
+          "tokensPerSec": 139.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. I need to trace this Python code and figure out what it prints. Let me start by writing down each step.\n\nFirst, there's a dictionary called stock with three keys: apple, pear, fig. The values are 26, 17, and 27 respectively. Then, the line stock[\"pear\"] += 16 is executed. So adding 16 to the value of pear in the dictionary. Let me check what that would be. Pear's original value was 17, so after adding 16, it becomes 33.\n\nNext, there's a line stock[\"apple\"] -= 3. The apple key had a value of 26 before this operation. Subtracting 3 gives 23.\n\nNow, the print statement is max(stock.values()). So I need to find the maximum value in the dictionary after these operations.\n\nLet me list out the values again:\n\nAfter pear's update: pear is 33, apple is 23, fig is 27. Wait, no, wait. Let me check again. The original stock has pear at 17. Then adding 16 makes it 33. So the updated values are apple:26-3=23? Yes. And fig remains 27.\n\nSo the dictionary now is:\n\napple:23, pear:33, fig:27.\n\nNow, when we take max of these values, which one is larger? The maximum between 23, 33, and 27. That's 33. So the print statement would output 33.\n\nSo the answer should be ANSWER: 33.\n",
+          "extracted": "33",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              293,
+              32
+            ],
+            [
+              532,
+              64
+            ],
+            [
+              763,
+              96
+            ],
+            [
+              995,
+              128
+            ],
+            [
+              1225,
+              160
+            ],
+            [
+              1449,
+              192
+            ],
+            [
+              1671,
+              224
+            ],
+            [
+              1902,
+              256
+            ],
+            [
+              2136,
+              288
+            ],
+            [
+              2370,
+              320
+            ],
+            [
+              2602,
+              352
+            ],
+            [
+              2668,
+              358
+            ]
+          ],
+          "promptTokens": 94
+        },
+        {
+          "taskId": "CODE_TASK_2",
+          "latencyMs": 4233,
+          "accuracy": 1,
+          "score": 3.544,
+          "output": "ANSWER: 18",
+          "ttftMs": 50,
+          "completionTokens": 587,
+          "tokensPerSec": 140.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. I need to trace this Python code and figure out what it prints. Let me start by writing down the code again so I can look at each step.\n\nThe code starts with total set to 0. Then there's a for loop that runs from i in range(3, 11). Wait, the range function in Python is exclusive of the upper bound. So range(3, 11) would include numbers starting at 3 up to but not including 11. That means the values of i are 3,4,5,6,7,8,9,10.\n\nThen for each i in that list, if i is divisible by 3 (i % 3 == 0), then total adds i to itself. So for each number in the loop, check if it's a multiple of 3 and add it to total.\n\nSo let me go through each value step by step:\n\nFirst iteration: i=3. 3 divided by 3 is 1, so remainder is 0. Add 3 to total. Now total is 3.\n\nSecond iteration: i=4. 4%3 is 1, not zero. So nothing added. Total remains 3.\n\nThird iteration: i=5. Same as before, remainder 2. No addition. Still total 3.\n\nFourth iteration: i=6. 6 divided by 3 is exactly 2. So add 6 to total. Now total becomes 9.\n\nFifth iteration: i=7. Remainder 1 again. No change.\n\nSixth iteration: i=8. Remainder 2. No addition.\n\nSeventh iteration: i=9. Divisible by 3 (9%3 is 0). Add 9 to total. Now total is 18.\n\nEighth iteration: i=10. 10 divided by 3 gives remainder 1. So nothing added.\n\nSo after all iterations, the loop ends. The final value of total is 18. Then print(total) would output that number.\n\nWait, let me check again to make sure I didn't miss any steps. Let's list out each i and their addition:\n\ni=3: add 3 → total=3\n\ni=4: no change → 3\n\ni=5: no → 3\n\ni=6: add 6 → 9\n\ni=7: no → 9\n\ni=8: no → 9\n\ni=9: add 9 → 18\n\ni=10: no → 18.\n\nYes, so the final total is 18. Therefore, when we print(total), it should output 18. So the answer is ANSWER: 18.\n",
+          "extracted": "18",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              275,
+              32
+            ],
+            [
+              502,
+              64
+            ],
+            [
+              723,
+              96
+            ],
+            [
+              943,
+              128
+            ],
+            [
+              1171,
+              160
+            ],
+            [
+              1405,
+              192
+            ],
+            [
+              1638,
+              224
+            ],
+            [
+              1869,
+              256
+            ],
+            [
+              2101,
+              288
+            ],
+            [
+              2332,
+              320
+            ],
+            [
+              2554,
+              352
+            ],
+            [
+              2776,
+              384
+            ],
+            [
+              3003,
+              416
+            ],
+            [
+              3237,
+              448
+            ],
+            [
+              3472,
+              480
+            ],
+            [
+              3705,
+              512
+            ],
+            [
+              3935,
+              544
+            ],
+            [
+              4167,
+              576
+            ],
+            [
+              4233,
+              582
+            ]
+          ],
+          "promptTokens": 83
+        },
+        {
+          "taskId": "CODE_TASK_3",
+          "latencyMs": 6078,
+          "accuracy": 1,
+          "score": 2.468,
+          "output": "ANSWER: 190",
+          "ttftMs": 81,
+          "completionTokens": 838,
+          "tokensPerSec": 139.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. I need to trace this Python code and figure out what it prints. Let me start by understanding each part of the code.\n\nFirst, there's a variable called total initialized to 0. Then there's a for loop that runs from 10 to 29. Wait, in Python, when you use range(10, 29), does that include both 10 and 29? Let me think. The range function in Python includes the start value but not the end. So if I have range(10, 29), then it would go from 10 up to but not including 29. That means the loop will run for numbers starting at 10 and ending when i reaches 28? Because 29 is excluded.\n\nSo the loop runs for i in 10, 11, ..., 28. Let me count: 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28. That's 19 iterations? Wait, how many numbers are there between 10 and 28 inclusive?\n\nWait, the range is exclusive of the end. So from 10 to 28 (inclusive) would be 19 numbers. Let me check: 28 - 10 = 18, so adding 1 gives 19 elements. Yes.\n\nNow, inside the loop, each i is checked if it's even. If yes, then total += i. So for each even number in that range, we add it to total.\n\nSo let's list out all the numbers from 10 to 28 and check which are even:\n\nStarting with 10: even (yes). Add 10.\nThen 11: odd.\n12: even. Add 12.\n13: odd.\n14: even. Add 14.\n15: odd.\n16: even. Add 16.\n17: odd.\n18: even. Add 18.\n19: odd.\n20: even. Add 20.\n21: odd.\n22: even. Add 22.\n23: odd.\n24: even. Add 24.\n25: odd.\n26: even. Add 26.\n27: odd.\n28: even. Add 28.\n\nSo the total would be adding all these even numbers. Let's compute that sum:\n\n10 + 12 = 22\n+14 → 36\n+16 → 52\n+18 → 70\n+20 → 90\n+22 → 112\n+24 → 136\n+26 → 162\n+28 → 190.\n\nSo the total is 190. Then print(total) which would be 190.\n\nWait, but let me check again. Let's add them step by step:\n\nStart with 0.\n\nAdd 10: total becomes 10.\nAdd 12: 22.\nAdd 14: 36.\nAdd 16: 52.\nAdd 18: 70.\nAdd 20: 90.\nAdd 22: 112.\nAdd 24: 136.\nAdd 26: 162.\nAdd 28: 190. Yes, that's correct.\n\nSo the answer is 190. Therefore, ANSWER: <answer> where the answer is 190.\n",
+          "extracted": "190",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              297,
+              32
+            ],
+            [
+              521,
+              64
+            ],
+            [
+              751,
+              96
+            ],
+            [
+              984,
+              128
+            ],
+            [
+              1216,
+              160
+            ],
+            [
+              1449,
+              192
+            ],
+            [
+              1681,
+              224
+            ],
+            [
+              1907,
+              256
+            ],
+            [
+              2125,
+              288
+            ],
+            [
+              2345,
+              320
+            ],
+            [
+              2572,
+              352
+            ],
+            [
+              2806,
+              384
+            ],
+            [
+              3040,
+              416
+            ],
+            [
+              3277,
+              448
+            ],
+            [
+              3510,
+              480
+            ],
+            [
+              3742,
+              512
+            ],
+            [
+              3966,
+              544
+            ],
+            [
+              4186,
+              576
+            ],
+            [
+              4409,
+              608
+            ],
+            [
+              4643,
+              640
+            ],
+            [
+              4875,
+              672
+            ],
+            [
+              5110,
+              704
+            ],
+            [
+              5346,
+              736
+            ],
+            [
+              5579,
+              768
+            ],
+            [
+              5806,
+              800
+            ],
+            [
+              6061,
+              832
+            ],
+            [
+              6078,
+              833
+            ]
+          ],
+          "promptTokens": 84
+        },
+        {
+          "taskId": "CODE_TASK_4",
+          "latencyMs": 2805,
+          "accuracy": 1,
+          "score": 5.348,
+          "output": "ANSWER: 35",
+          "ttftMs": 64,
+          "completionTokens": 383,
+          "tokensPerSec": 139.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. I need to trace this Python code and figure out what it prints. Let me start by writing down each step.\n\nFirst, there's a dictionary called stock with three keys: apple, pear, fig. The values are 26, 20, and 28 respectively. Then, the line stock[\"pear\"] += 15 is executed. So adding 15 to the value of pear in the dictionary. Let me check what that would be. Pear's original value was 20, so after adding 15, it becomes 35.\n\nNext, there's a line stock[\"apple\"] -= 8. The apple key had a value of 26 before this operation. Subtracting 8 gives 18 now.\n\nThen, the print statement is max(stock.values()). So I need to find the maximum value in the dictionary's values. Let me list out the current values after each step:\n\nAfter pear addition: pear is 35, apple is 18, fig is 28. The values are 35, 18, and 28. The max of these would be 35.\n\nSo when we call max on those values, it returns 35. Therefore, the print statement will output 35. \n\nWait, let me double-check each step to make sure I didn't make a mistake. Starting with stock as {\"apple\":26, \"pear\":20, \"fig\":28}. Then pear becomes 20+15=35. Apple is 26-8=18. The values are now 35, 18, 28. Max of those is indeed 35. So the answer should be ANSWER: 35.\n",
+          "extracted": "35",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              286,
+              32
+            ],
+            [
+              521,
+              64
+            ],
+            [
+              756,
+              96
+            ],
+            [
+              988,
+              128
+            ],
+            [
+              1221,
+              160
+            ],
+            [
+              1453,
+              192
+            ],
+            [
+              1674,
+              224
+            ],
+            [
+              1894,
+              256
+            ],
+            [
+              2123,
+              288
+            ],
+            [
+              2358,
+              320
+            ],
+            [
+              2591,
+              352
+            ],
+            [
+              2805,
+              378
+            ]
+          ],
+          "promptTokens": 94
+        },
+        {
+          "taskId": "CODE_TASK_5",
+          "latencyMs": 4830,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 22",
+          "ttftMs": 49,
+          "completionTokens": 671,
+          "tokensPerSec": 140.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. I need to figure out what this Python program prints. The code is:\n\nword = \"committee\"\nprint(word.count(\"e\") * len(word))\n\nFirst, I should break down each part step by step.\n\nThe variable word starts as the string \"committee\". Let me check the letters in that word. The word is spelled C-O-M-M-I-T-T-E-E-N-T. Wait, let me count the letters properly. Let's spell it out: C O M M I T T E E N T. So there are 12 letters? Let me count again:\n\nC (1), O (2), M (3), M (4), I (5), T (6), T (7), E (8), E (9), N (10), T (11). Oh, wait, that's 11 letters. Wait, maybe I made a mistake here. Let me count again:\n\nC O M M I T T E E N T → C is first, then O, M, M, I, T, T, E, E, N, T. So total letters: 12? Or maybe there's an extra E? Wait, the word is \"committee\". Let me check again. Committee has 10 letters? Let me spell it out: C-O-M-M-I-T-T-E-E-N-T. Yes, that's 11 letters. Hmm, perhaps I'm overcounting. Anyway, regardless of the exact length, the count of 'e' in \"committee\" is important.\n\nNow, let's find how many times 'e' appears in \"committee\". Let me write down each character:\n\nC (no), O (no), M (no), M (no), I (no), T (no), T (no), E (yes), E (yes), N (no), T (no). So there are two 'e's. Therefore, word.count(\"e\") is 2.\n\nThen len(word) would be the length of the string \"committee\". Let me count again: C O M M I T T E E N T → that's 11 letters? Or maybe 10? Wait, let's spell it:\n\nC (1), O (2), M (3), M (4), I (5), T (6), T (7), E (8), E (9), N (10), T (11). Yes, that's 11 letters. So len(word) is 11.\n\nSo the calculation is 2 * 11 = 22. Therefore, when we print this result, it should be 22.\n\nWait, but let me make sure I didn't count the 'e's correctly. Let me write out \"committee\" again:\n\nC O M M I T T E E N T → letters are C, O, M, M, I, T, T, E, E, N, T. So two 'e's. Yes. Then len(word) is 11. Multiply them: 2 * 11 = 22.\n\nSo the answer should be ANSWER: 22.\n",
+          "extracted": "22",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              275,
+              32
+            ],
+            [
+              508,
+              64
+            ],
+            [
+              734,
+              96
+            ],
+            [
+              954,
+              128
+            ],
+            [
+              1175,
+              160
+            ],
+            [
+              1406,
+              192
+            ],
+            [
+              1636,
+              224
+            ],
+            [
+              1867,
+              256
+            ],
+            [
+              2098,
+              288
+            ],
+            [
+              2331,
+              320
+            ],
+            [
+              2561,
+              352
+            ],
+            [
+              2784,
+              384
+            ],
+            [
+              3004,
+              416
+            ],
+            [
+              3236,
+              448
+            ],
+            [
+              3472,
+              480
+            ],
+            [
+              3707,
+              512
+            ],
+            [
+              3940,
+              544
+            ],
+            [
+              4172,
+              576
+            ],
+            [
+              4404,
+              608
+            ],
+            [
+              4627,
+              640
+            ],
+            [
+              4830,
+              666
+            ]
+          ],
+          "promptTokens": 64
+        },
+        {
+          "taskId": "CODE_TASK_6",
+          "latencyMs": 3578,
+          "accuracy": 1,
+          "score": 4.192,
+          "output": "ANSWER: 36",
+          "ttftMs": 60,
+          "completionTokens": 493,
+          "tokensPerSec": 139.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. I need to trace this Python code and figure out what it prints. Let me start by looking at each part step by step.\n\nFirst, there's a list called nums initialized with [10, 46, 9, 8, 28, 13]. So the initial elements are 10, then 46, then 9, 8, 28, and 13. Then they sort this list. Oh right, sorting in place, so the order changes.\n\nAfter sorting, nums becomes [8, 9, 10, 13, 28, 46]. Wait, let me check that again. The original elements are 10, 46, 9, 8, 28, 13. When sorted in ascending order, the correct order should be 8, 9, 10, 13, 28, 46. Yes, so after sorting, nums is [8, 9, 10, 13, 28, 46].\n\nNow the code does print(nums[0] + nums[-2]). Let me break that down. The first element of nums after sorting is index 0, which is 8. Then nums[-2] refers to the second last element in the list. Since the list has six elements (indices 0-5), -2 would be index 4. So nums[4] is 28.\n\nAdding those two numbers together: 8 + 28 equals 36. Therefore, the final line of the code prints 36.\n\nWait, let me double-check to make sure I didn't mix up any indices. The list after sorting is [8,9,10,13,28,46]. So index 0 is 8, index 1 is 9, index 2 is 10, index 3 is 13, index 4 is 28, and index 5 is 46. Yes, so nums[-2] would be the element at position 4, which is 28. Adding 8 + 28 gives 36.\n\nSo the answer should be ANSWER: 36.\n",
+          "extracted": "36",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              286,
+              32
+            ],
+            [
+              519,
+              64
+            ],
+            [
+              752,
+              96
+            ],
+            [
+              982,
+              128
+            ],
+            [
+              1213,
+              160
+            ],
+            [
+              1446,
+              192
+            ],
+            [
+              1665,
+              224
+            ],
+            [
+              1886,
+              256
+            ],
+            [
+              2110,
+              288
+            ],
+            [
+              2342,
+              320
+            ],
+            [
+              2575,
+              352
+            ],
+            [
+              2807,
+              384
+            ],
+            [
+              3040,
+              416
+            ],
+            [
+              3275,
+              448
+            ],
+            [
+              3501,
+              480
+            ],
+            [
+              3577,
+              488
+            ]
+          ],
+          "promptTokens": 86
+        },
+        {
+          "taskId": "CODE_TASK_7",
+          "latencyMs": 7385,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 70",
+          "ttftMs": 47,
+          "completionTokens": 997,
+          "tokensPerSec": 135.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. I need to figure out what this Python program prints. Let me start by breaking down the code step by step.\n\nFirst, there's a list called xs initialized with range(9, 19). The range function in Python starts at the first argument and ends before the second. So range(9, 19) would generate numbers from 9 up to but not including 19. Let me calculate how many elements that list has.\n\nThe range is exclusive of the end. So 9 to 19 includes 9, 10, ..., 18. That's 10 numbers: 9, 10, 11, 12, 13, 14, 15, 16, 17, 18. So xs has 10 elements.\n\nThen the code does print(sum(xs[1:9:2])). Let me think about how list slicing works here. The slice [start:end:step] means it takes elements starting at start, then step each time until it reaches end or stops before.\n\nIn this case, the indices are 1 to 9 (since the end is exclusive). So let's see:\n\nThe list xs has elements from index 0 to 8 (if we consider zero-based indexing). Wait, because range(9, 19) includes numbers up to 18. Let me check: indexes go from 0 to len(xs)-1. Since there are 10 elements, indexes 0-9.\n\nSo the slice xs[1:9:2] would start at index 1 (since 1 is included), then step by 2 each time until it reaches 9. Let's list out the indices:\n\nStarting from 1, adding 2 each time:\n\n1, 3, 5, 7, 9.\n\nSo that's indexes 1, 3, 5, 7, and 9. Wait, but index 9 is the last element? Because if the end is exclusive, then when we reach 9, it stops. So let me check:\n\nThe slice [start:end:step] includes elements up to but not including end. So for xs[1:9:2], since the end is 9 (exclusive), so the indices are 1,3,5,7, and then next would be 9? Wait, no. Let me think again.\n\nThe step is 2. Starting at index 1:\n\nFirst element is 1, then adding 2 gives 3, then 5, then 7, then adding 2 gives 9. Then the next would be 11, which is beyond 9 (since end is exclusive). So the slice includes indices 1,3,5,7,9.\n\nSo that's five elements. Now summing those elements.\n\nLet me calculate each element:\n\nxs[1] = 10\n\nxs[3] = 14?\n\nWait, let me think again. Wait xs is list(range(9,19)). Let me compute the values of each index in this list.\n\nrange(9,19) gives numbers from 9 to 18 inclusive. So:\n\nindex 0: 9\n\nindex 1: 10\n\nindex 2: 11\n\nindex 3: 12\n\nindex 4: 13\n\nindex 5: 14\n\nindex 6: 15\n\nindex 7: 16\n\nindex 8: 17\n\nindex 9: 18.\n\nSo the elements are [9,10,11,12,13,14,15,16,17,18].\n\nNow, the slice xs[1:9:2] includes indices 1,3,5,7,9. So the values are:\n\nindex 1: 10\n\nindex 3: 12\n\nindex 5: 14\n\nindex 7: 16\n\nindex 9: 18.\n\nAdding those up: 10 + 12 = 22; plus 14 is 36, plus 16 is 52, plus 18 is 70. So the sum should be 70.\n\nSo the code would print 70.\n\nWait, but let me check again. Let's compute each term:\n\n10 + 12 = 22\n\n+14: 36\n\n+16: 52\n\n+18: 70. Yes, that's correct.\n\nTherefore, the answer is ANSWER: 70.\n",
+          "extracted": "70",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              264,
+              32
+            ],
+            [
+              498,
+              64
+            ],
+            [
+              732,
+              96
+            ],
+            [
+              964,
+              128
+            ],
+            [
+              1193,
+              160
+            ],
+            [
+              1422,
+              192
+            ],
+            [
+              1652,
+              224
+            ],
+            [
+              1874,
+              256
+            ],
+            [
+              2096,
+              288
+            ],
+            [
+              2322,
+              320
+            ],
+            [
+              2553,
+              352
+            ],
+            [
+              2790,
+              384
+            ],
+            [
+              3024,
+              416
+            ],
+            [
+              3258,
+              448
+            ],
+            [
+              3493,
+              480
+            ],
+            [
+              3727,
+              512
+            ],
+            [
+              3949,
+              544
+            ],
+            [
+              4172,
+              576
+            ],
+            [
+              4405,
+              608
+            ],
+            [
+              4640,
+              640
+            ],
+            [
+              4875,
+              672
+            ],
+            [
+              5114,
+              704
+            ],
+            [
+              5349,
+              736
+            ],
+            [
+              5578,
+              768
+            ],
+            [
+              5803,
+              800
+            ],
+            [
+              6032,
+              832
+            ],
+            [
+              6296,
+              864
+            ],
+            [
+              6560,
+              896
+            ],
+            [
+              6826,
+              928
+            ],
+            [
+              7093,
+              960
+            ],
+            [
+              7377,
+              992
+            ]
+          ],
+          "promptTokens": 70
+        },
+        {
+          "taskId": "CODE_TASK_8",
+          "latencyMs": 5903,
+          "accuracy": 1,
+          "score": 2.541,
+          "output": "ANSWER: 56",
+          "ttftMs": 52,
+          "completionTokens": 814,
+          "tokensPerSec": 139,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. I need to figure out what this Python program prints. Let me start by breaking down the code step by step.\n\nFirst, there's a list called xs initialized with range(9, 19). The range function in Python starts at the first argument and ends before the second. So range(9, 19) would generate numbers from 9 up to but not including 19. Let me calculate how many elements that is. From 9 to 18 inclusive? Wait, no. Wait, range(a, b) includes a and excludes b. So if it's 9 to 19, then the numbers are 9, 10, 11, ..., up to 18. Let me count: 9 is first, then 10, 11, 12, 13, 14, 15, 16, 17, 18. That's 10 numbers total. So xs would be [9, 10, 11, 12, 13, 14, 15, 16, 17, 18].\n\nThen the code does print(sum(xs[2:9:2])). Let me think about what this slice means. The indices start at 2 and go up by 2 until it reaches 9. So let's see:\n\nThe list is [9, 10, 11, 12, 13, 14, 15, 16, 17, 18]. The indices are 0-based.\n\nSo the slice xs[2:9:2] would start at index 2 (since it's inclusive) and step by 2. Let me list out the elements:\n\nStarting from index 2: 11, then next is 13, then 15, then 17, then 19? Wait, but wait, the end of the slice is exclusive. So if the end is 9, which is at index 8 (since indexes start at 0), so after 2, adding 2 each time:\n\nindex 2: 11\n\nindex 4: 13\n\nindex 6: 15\n\nindex 8: 17. Then next would be index 10, which is beyond the list's length (since the original list has 10 elements). So the slice would take elements at indices 2, 4, 6, and 8.\n\nSo that gives [11, 13, 15, 17]. Then summing those numbers: 11 + 13 is 24, plus 15 makes 39, plus 17 is 56. So the total would be 56.\n\nWait, but let me check again. Let's list all elements:\n\nxs[0] = 9\n\nxs[1] = 10\n\nxs[2] = 11\n\nxs[3] = 12\n\nxs[4] = 13\n\nxs[5] = 14\n\nxs[6] = 15\n\nxs[7] = 16\n\nxs[8] = 17\n\nxs[9] = 18.\n\nSo the slice from index 2 to 9 (exclusive) with step 2. So indices 2, 4, 6, 8. The elements are 11, 13, 15, 17. Sum is 11+13=24, +15=39, +17=56.\n\nSo the answer should be 56. Therefore, ANSWER: 56.\n",
+          "extracted": "56",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              280,
+              32
+            ],
+            [
+              514,
+              64
+            ],
+            [
+              745,
+              96
+            ],
+            [
+              977,
+              128
+            ],
+            [
+              1210,
+              160
+            ],
+            [
+              1442,
+              192
+            ],
+            [
+              1674,
+              224
+            ],
+            [
+              1904,
+              256
+            ],
+            [
+              2123,
+              288
+            ],
+            [
+              2346,
+              320
+            ],
+            [
+              2570,
+              352
+            ],
+            [
+              2800,
+              384
+            ],
+            [
+              3033,
+              416
+            ],
+            [
+              3266,
+              448
+            ],
+            [
+              3500,
+              480
+            ],
+            [
+              3734,
+              512
+            ],
+            [
+              3961,
+              544
+            ],
+            [
+              4184,
+              576
+            ],
+            [
+              4412,
+              608
+            ],
+            [
+              4647,
+              640
+            ],
+            [
+              4887,
+              672
+            ],
+            [
+              5121,
+              704
+            ],
+            [
+              5353,
+              736
+            ],
+            [
+              5588,
+              768
+            ],
+            [
+              5818,
+              800
+            ],
+            [
+              5903,
+              809
+            ]
+          ],
+          "promptTokens": 70
+        },
+        {
+          "taskId": "CODE_TASK_9",
+          "latencyMs": 4221,
+          "accuracy": 1,
+          "score": 3.554,
+          "output": "ANSWER: 20",
+          "ttftMs": 66,
+          "completionTokens": 582,
+          "tokensPerSec": 139.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. I need to trace this Python program and figure out what it prints. Let me start by understanding each part step by step.\n\nFirst, there's a function called f(x) that returns x squared minus 16. So for any input x, the output is x^2 - 16. Then, vals is created using a list comprehension: [f(x) for x in range(9) if x % 2 == 1]. The range here is from 0 to 8 inclusive because range(9) gives numbers 0-8 (since it's exclusive of the end). But wait, the condition is x % 2 == 1. So that means only odd numbers in this range are included.\n\nSo let me list out all the values of x in range(9) and check if they are odd. Let's see:\n\nx ranges from 0 to 8 (inclusive):\n\n0: even → not included\n1: odd → included\n2: even → no\n3: odd → yes\n4: even → no\n5: odd → yes\n6: even → no\n7: odd → yes\n8: even → no\n\nSo the list vals will contain f(1), f(3), f(5), f(7). Let me compute each of those:\n\nf(1) = 1^2 - 16 = 1 - 16 = -15\nf(3) = 9 - 16 = -7\nf(5) = 25 - 16 = 9\nf(7) = 49 - 16 = 33\n\nSo vals is [ -15, -7, 9, 33 ].\n\nThen the sum of these values. Let's add them up:\n\n-15 + (-7) = -22; then +9 → -13; then +33 → 20. So the total sum is 20.\n\nWait, let me check again:\n\n-15 + (-7) is indeed -22. Then adding 9 gives -13. Adding 33 gives 20. Yes. So the answer should be 20.\n\nBut wait, maybe I made a mistake in the list comprehension? Let me confirm. The range is from 0 to 8 inclusive. So numbers are 0,1,2,3,4,5,6,7,8. Then checking if x%2 ==1. So only odd ones: 1,3,5,7. Correct.\n\nSo the list is as I calculated. Summing them gives 20. Therefore, the answer should be ANSWER: 20.\n",
+          "extracted": "20",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              283,
+              32
+            ],
+            [
+              518,
+              64
+            ],
+            [
+              752,
+              96
+            ],
+            [
+              986,
+              128
+            ],
+            [
+              1220,
+              160
+            ],
+            [
+              1454,
+              192
+            ],
+            [
+              1685,
+              224
+            ],
+            [
+              1906,
+              256
+            ],
+            [
+              2125,
+              288
+            ],
+            [
+              2348,
+              320
+            ],
+            [
+              2577,
+              352
+            ],
+            [
+              2814,
+              384
+            ],
+            [
+              3046,
+              416
+            ],
+            [
+              3282,
+              448
+            ],
+            [
+              3517,
+              480
+            ],
+            [
+              3743,
+              512
+            ],
+            [
+              3966,
+              544
+            ],
+            [
+              4206,
+              576
+            ],
+            [
+              4221,
+              577
+            ]
+          ],
+          "promptTokens": 89
+        },
+        {
+          "taskId": "CODE_TASK_10",
+          "latencyMs": 4080,
+          "accuracy": 1,
+          "score": 3.676,
+          "output": "ANSWER: 4328",
+          "ttftMs": 62,
+          "completionTokens": 563,
+          "tokensPerSec": 139.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. I need to trace this Python program and figure out what it prints when called with g(8). Let me start by understanding the code step by step.\n\nThe function g takes an integer n. The result starts as 8. Then there's a loop from 1 to n inclusive. For each i in that range, if i is even (i % 2 == 0), multiply the result by i; otherwise, add i to the result. Finally, return the result.\n\nSo let's go through each iteration step by step for n=8. Let me list out the values of i and compute the result.\n\nStarting with i=1:\n\n- i is odd (since 1%2 is 1). So result += 1. Now result is 8 + 1 = 9.\n\ni=2: even. Multiply by 2. Result becomes 9 * 2 = 18.\n\ni=3: odd. Add 3. 18 + 3 = 21.\n\ni=4: even. Multiply by 4. 21*4=84.\n\ni=5: odd. Add 5. 84+5=89.\n\ni=6: even. Multiply by 6. 89*6=534.\n\ni=7: odd. Add 7. 534 +7=541.\n\ni=8: even. Multiply by 8. 541 *8 = 4328.\n\nSo the final result is 4328. Let me check again to make sure I didn't make a mistake in arithmetic.\n\nWait, let's verify each step:\n\nStart with result = 8.\n\nLoop for i from 1 to 8 (inclusive):\n\ni=1: add 1 → 9\n\ni=2: multiply by 2 → 18\n\ni=3: add 3 → 21\n\ni=4: multiply by 4 → 84\n\ni=5: add 5 → 89\n\ni=6: multiply by 6 → 534 (since 89*6 is 534)\n\ni=7: add 7 → 541\n\ni=8: multiply by 8 → 541 *8. Let's compute that:\n\nWell, 500*8=4000, 41*8=328, total is 4328. Yes.\n\nSo the answer should be 4328. Therefore, ANSWER: 4328.\n",
+          "extracted": "4328",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              288,
+              32
+            ],
+            [
+              520,
+              64
+            ],
+            [
+              753,
+              96
+            ],
+            [
+              984,
+              128
+            ],
+            [
+              1216,
+              160
+            ],
+            [
+              1438,
+              192
+            ],
+            [
+              1660,
+              224
+            ],
+            [
+              1882,
+              256
+            ],
+            [
+              2115,
+              288
+            ],
+            [
+              2347,
+              320
+            ],
+            [
+              2580,
+              352
+            ],
+            [
+              2816,
+              384
+            ],
+            [
+              3053,
+              416
+            ],
+            [
+              3276,
+              448
+            ],
+            [
+              3495,
+              480
+            ],
+            [
+              3723,
+              512
+            ],
+            [
+              3954,
+              544
+            ],
+            [
+              4080,
+              558
+            ]
+          ],
+          "promptTokens": 104
+        },
+        {
+          "taskId": "CODE_TASK_11",
+          "latencyMs": 4900,
+          "accuracy": 1,
+          "score": 3.061,
+          "output": "ANSWER: 68",
+          "ttftMs": 62,
+          "completionTokens": 673,
+          "tokensPerSec": 138.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. I need to trace this Python program and figure out what it prints when called with g(4). Let me start by understanding each part of the code.\n\nFirst, there's a function called g that takes an integer n as input. Inside the function, result starts at 6. Then there's a loop from 1 to n (inclusive) using range(1, n+1). So for n=4, the loop runs i from 1 to 4.\n\nLet me go step by step. Let's list out each iteration:\n\ni = 1: since it's odd (1%2 is 1), result += 1. Original result was 6. Now 6 + 1 = 7.\n\ni=2: even, so multiply by 2. 7 * 2 = 14.\n\ni=3: odd again. Add 3 to 14 → 17.\n\ni=4: even. Multiply by 4. 17*4=68.\n\nThen return result which is 68. So the print statement would output 68. Let me check that again.\n\nWait, let's make sure I didn't skip any steps. The loop runs for i from 1 to 4 inclusive. Each time, check if even or odd. Multiply or add. Starting with 6. Yes, so after all iterations, the result is 6*2*3*4 = 6*24=144? Wait wait no! Wait 6 multiplied by 2 (i=2) gives 12, then times 3 (i=3) gives 36, times 4 (i=4) gives 144. But earlier I thought it was 68. Oh wait, maybe I made a mistake here.\n\nWait let me recalculate:\n\nOriginal result is 6.\n\nFirst iteration i=1: since odd, add 1 → 7.\n\nSecond iteration i=2: even, multiply by 2 → 7*2=14.\n\nThird iteration i=3: odd, add 3 → 14+3=17.\n\nFourth iteration i=4: even, multiply by 4 → 17*4=68. Oh right! So the result is 68. But why did I think it was 144? Because maybe I confused the order of operations. Wait no, because when you do 2*3*4, that's 24, but here it's multiplied by 2 first. Let me check again:\n\nOriginal code: result *= i if even, else result +=i.\n\nSo for i=1 (odd), add 1 → 7.\n\nThen multiply by 2 (even) → 7*2=14.\n\nMultiply by 3 (odd) → 14+3=17.\n\nMultiply by 4 (even) → 17*4=68. Yes, that's correct. So the final result is 68. Therefore, when called with g(4), the print statement would output 68. So ANSWER: 68.\n",
+          "extracted": "68",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              288,
+              32
+            ],
+            [
+              520,
+              64
+            ],
+            [
+              756,
+              96
+            ],
+            [
+              988,
+              128
+            ],
+            [
+              1213,
+              160
+            ],
+            [
+              1434,
+              192
+            ],
+            [
+              1659,
+              224
+            ],
+            [
+              1890,
+              256
+            ],
+            [
+              2122,
+              288
+            ],
+            [
+              2354,
+              320
+            ],
+            [
+              2586,
+              352
+            ],
+            [
+              2817,
+              384
+            ],
+            [
+              3044,
+              416
+            ],
+            [
+              3267,
+              448
+            ],
+            [
+              3489,
+              480
+            ],
+            [
+              3725,
+              512
+            ],
+            [
+              3961,
+              544
+            ],
+            [
+              4198,
+              576
+            ],
+            [
+              4437,
+              608
+            ],
+            [
+              4677,
+              640
+            ],
+            [
+              4900,
+              668
+            ]
+          ],
+          "promptTokens": 104
+        },
+        {
+          "taskId": "CODE_TASK_12",
+          "latencyMs": 11734,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 19",
+          "ttftMs": 63,
+          "completionTokens": 1526,
+          "tokensPerSec": 130.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. I need to trace this Python program and figure out what it prints. Let me start by understanding each part of the code.\n\nFirst, there's initialization: n is set to 18, steps starts at 0. Then there's a while loop that continues as long as n is not equal to 1. Inside the loop, if n is even (n % 2 == 0), then n becomes divided by 2. Otherwise, it becomes 3 times n plus 1. And each time this operation happens, steps increases by 1.\n\nSo let's simulate this step by step. Let me start with n = 18 and steps = 0.\n\nFirst iteration:\nn is 18. Since 18 is even (divisible by 2), we do n = 18 // 2 = 9. Steps becomes 1.\n\nSecond iteration:\nn is now 9. Check if it's even? No, because 9 divided by 2 is 4.5. So instead of dividing by 2, we multiply by 3 and add 1: 3*9 +1 = 28. Steps increases to 2.\n\nThird iteration:\nn is 28. Even again. Divide by 2: 14. Steps becomes 3.\n\nFourth iteration:\nn is 14. Still even. Divide by 2: 7. Steps 4.\n\nFifth iteration:\nn is 7. Odd, so compute 3*7 +1 = 22. Steps 5.\n\nSixth iteration:\nn is 22. Even again. Divide by 2: 11. Steps 6.\n\nSeventh iteration:\nn is 11. Odd. Multiply by 3 and add 1: 3*11+1=34. Steps 7.\n\nEighth iteration:\nn is 34. Even. Divide by 2: 17. Steps 8.\n\nNinth iteration:\nn is 17. Odd. Compute 3*17 +1 = 52. Steps 9.\n\nTenth iteration:\nn is 52. Even. Divide by 2: 26. Steps 10.\n\nEleventh iteration:\nn is 26. Even again. Divide by 2: 13. Steps 11.\n\nTwelfth iteration:\nn is 13. Odd. Multiply by 3 and add 1: 40. Steps 12.\n\nThirteenth iteration:\nn is 40. Even. Divide by 2: 20. Steps 13.\n\nFourteenth iteration:\nn is 20. Even. Divide by 2: 10. Steps 14.\n\nFifteenth iteration:\nn is 10. Even. Divide by 2: 5. Steps 15.\n\nSixteenth iteration:\nn is 5. Odd. Multiply by 3 and add 1: 16. Steps 16.\n\nSeventeenth iteration:\nn is 16. Even. Divide by 2: 8. Steps 17.\n\nEighteenth iteration:\nn is 8. Even. Divide by 2: 4. Steps 18.\n\nNineteenth iteration:\nn is 4. Even. Divide by 2: 2. Steps 19.\n\nTwentieth iteration:\nn is 2. Even. Divide by 2: 1. Now, the loop condition checks if n != 1. Since it's now 1, the loop stops.\n\nSo steps was incremented 18 times before the loop ends. Wait, let me count again to make sure I didn't skip any steps. Let me recount:\n\nStarting from step 0 (initial), each time after the loop condition is checked. So when n becomes 1, the loop exits. How many iterations did it take?\n\nLet's see: The initial value was 18. Each iteration reduces it by half or multiplies by 3 and adds 1. Let me count how many steps until it reaches 1.\n\nBut maybe there's a pattern here. For example, this is the Collatz conjecture, which is the well-known problem where each step applies the function f(n) = n//2 if even, else 3n+1. The number of steps required to reach 1 from any starting value can vary. But in our case, since we start at 18 and keep doing this until it reaches 1, how many steps?\n\nLet me recount:\n\nOriginal: 18 →9 (step 1)\n→28 (step 2)\n→14 (3)\n→7 (4)\n→22 (5)\n→11 (6)\n→34 (7)\n→17 (8)\n→52 (9)\n→26 (10)\n→13 (11)\n→40 (12)\n→20 (13)\n→10 (14)\n→5 (15)\n→16 (16)\n→8 (17)\n→4 (18)\n→2 (19)\n→1 (loop ends here).\n\nYes, that's 19 steps. So the answer would be 19.\n\nWait, but when I counted earlier, after step 19, n becomes 1 and the loop stops. So steps is incremented 19 times? Let me check again:\n\nOriginal steps: 0\n\nAfter first iteration (step 1): steps=1\n...\nAfter 18th iteration (steps=18), then the loop checks if n !=1. At step 19, it becomes 1 and stops.\n\nSo total steps is 19? Because each time inside the loop, steps increases by 1. So starting from 0, after 19 iterations, steps would be 19. Therefore, the answer should be 19.\n\nBut let me check again step by step to make sure I didn't count wrong.\n\nLet me list all the steps:\n\nStep 0: n=18, steps=0\n\nAfter first iteration (step 1): n=9, steps=1\n\nSecond: 28, steps=2\n\nThird: 14, steps=3\n\nFourth:7, steps=4\n\nFifth:22, steps=5\n\nSixth:11, steps=6\n\nSeventh:34, steps=7\n\nEighth:17, steps=8\n\nNinth:52, steps=9\n\nTenth:26, steps=10\n\nEleventh:13, steps=11\n\nTwelfth:40, steps=12\n\nThirteenth:20, steps=13\n\nFourteenth:10, steps=14\n\nFifteenth:5, steps=15\n\nSixteenth:16, steps=16\n\nSeventeenth:8, steps=17\n\nEighteenth:4, steps=18\n\nNineteenth:2, steps=19\n\nYes, that's 19 steps. So the answer is 19.\n\nSo ANSWER: 19\n",
+          "extracted": "19",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              278,
+              32
+            ],
+            [
+              500,
+              64
+            ],
+            [
+              732,
+              96
+            ],
+            [
+              964,
+              128
+            ],
+            [
+              1197,
+              160
+            ],
+            [
+              1430,
+              192
+            ],
+            [
+              1663,
+              224
+            ],
+            [
+              1889,
+              256
+            ],
+            [
+              2112,
+              288
+            ],
+            [
+              2339,
+              320
+            ],
+            [
+              2569,
+              352
+            ],
+            [
+              2801,
+              384
+            ],
+            [
+              3040,
+              416
+            ],
+            [
+              3273,
+              448
+            ],
+            [
+              3506,
+              480
+            ],
+            [
+              3735,
+              512
+            ],
+            [
+              3958,
+              544
+            ],
+            [
+              4181,
+              576
+            ],
+            [
+              4409,
+              608
+            ],
+            [
+              4645,
+              640
+            ],
+            [
+              4880,
+              672
+            ],
+            [
+              5115,
+              704
+            ],
+            [
+              5347,
+              736
+            ],
+            [
+              5584,
+              768
+            ],
+            [
+              5811,
+              800
+            ],
+            [
+              6060,
+              832
+            ],
+            [
+              6322,
+              864
+            ],
+            [
+              6588,
+              896
+            ],
+            [
+              6856,
+              928
+            ],
+            [
+              7123,
+              960
+            ],
+            [
+              7390,
+              992
+            ],
+            [
+              7648,
+              1024
+            ],
+            [
+              7898,
+              1056
+            ],
+            [
+              8152,
+              1088
+            ],
+            [
+              8417,
+              1120
+            ],
+            [
+              8683,
+              1152
+            ],
+            [
+              8950,
+              1184
+            ],
+            [
+              9216,
+              1216
+            ],
+            [
+              9479,
+              1248
+            ],
+            [
+              9734,
+              1280
+            ],
+            [
+              9990,
+              1312
+            ],
+            [
+              10255,
+              1344
+            ],
+            [
+              10521,
+              1376
+            ],
+            [
+              10788,
+              1408
+            ],
+            [
+              11055,
+              1440
+            ],
+            [
+              11318,
+              1472
+            ],
+            [
+              11572,
+              1504
+            ],
+            [
+              11734,
+              1521
+            ]
+          ],
+          "promptTokens": 99
+        }
+      ],
+      "runtime": {
+        "modelId": "qwen3-0.6b",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "qwen3"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 2,
+      "horseId": "llama32_1b",
+      "name": "Llama 3.2 1B",
+      "accuracy": 0.17,
+      "clears": 2,
+      "fences": 12,
+      "faults": 40,
+      "partial": 2,
+      "tokens": 3214,
+      "avgLatencyMs": 2450,
+      "judgeScore": 10.791,
+      "finalTimeSeconds": 29.39,
+      "tasks": [
+        {
+          "taskId": "CODE_TASK_1",
+          "latencyMs": 2746,
+          "accuracy": 1,
+          "score": 5.462,
+          "output": "To trace this Python program line by line and understand what it does, let's go through it step by step:\n\n1. `stock = {\"apple\": 26, \"pear\": 17, \"fig\": 27}`:\n   - This line initializes a dictionary called `stock` with three key-value pairs: `\"apple\"` with value `26`, `\"pear\"` with value `17`, and `\"fig\"` with value `27`.\n\n2. `stock[\"pear\"] += 16`:\n   - This line adds `16` to the current value of `\"pear\"`. Since `\"pear\"` is currently `17`, it becomes `33`.\n   - The dictionary now looks like this: `\"apple\": 26, \"pear\": 33, \"fig\": 27\".\n\n3. `stock[\"apple\"] -= 3`:\n   - This line subtracts `3` from the current value of `\"apple\"`. Since `\"apple\"` is currently `26`, it becomes `23`.\n   - The dictionary now looks like this: `\"apple\": 23, \"pear\": 33, \"fig\": 27\".\n\n4. `print(max(stock.values()))`:\n   - This line prints out the maximum value in the values of all keys in the `stock` dictionary.\n   - Since the current values are `23`, `33`, and `27`, the maximum is `33`.\n\nTherefore, the program will print: ANSWER: 33",
+          "ttftMs": 56,
+          "completionTokens": 298,
+          "tokensPerSec": 110.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "33",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              344,
+              32
+            ],
+            [
+              631,
+              64
+            ],
+            [
+              919,
+              96
+            ],
+            [
+              1208,
+              128
+            ],
+            [
+              1484,
+              160
+            ],
+            [
+              1763,
+              192
+            ],
+            [
+              2057,
+              224
+            ],
+            [
+              2353,
+              256
+            ],
+            [
+              2651,
+              288
+            ],
+            [
+              2746,
+              297
+            ]
+          ],
+          "promptTokens": 92
+        },
+        {
+          "taskId": "CODE_TASK_2",
+          "latencyMs": 2874,
+          "accuracy": 0,
+          "score": 0,
+          "output": "To trace this Python program line by line and understand what it does, let's go through it step by step:\n\n1. `total = 0` - This line initializes a variable named `total` to zero.\n\n2. `for i in range(3, 11):` - This line starts a loop that will iterate over the numbers from 3 up to but not including 11 (since the upper limit of a `range()` function is exclusive). The variable `i` represents each number in this sequence.\n\n3. `if i % 3 == 0:` - Inside the loop, this line checks whether the current value of `i` is divisible by 3 without leaving a remainder. If it is, then the condition is true and we proceed to the next iteration of the loop.\n\n4. `total += i` - After checking if `i` meets the condition, this line adds `i` to the running total. This means that for each number in the sequence (3 through 10), we add it to a running sum.\n\n5. `print(total)` - Finally, after all numbers have been processed and their sums calculated, this line prints out the final value of the total variable.\n\nSo, when you run this program, it will print: \n```python\n ANSWER: 60\n```\n\nThis is because we're adding up the multiples of 3 from 3 to 9 (which are 6, 9, and 12), then adding those numbers together to get a total of 60.",
+          "ttftMs": 43,
+          "completionTokens": 317,
+          "tokensPerSec": 111.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "60",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              323,
+              32
+            ],
+            [
+              599,
+              64
+            ],
+            [
+              874,
+              96
+            ],
+            [
+              1162,
+              128
+            ],
+            [
+              1453,
+              160
+            ],
+            [
+              1745,
+              192
+            ],
+            [
+              2040,
+              224
+            ],
+            [
+              2333,
+              256
+            ],
+            [
+              2615,
+              288
+            ],
+            [
+              2874,
+              316
+            ]
+          ],
+          "promptTokens": 84
+        },
+        {
+          "taskId": "CODE_TASK_3",
+          "latencyMs": 3146,
+          "accuracy": 0,
+          "score": 0,
+          "output": "To trace this Python program line by line and understand what it does, let's go through it step by step:\n\n1. `total = 0` - This line initializes a variable named `total` to zero.\n\n2. `for i in range(10, 29):` - This line starts a loop that will iterate over the numbers from 10 up to but not including 30 (since the upper limit of a `range()` function is exclusive). The variable `i` represents each number being iterated over.\n\n3. `if i % 2 == 0:` - Inside the loop, this line checks whether the current number `i` is even or odd by using the modulo operator (`%`). If `i` leaves a remainder of 0 when divided by 2 (which means it's an even number), then the condition `i % 2 == 0` will be true.\n\n4. `total += i` - This line adds the current value of `i` to the running total `total`. The reason for adding is not explicitly stated, but based on the context and the fact that we're trying to calculate a sum of even numbers up to 28 (since 29 is odd), it's likely intended to accumulate these values.\n\n5. `print(total)` - This line prints the final value of `total`, which represents the sum of all even numbers from 10 to 28.\n\nSo, when we run this program, it will print:\n\n```\n0\n2\n4\n6\n8\n10\n12\n14\n16\n18\n20\n22\n24\n26\n28\n```\n\nANSWER: 106",
+          "ttftMs": 42,
+          "completionTokens": 343,
+          "tokensPerSec": 110.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "106",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              322,
+              32
+            ],
+            [
+              610,
+              64
+            ],
+            [
+              898,
+              96
+            ],
+            [
+              1187,
+              128
+            ],
+            [
+              1470,
+              160
+            ],
+            [
+              1746,
+              192
+            ],
+            [
+              2036,
+              224
+            ],
+            [
+              2333,
+              256
+            ],
+            [
+              2630,
+              288
+            ],
+            [
+              2930,
+              320
+            ],
+            [
+              3146,
+              342
+            ]
+          ],
+          "promptTokens": 84
+        },
+        {
+          "taskId": "CODE_TASK_4",
+          "latencyMs": 2815,
+          "accuracy": 1,
+          "score": 5.329,
+          "output": "To trace this Python program line by line and understand what it does, let's go through it step by step:\n\n1. `stock = {\"apple\": 26, \"pear\": 20, \"fig\": 28}`:\n   - This line initializes a dictionary called `stock` with three key-value pairs: `\"apple\"` with value `26`, `\"pear\"` with value `20`, and `\"fig\"` with value `28`.\n\n2. `stock[\"pear\"] += 15`:\n   - This line adds `15` to the current value of `\"pear\"`. Since `\"pear\"` is currently `20`, it becomes `35`.\n   - The dictionary now looks like this: `\"apple\": 26, \"pear\": 35, \"fig\": 28`.\n\n3. `stock[\"apple\"] -= 8`:\n   - This line subtracts `8` from the current value of `\"apple\"`. Since `\"apple\"` is currently `26`, it becomes `18`.\n   - The dictionary now looks like this: `\"apple\": 18, \"pear\": 35, \"fig\": 28`.\n\n4. `print(max(stock.values()))`:\n   - This line prints out the maximum value in the values of all keys in the `stock` dictionary.\n   - Since the current values are `18`, `35`, and `28`, the maximum is `35`.\n   - The program outputs: `35`\n\nTherefore, the final answer to this task is:\n\nANSWER: 35",
+          "ttftMs": 54,
+          "completionTokens": 310,
+          "tokensPerSec": 111.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "35",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              322,
+              32
+            ],
+            [
+              595,
+              64
+            ],
+            [
+              882,
+              96
+            ],
+            [
+              1170,
+              128
+            ],
+            [
+              1459,
+              160
+            ],
+            [
+              1752,
+              192
+            ],
+            [
+              2040,
+              224
+            ],
+            [
+              2321,
+              256
+            ],
+            [
+              2609,
+              288
+            ],
+            [
+              2815,
+              309
+            ]
+          ],
+          "promptTokens": 92
+        },
+        {
+          "taskId": "CODE_TASK_5",
+          "latencyMs": 1560,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Let's trace the code step by step:\n\n1. `word = \"committee\"`:\n   - Assigns the string `\"committee\"` to a variable named `word`.\n\n2. `print(word.count(\"e\") * len(word))`:\n   - Calls the `count()` method on the `word` variable, which returns the number of occurrences of the character `\"e\"`.\n   - Multiplies this count by the length of the string (`len(word)`), effectively multiplying the count by the total number of characters in the string.\n\n3. The result is printed:\n   - Since there are 2 occurrences of the letter \"e\" and a total of 8 characters (5 letters + 3 spaces) in the string `\"committee\"`, the multiplication yields `2 * 8 = 16`.\n\nTherefore, the program prints `16`.",
+          "ttftMs": 40,
+          "completionTokens": 172,
+          "tokensPerSec": 112.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "16",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              322,
+              32
+            ],
+            [
+              610,
+              64
+            ],
+            [
+              900,
+              96
+            ],
+            [
+              1180,
+              128
+            ],
+            [
+              1457,
+              160
+            ],
+            [
+              1560,
+              171
+            ]
+          ],
+          "promptTokens": 66
+        },
+        {
+          "taskId": "CODE_TASK_6",
+          "latencyMs": 1678,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Let's trace it line by line:\n\n1. `nums = [10, 46, 9, 8, 28, 13]`: This line creates a list called `nums` with six elements.\n2. `nums.sort()`: This line sorts the elements in the list in ascending order using Python's built-in sorting function (which is stable). The sorted list becomes `nums = [8, 9, 10, 28, 46, 13]`.\n3. `print(nums[0] + nums[-2])`: This line prints the sum of the first and last elements in the sorted list.\n\nNow, let's calculate the sum:\n\n* The first element is `nums[0] = 8`\n* The last element is `nums[-2] = 46`\n\nSo, the sum is: `8 + 46 = 54`",
+          "ttftMs": 40,
+          "completionTokens": 183,
+          "tokensPerSec": 111.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "54",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              326,
+              32
+            ],
+            [
+              613,
+              64
+            ],
+            [
+              903,
+              96
+            ],
+            [
+              1193,
+              128
+            ],
+            [
+              1477,
+              160
+            ],
+            [
+              1678,
+              182
+            ]
+          ],
+          "promptTokens": 84
+        },
+        {
+          "taskId": "CODE_TASK_7",
+          "latencyMs": 2516,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Let's trace the code step by step:\n\n1. `xs = list(range(9, 19))`\n   - This line creates a list of numbers from 9 to 18 (inclusive) using the range function.\n   - The result is assigned to the variable `xs`.\n\n2. `print(sum(xs[1:9:2])`\n   - This line attempts to calculate the sum of every other element in the list starting from index 1, with a step size of 2.\n   - However, there are two issues here:\n     * The start index is incorrect (should be 0, not 1). \n     * The end index should also be correct. Since we're stepping by 2, it will go up to the last even number in the list which is 18.\n\n3. `print(sum(xs[1:9:2])`\n   - This line attempts to calculate the sum of every other element in the list starting from index 1, with a step size of 2.\n   - Since we're stepping by 2 and start at index 1, it will go up to index 8 (18/2 = 9). \n   - The sum of these elements is: 10 + 12 + 14 + 16 + 18 = 70.\n\nTherefore, the program prints `70`.",
+          "ttftMs": 40,
+          "completionTokens": 278,
+          "tokensPerSec": 111.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "70",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              309,
+              32
+            ],
+            [
+              598,
+              64
+            ],
+            [
+              886,
+              96
+            ],
+            [
+              1172,
+              128
+            ],
+            [
+              1459,
+              160
+            ],
+            [
+              1741,
+              192
+            ],
+            [
+              2019,
+              224
+            ],
+            [
+              2309,
+              256
+            ],
+            [
+              2516,
+              277
+            ]
+          ],
+          "promptTokens": 71
+        },
+        {
+          "taskId": "CODE_TASK_8",
+          "latencyMs": 1814,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Let's trace the code step by step:\n\n1. `xs = list(range(9, 19))`\n   - This line creates a list of numbers from 9 to 18 (inclusive) using the range function.\n   - The result is assigned to the variable `xs`.\n\n2. `print(sum(xs[2:9:2])`\n   - This line uses slicing to extract a subset of elements from `xs`.\n   - The syntax `[start:stop:step]` means \"start at index 2, stop at index 8 (exclusive), and step by 2\".\n   - So, `xs[2:9:2]` will be the list `[3, 5, 7, 9]`.\n   - The `sum()` function adds up all elements in this list.\n   - Therefore, `print(sum(xs[2:9:2]))` will print the sum of these numbers.\n\nThe final answer is:\n\nANSWER: 45",
+          "ttftMs": 29,
+          "completionTokens": 203,
+          "tokensPerSec": 113.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "45",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              309,
+              32
+            ],
+            [
+              597,
+              64
+            ],
+            [
+              884,
+              96
+            ],
+            [
+              1158,
+              128
+            ],
+            [
+              1430,
+              160
+            ],
+            [
+              1714,
+              192
+            ],
+            [
+              1814,
+              202
+            ]
+          ],
+          "promptTokens": 71
+        },
+        {
+          "taskId": "CODE_TASK_9",
+          "latencyMs": 2359,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Let's trace the program line by line:\n\n```python\ndef f(x):\n    return x * x - 16\n```\nThis defines a function `f` that takes one argument `x`. The function returns the value of `x` squared minus 16.\n\n```python\nvals = [f(x) for x in range(9) if x % 2 == 1]\n```\nThis line uses a list comprehension to create a new list called `vals`. It does this by iterating over all numbers from 0 to 8 (inclusive), and for each number, it calls the function `f` with that number as an argument. If the remainder of the division of the number by 2 is not equal to 1 (i.e., if the number is odd), then the result of calling `f` is added to the list.\n\n```python\nprint(sum(vals))\n```\nThis line prints the sum of all elements in the list `vals`. \n\nSo, let's put it all together:\n\n```python\ndef f(x):\n    return x * x - 16\n\nvals = [f(x) for x in range(9) if x % 2 == 1]\nprint(sum(vals))\n```\n\nANSWER: 64",
+          "ttftMs": 42,
+          "completionTokens": 258,
+          "tokensPerSec": 110.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "64",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              321,
+              32
+            ],
+            [
+              609,
+              64
+            ],
+            [
+              896,
+              96
+            ],
+            [
+              1178,
+              128
+            ],
+            [
+              1458,
+              160
+            ],
+            [
+              1744,
+              192
+            ],
+            [
+              2042,
+              224
+            ],
+            [
+              2340,
+              256
+            ],
+            [
+              2359,
+              257
+            ]
+          ],
+          "promptTokens": 90
+        },
+        {
+          "taskId": "CODE_TASK_10",
+          "latencyMs": 3731,
+          "accuracy": 0,
+          "score": 0,
+          "output": "To trace this Python program line by line, let's go through it step by step:\n\n1. `def g(n):` - This defines a function named `g` that takes one argument `n`.\n\n2. `result = 8` - Initializes the variable `result` to 8.\n\n3. `for i in range(1, n + 1):` - Starts a loop from 1 up to and including `n`. The number of iterations is determined by `n`, so this loop will run for `n` numbers.\n\n4. `if i % 2 == 0:` - Checks if the current iteration `i` is even (i.e., divisible by 2 without remainder).\n\n5. `result *= i` - If `i` is even, multiplies the value of `result` by `i`.\n\n6. `else: result += i` - If `i` is odd, adds `i` to the current value of `result`.\n\n7. `return result` - Returns the final value of `result`, which is the sum or product of all numbers from 1 up to and including `n`.\n\n8. `print(g(8))` - Calls the function `g` with argument `8` and prints its return value.\n\nNow, let's analyze what happens when we run this program:\n\n- When `n = 8`, the loop runs for 8 numbers (from 1 to 8).\n- For each number in the range:\n    - The first even number is 2. So, `result` becomes 8.\n    - The second even number is 4. So, `result` becomes 32.\n    - The third even number is 6. So, `result` becomes 192.\n- Since there are no odd numbers in the range (1 to 8), all additions are ignored.\n\nTherefore, when we run this program with `n = 8`, it prints: **192**",
+          "ttftMs": 55,
+          "completionTokens": 406,
+          "tokensPerSec": 110.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "192",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              334,
+              32
+            ],
+            [
+              619,
+              64
+            ],
+            [
+              889,
+              96
+            ],
+            [
+              1164,
+              128
+            ],
+            [
+              1457,
+              160
+            ],
+            [
+              1752,
+              192
+            ],
+            [
+              2048,
+              224
+            ],
+            [
+              2349,
+              256
+            ],
+            [
+              2639,
+              288
+            ],
+            [
+              2925,
+              320
+            ],
+            [
+              3226,
+              352
+            ],
+            [
+              3523,
+              384
+            ],
+            [
+              3731,
+              405
+            ]
+          ],
+          "promptTokens": 106
+        },
+        {
+          "taskId": "CODE_TASK_11",
+          "latencyMs": 4050,
+          "accuracy": 0,
+          "score": 0,
+          "output": "To trace this Python program line by line, let's go through it step by step:\n\n1. `def g(n):` - This defines a function named `g` that takes one argument `n`.\n\n2. `result = 6` - Initializes the variable `result` to 6.\n\n3. `for i in range(1, n + 1):` - Starts a loop from 1 up to and including `n`. The number of iterations is determined by `n`, so if `n` is 4, this loop will run 4 times.\n\n4. `if i % 2 == 0:` - Checks whether the current iteration `i` is even (i.e., divisible by 2 without remainder). If it is, then:\n\n   - The value of `result` is multiplied by `i`. This means that any even number in the sequence will be added to `result`.\n\n5. `else: result += i` - If `i` is odd, then `result` is incremented by `i`. This effectively adds each odd number from 1 up to and including `n` to `result`.\n\n6. `return result` - After all iterations are complete, the function returns the final value of `result`, which is the sum of all numbers in the sequence.\n\n7. `print(g(4))` - Calls the function with argument `4` (the input number) and prints the output.\n\nNow that we've gone through each line, let's analyze what happens when we run this program:\n\n- When `n = 4`, the loop runs four times:\n    - First iteration: `i = 1`, so `result = result * 1 = 6`.\n    - Second iteration: `i = 2`, so `result = 6 + 2 = 8`.\n    - Third iteration: `i = 3`, so `result = 8 + 3 = 11`.\n    - Fourth iteration: `i = 4`, so `result = 11 + 4 = 15`.\n\n- Therefore, the final output of the program is `15`.",
+          "ttftMs": 55,
+          "completionTokens": 440,
+          "tokensPerSec": 109.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "15",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              334,
+              32
+            ],
+            [
+              621,
+              64
+            ],
+            [
+              898,
+              96
+            ],
+            [
+              1175,
+              128
+            ],
+            [
+              1465,
+              160
+            ],
+            [
+              1759,
+              192
+            ],
+            [
+              2054,
+              224
+            ],
+            [
+              2351,
+              256
+            ],
+            [
+              2644,
+              288
+            ],
+            [
+              2929,
+              320
+            ],
+            [
+              3222,
+              352
+            ],
+            [
+              3521,
+              384
+            ],
+            [
+              3822,
+              416
+            ],
+            [
+              4050,
+              439
+            ]
+          ],
+          "promptTokens": 106
+        },
+        {
+          "taskId": "CODE_TASK_12",
+          "latencyMs": 106,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 108",
+          "ttftMs": 60,
+          "completionTokens": 6,
+          "tokensPerSec": 108.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "108",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              106,
+              5
+            ]
+          ],
+          "promptTokens": 100
+        }
+      ],
+      "runtime": {
+        "modelId": "llama-3.2-1b-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "llama"
+      },
+      "pedigree": {
+        "bloodline": "Llama",
+        "stable": "Meta AI",
+        "silks": {
+          "primary": "#0064e0",
+          "secondary": "#ffffff"
+        }
+      }
+    },
+    {
+      "position": 3,
+      "horseId": "smollm2_360m",
+      "name": "SmolLM2 360M",
+      "accuracy": 0,
+      "clears": 0,
+      "fences": 12,
+      "faults": 48,
+      "partial": 0,
+      "tokens": 115,
+      "avgLatencyMs": 75,
+      "judgeScore": 0,
+      "finalTimeSeconds": 0.89,
+      "tasks": [
+        {
+          "taskId": "CODE_TASK_1",
+          "latencyMs": 94,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 40",
+          "ttftMs": 46,
+          "completionTokens": 8,
+          "tokensPerSec": 145.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "40",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              94,
+              7
+            ]
+          ],
+          "promptTokens": 129
+        },
+        {
+          "taskId": "CODE_TASK_2",
+          "latencyMs": 63,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 9",
+          "ttftMs": 27,
+          "completionTokens": 7,
+          "tokensPerSec": 166.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "9",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              63,
+              6
+            ]
+          ],
+          "promptTokens": 113
+        },
+        {
+          "taskId": "CODE_TASK_3",
+          "latencyMs": 65,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 55",
+          "ttftMs": 24,
+          "completionTokens": 8,
+          "tokensPerSec": 170.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "55",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              65,
+              7
+            ]
+          ],
+          "promptTokens": 114
+        },
+        {
+          "taskId": "CODE_TASK_4",
+          "latencyMs": 67,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 32",
+          "ttftMs": 28,
+          "completionTokens": 8,
+          "tokensPerSec": 179.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "32",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              67,
+              7
+            ]
+          ],
+          "promptTokens": 129
+        },
+        {
+          "taskId": "CODE_TASK_5",
+          "latencyMs": 71,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 1024",
+          "ttftMs": 22,
+          "completionTokens": 10,
+          "tokensPerSec": 183.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "1024",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              71,
+              9
+            ]
+          ],
+          "promptTokens": 97
+        },
+        {
+          "taskId": "CODE_TASK_6",
+          "latencyMs": 166,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: [46, 9, 8, 13, 10, 28]",
+          "ttftMs": 27,
+          "completionTokens": 27,
+          "tokensPerSec": 187.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "[46, 9, 8, 13, 10, 28]",
+          "extraction": "hedged",
+          "streamMarks": [
+            [
+              165,
+              26
+            ]
+          ],
+          "promptTokens": 119
+        },
+        {
+          "taskId": "CODE_TASK_7",
+          "latencyMs": 61,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: <answer>",
+          "ttftMs": 23,
+          "completionTokens": 8,
+          "tokensPerSec": 184.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "<answer>",
+          "extraction": "tagged-unparsed",
+          "streamMarks": [
+            [
+              61,
+              7
+            ]
+          ],
+          "promptTokens": 103
+        },
+        {
+          "taskId": "CODE_TASK_8",
+          "latencyMs": 56,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: <answer>",
+          "ttftMs": 20,
+          "completionTokens": 8,
+          "tokensPerSec": 194.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "<answer>",
+          "extraction": "tagged-unparsed",
+          "streamMarks": [
+            [
+              56,
+              7
+            ]
+          ],
+          "promptTokens": 103
+        },
+        {
+          "taskId": "CODE_TASK_9",
+          "latencyMs": 64,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 30",
+          "ttftMs": 26,
+          "completionTokens": 8,
+          "tokensPerSec": 184.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "30",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              64,
+              7
+            ]
+          ],
+          "promptTokens": 124
+        },
+        {
+          "taskId": "CODE_TASK_10",
+          "latencyMs": 64,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 56",
+          "ttftMs": 26,
+          "completionTokens": 8,
+          "tokensPerSec": 184.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "56",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              63,
+              7
+            ]
+          ],
+          "promptTokens": 133
+        },
+        {
+          "taskId": "CODE_TASK_11",
+          "latencyMs": 64,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 16",
+          "ttftMs": 27,
+          "completionTokens": 8,
+          "tokensPerSec": 189.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "16",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              64,
+              7
+            ]
+          ],
+          "promptTokens": 133
+        },
+        {
+          "taskId": "CODE_TASK_12",
+          "latencyMs": 59,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 7",
+          "ttftMs": 26,
+          "completionTokens": 7,
+          "tokensPerSec": 181.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "7",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              59,
+              6
+            ]
+          ],
+          "promptTokens": 128
+        }
+      ],
+      "runtime": {
+        "modelId": "smollm2-360m-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "llama"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 4,
+      "horseId": "qwen25_05b",
+      "name": "Qwen 2.5 0.5B",
+      "accuracy": 0,
+      "clears": 0,
+      "fences": 12,
+      "faults": 48,
+      "partial": 0,
+      "tokens": 123,
+      "avgLatencyMs": 88,
+      "judgeScore": 0,
+      "finalTimeSeconds": 1.06,
+      "tasks": [
+        {
+          "taskId": "CODE_TASK_1",
+          "latencyMs": 85,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 40",
+          "ttftMs": 37,
+          "completionTokens": 7,
+          "tokensPerSec": 125,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "40",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              85,
+              6
+            ]
+          ],
+          "promptTokens": 115
+        },
+        {
+          "taskId": "CODE_TASK_2",
+          "latencyMs": 68,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 60",
+          "ttftMs": 27,
+          "completionTokens": 7,
+          "tokensPerSec": 146.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "60",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              68,
+              6
+            ]
+          ],
+          "promptTokens": 104
+        },
+        {
+          "taskId": "CODE_TASK_3",
+          "latencyMs": 161,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: The program prints the sum of all even numbers from 10 to 28.",
+          "ttftMs": 24,
+          "completionTokens": 22,
+          "tokensPerSec": 153.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The program prints the sum of all even numbers from 10 to 28",
+          "extraction": "hedged",
+          "streamMarks": [
+            [
+              161,
+              21
+            ]
+          ],
+          "promptTokens": 105
+        },
+        {
+          "taskId": "CODE_TASK_4",
+          "latencyMs": 70,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: max(stock.values())",
+          "ttftMs": 24,
+          "completionTokens": 8,
+          "tokensPerSec": 152.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "max(stock.values())",
+          "extraction": "tagged-unparsed",
+          "streamMarks": [
+            [
+              70,
+              7
+            ]
+          ],
+          "promptTokens": 115
+        },
+        {
+          "taskId": "CODE_TASK_5",
+          "latencyMs": 64,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 12",
+          "ttftMs": 23,
+          "completionTokens": 7,
+          "tokensPerSec": 146.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "12",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              64,
+              6
+            ]
+          ],
+          "promptTokens": 85
+        },
+        {
+          "taskId": "CODE_TASK_6",
+          "latencyMs": 64,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 57",
+          "ttftMs": 24,
+          "completionTokens": 7,
+          "tokensPerSec": 150,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "57",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              64,
+              6
+            ]
+          ],
+          "promptTokens": 107
+        },
+        {
+          "taskId": "CODE_TASK_7",
+          "latencyMs": 63,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 45",
+          "ttftMs": 23,
+          "completionTokens": 7,
+          "tokensPerSec": 150,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "45",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              63,
+              6
+            ]
+          ],
+          "promptTokens": 91
+        },
+        {
+          "taskId": "CODE_TASK_8",
+          "latencyMs": 59,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 45",
+          "ttftMs": 17,
+          "completionTokens": 7,
+          "tokensPerSec": 142.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "45",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              59,
+              6
+            ]
+          ],
+          "promptTokens": 91
+        },
+        {
+          "taskId": "CODE_TASK_9",
+          "latencyMs": 223,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: The program prints the sum of all values obtained by applying the function `f(x)` to even numbers from 0 to 8.",
+          "ttftMs": 29,
+          "completionTokens": 31,
+          "tokensPerSec": 154.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The program prints the sum of all values obtained by applying the function f(x) ",
+          "extraction": "hedged",
+          "streamMarks": [
+            [
+              222,
+              30
+            ]
+          ],
+          "promptTokens": 110
+        },
+        {
+          "taskId": "CODE_TASK_10",
+          "latencyMs": 70,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 64",
+          "ttftMs": 30,
+          "completionTokens": 7,
+          "tokensPerSec": 150,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "64",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              70,
+              6
+            ]
+          ],
+          "promptTokens": 125
+        },
+        {
+          "taskId": "CODE_TASK_11",
+          "latencyMs": 67,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 60",
+          "ttftMs": 28,
+          "completionTokens": 7,
+          "tokensPerSec": 153.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "60",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              67,
+              6
+            ]
+          ],
+          "promptTokens": 125
+        },
+        {
+          "taskId": "CODE_TASK_12",
+          "latencyMs": 62,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 7",
+          "ttftMs": 29,
+          "completionTokens": 6,
+          "tokensPerSec": 151.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "7",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              62,
+              5
+            ]
+          ],
+          "promptTokens": 120
+        }
+      ],
+      "runtime": {
+        "modelId": "qwen2.5-0.5b-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "qwen2"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 5,
+      "horseId": "gemma3_270m",
+      "name": "Gemma 3 270M",
+      "accuracy": 0,
+      "clears": 0,
+      "fences": 12,
+      "faults": 48,
+      "partial": 0,
+      "tokens": 582,
+      "avgLatencyMs": 423,
+      "judgeScore": 0,
+      "finalTimeSeconds": 5.08,
+      "tasks": [
+        {
+          "taskId": "CODE_TASK_1",
+          "latencyMs": 487,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```python\nstock = {\"apple\": 26, \"pear\": 17, \"fig\": 27}\nstock[\"pear\"] += 16\nstock[\"apple\"] -= 3\nprint(max(stock.values()))\n```",
+          "ttftMs": 40,
+          "completionTokens": 55,
+          "tokensPerSec": 120.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "3",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              319,
+              32
+            ],
+            [
+              487,
+              54
+            ]
+          ],
+          "promptTokens": 101
+        },
+        {
+          "taskId": "CODE_TASK_2",
+          "latencyMs": 329,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```python\ntotal = 0\nfor i in range(3, 11):\n    if i % 3 == 0:\n        total += i\nprint(total)\n```",
+          "ttftMs": 28,
+          "completionTokens": 43,
+          "tokensPerSec": 139.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "0",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              245,
+              32
+            ],
+            [
+              328,
+              42
+            ]
+          ],
+          "promptTokens": 89
+        },
+        {
+          "taskId": "CODE_TASK_3",
+          "latencyMs": 388,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```python\ntotal = 0\nfor i in range(10, 29):\n    if i % 2 == 0:\n        total += i\nprint(total)\n```",
+          "ttftMs": 27,
+          "completionTokens": 44,
+          "tokensPerSec": 119.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "0",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              271,
+              32
+            ],
+            [
+              388,
+              43
+            ]
+          ],
+          "promptTokens": 90
+        },
+        {
+          "taskId": "CODE_TASK_4",
+          "latencyMs": 538,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```python\nstock = {\"apple\": 26, \"pear\": 20, \"fig\": 28}\nstock[\"pear\"] += 15\nstock[\"apple\"] -= 8\nprint(max(stock.values()))\n```",
+          "ttftMs": 36,
+          "completionTokens": 55,
+          "tokensPerSec": 107.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "8",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              318,
+              32
+            ],
+            [
+              538,
+              54
+            ]
+          ],
+          "promptTokens": 101
+        },
+        {
+          "taskId": "CODE_TASK_5",
+          "latencyMs": 284,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```python\nword = \"committee\"\nprint(word.count(\"e\") * len(word))\n```\n",
+          "ttftMs": 45,
+          "completionTokens": 26,
+          "tokensPerSec": 104.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": null,
+          "extraction": "none",
+          "streamMarks": [
+            [
+              284,
+              25
+            ]
+          ],
+          "promptTokens": 71
+        },
+        {
+          "taskId": "CODE_TASK_6",
+          "latencyMs": 397,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```python\nnums = [10, 46, 9, 8, 28, 13]\nnums.sort()\nprint(nums[0] + nums[-2])\n```",
+          "ttftMs": 31,
+          "completionTokens": 47,
+          "tokensPerSec": 125.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "-2",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              281,
+              32
+            ],
+            [
+              397,
+              46
+            ]
+          ],
+          "promptTokens": 93
+        },
+        {
+          "taskId": "CODE_TASK_7",
+          "latencyMs": 253,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```python\nxs = list(range(9, 19))\nprint(sum(xs[1:9:2]))\n```",
+          "ttftMs": 28,
+          "completionTokens": 31,
+          "tokensPerSec": 133.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "2",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              253,
+              30
+            ]
+          ],
+          "promptTokens": 77
+        },
+        {
+          "taskId": "CODE_TASK_8",
+          "latencyMs": 286,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```python\nxs = list(range(9, 19))\nprint(sum(xs[2:9:2]))\n```",
+          "ttftMs": 30,
+          "completionTokens": 31,
+          "tokensPerSec": 117.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "2",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              286,
+              30
+            ]
+          ],
+          "promptTokens": 77
+        },
+        {
+          "taskId": "CODE_TASK_9",
+          "latencyMs": 531,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```python\ndef f(x):\n    return x * x - 16\n\nvals = [f(x) for x in range(9) if x % 2 == 1]\nprint(sum(vals))\n```\n\nAnswer: <answer>",
+          "ttftMs": 37,
+          "completionTokens": 58,
+          "tokensPerSec": 115.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "<answer>",
+          "extraction": "tagged-unparsed",
+          "streamMarks": [
+            [
+              328,
+              32
+            ],
+            [
+              531,
+              57
+            ]
+          ],
+          "promptTokens": 98
+        },
+        {
+          "taskId": "CODE_TASK_10",
+          "latencyMs": 510,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```python\ndef g(n):\n    result = 8\n    for i in range(1, n + 1):\n        if i % 2 == 0:\n            result *= i\n        else:\n            result += i\n    return result\n\nprint(g(8))\n```",
+          "ttftMs": 32,
+          "completionTokens": 67,
+          "tokensPerSec": 138.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "8",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              258,
+              32
+            ],
+            [
+              489,
+              64
+            ],
+            [
+              510,
+              66
+            ]
+          ],
+          "promptTokens": 113
+        },
+        {
+          "taskId": "CODE_TASK_11",
+          "latencyMs": 556,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```python\ndef g(n):\n    result = 6\n    for i in range(1, n + 1):\n        if i % 2 == 0:\n            result *= i\n        else:\n            result += i\n    return result\n\nprint(g(4))\n```",
+          "ttftMs": 32,
+          "completionTokens": 67,
+          "tokensPerSec": 126,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "4",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              264,
+              32
+            ],
+            [
+              529,
+              64
+            ],
+            [
+              556,
+              66
+            ]
+          ],
+          "promptTokens": 113
+        },
+        {
+          "taskId": "CODE_TASK_12",
+          "latencyMs": 518,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```python\nn = 18\nsteps = 0\nwhile n != 1:\n    n = n // 2 if n % 2 == 0 else 3 * n + 1\n    steps += 1\nprint(steps)\n```",
+          "ttftMs": 39,
+          "completionTokens": 58,
+          "tokensPerSec": 119,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "1",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              338,
+              32
+            ],
+            [
+              518,
+              57
+            ]
+          ],
+          "promptTokens": 104
+        }
+      ],
+      "runtime": {
+        "modelId": "gemma-3-270m-it-qat",
+        "format": "gguf",
+        "quantization": "Q4_0",
+        "arch": "gemma3"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 6,
+      "horseId": "smollm2_135m",
+      "name": "SmolLM2 135M",
+      "accuracy": 0,
+      "clears": 0,
+      "fences": 12,
+      "faults": 48,
+      "partial": 0,
+      "tokens": 1061,
+      "avgLatencyMs": 373,
+      "judgeScore": 0,
+      "finalTimeSeconds": 4.47,
+      "tasks": [
+        {
+          "taskId": "CODE_TASK_1",
+          "latencyMs": 230,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The Python program prints: `27` because it finds the maximum value in the list \"stock\" and adds 16 to it, resulting in a new maximum value of 30.",
+          "ttftMs": 21,
+          "completionTokens": 41,
+          "tokensPerSec": 191.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "30",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              180,
+              32
+            ],
+            [
+              230,
+              40
+            ]
+          ],
+          "promptTokens": 129
+        },
+        {
+          "taskId": "CODE_TASK_2",
+          "latencyMs": 745,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The Python program prints the value of `total` after each iteration of the loop. Here's a breakdown of what happens:\n\n1. The first two lines print the initial value of `total`, which is 0.\n2. The next line checks if the current number (`i`) is divisible by 3 (i.e., it's not divisible by 4). If it is, the loop continues to the next iteration and adds the current number to `total`. This process repeats until all numbers are checked or the loop terminates.\n3. After checking all numbers, the program prints the value of `total` using the built-in `print()` function.\n\nSo, the final output is: 10",
+          "ttftMs": 20,
+          "completionTokens": 151,
+          "tokensPerSec": 206.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "10",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              198,
+              32
+            ],
+            [
+              369,
+              64
+            ],
+            [
+              523,
+              96
+            ],
+            [
+              655,
+              128
+            ],
+            [
+              745,
+              150
+            ]
+          ],
+          "promptTokens": 113
+        },
+        {
+          "taskId": "CODE_TASK_3",
+          "latencyMs": 1049,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The Python program prints the value of `total` after each iteration of the loop. Here's a breakdown of what happens:\n\n1. The first two lines print the initial value of `i`, which is 0.\n\n2. The next line checks if `i` is even (i % 2 == 0). If it is, the program increments `total`. This means that each time `i` is incremented by one, the loop will run until `i` becomes 1 or less. In this case, since `i` is a multiple of 2 (`i % 2 == 0`), the loop will stop when `i` reaches 1 (or less).\n\n3. If `i` is not even, the program increments `total`. This means that each time `i` is incremented by one, the loop will run until `i` becomes 9 or more (`i % 2 == 0`), which happens when `i` equals 10 (since `i % 2 == 0`).\n\n4. The final line prints `total`, which is then printed to the console using the built-in `print()` function in Python.\n\nSo, the output of this program would be:\n```\n5\n6\n7\n8\n9\n10\n```",
+          "ttftMs": 15,
+          "completionTokens": 279,
+          "tokensPerSec": 268.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "10",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              134,
+              32
+            ],
+            [
+              256,
+              64
+            ],
+            [
+              374,
+              96
+            ],
+            [
+              492,
+              128
+            ],
+            [
+              610,
+              160
+            ],
+            [
+              733,
+              192
+            ],
+            [
+              850,
+              224
+            ],
+            [
+              967,
+              256
+            ],
+            [
+              1049,
+              278
+            ]
+          ],
+          "promptTokens": 114
+        },
+        {
+          "taskId": "CODE_TASK_4",
+          "latencyMs": 184,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The Python program prints: `20` because it finds the maximum value in the dictionary \"stock\" and adds 15 to it, resulting in a new key-value pair with a value of 26.",
+          "ttftMs": 16,
+          "completionTokens": 46,
+          "tokensPerSec": 267.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "26",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              132,
+              32
+            ],
+            [
+              183,
+              45
+            ]
+          ],
+          "promptTokens": 129
+        },
+        {
+          "taskId": "CODE_TASK_5",
+          "latencyMs": 304,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The Python program prints:\n\n```python\n1024\n```\n\nThis is because `\"committee\"` has a count of 1024, and `count(\"e\") * len(word)` calculates this by multiplying the length of each word in the string with its corresponding count.",
+          "ttftMs": 39,
+          "completionTokens": 65,
+          "tokensPerSec": 241.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "1024",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              171,
+              32
+            ],
+            [
+              300,
+              64
+            ]
+          ],
+          "promptTokens": 97
+        },
+        {
+          "taskId": "CODE_TASK_6",
+          "latencyMs": 150,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The Python program prints: `9` because the second element of the list, which is 13, is added to the first element of the list.",
+          "ttftMs": 18,
+          "completionTokens": 33,
+          "tokensPerSec": 242.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "13",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              145,
+              32
+            ]
+          ],
+          "promptTokens": 119
+        },
+        {
+          "taskId": "CODE_TASK_7",
+          "latencyMs": 243,
+          "accuracy": 0,
+          "score": 0,
+          "output": "This Python program prints the sum of the first 9 numbers from the list `xs` using a generator expression. The generator expression is used to create an iterator that yields each number in the range, and then it's unpacked into variables for further processing.",
+          "ttftMs": 16,
+          "completionTokens": 53,
+          "tokensPerSec": 229.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "9",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              156,
+              32
+            ],
+            [
+              243,
+              52
+            ]
+          ],
+          "promptTokens": 103
+        },
+        {
+          "taskId": "CODE_TASK_8",
+          "latencyMs": 353,
+          "accuracy": 0,
+          "score": 0,
+          "output": "This Python program prints the sum of all numbers from 0 to 9. The `range` function generates a sequence of numbers starting from 0 and ending at 19, which is then unpacked into two separate variables for further processing. The expression `sum(xs[2:9:2])` calculates this sum by iterating over the range and adding up all the even numbers in the list.",
+          "ttftMs": 15,
+          "completionTokens": 85,
+          "tokensPerSec": 248.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "2",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              146,
+              32
+            ],
+            [
+              274,
+              64
+            ],
+            [
+              353,
+              84
+            ]
+          ],
+          "promptTokens": 103
+        },
+        {
+          "taskId": "CODE_TASK_9",
+          "latencyMs": 286,
+          "accuracy": 0,
+          "score": 0,
+          "output": "This Python program prints the following output:\n\n```python\n[0, 364, 579, 812]\n```\n\nThe `sum` function is used to calculate the sum of all elements in the list. The result is then printed out as a string using the built-in `print` function.",
+          "ttftMs": 16,
+          "completionTokens": 73,
+          "tokensPerSec": 266.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "812",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              134,
+              32
+            ],
+            [
+              252,
+              64
+            ],
+            [
+              286,
+              72
+            ]
+          ],
+          "promptTokens": 124
+        },
+        {
+          "taskId": "CODE_TASK_10",
+          "latencyMs": 411,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The Python program prints the following output:\n\n```python\nOutput: 120\n```\n\nThis is because the expression `i % 2 == 0` checks if an integer `i` is even (i.e., divisible by 2). If it's even, then `result *= i`, which multiplies each number in the range of `n + 1` by itself and adds the result to `result`. This effectively calculates the square root of `n` for each number in the range.",
+          "ttftMs": 16,
+          "completionTokens": 110,
+          "tokensPerSec": 275.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "1",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              133,
+              32
+            ],
+            [
+              249,
+              64
+            ],
+            [
+              361,
+              96
+            ],
+            [
+              411,
+              109
+            ]
+          ],
+          "promptTokens": 133
+        },
+        {
+          "taskId": "CODE_TASK_11",
+          "latencyMs": 280,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The Python program prints the following output:\n\n```python\nOutput: 10\n```\n\nThis is because the expression `n + 1` calculates the sum of all numbers from 1 to `n`, and then multiplies it by each number in the range. The result is added to the current value of `result`.",
+          "ttftMs": 16,
+          "completionTokens": 71,
+          "tokensPerSec": 265.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "1",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              134,
+              32
+            ],
+            [
+              252,
+              64
+            ],
+            [
+              280,
+              70
+            ]
+          ],
+          "promptTokens": 133
+        },
+        {
+          "taskId": "CODE_TASK_12",
+          "latencyMs": 237,
+          "accuracy": 0,
+          "score": 0,
+          "output": "This Python program prints the following sequence of numbers from 1 to 18, where each number is obtained by dividing the previous one by 2. The loop continues until the input value `n` becomes zero (i.e., n equals 0).",
+          "ttftMs": 19,
+          "completionTokens": 54,
+          "tokensPerSec": 243.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "0",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              147,
+              32
+            ],
+            [
+              237,
+              53
+            ]
+          ],
+          "promptTokens": 128
+        }
+      ],
+      "runtime": {
+        "modelId": "smollm2-135m-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "llama"
+      },
+      "pedigree": null
+    }
+  ],
+  "verificationProof": {
+    "seedHash": "d40bce87a2ee36b22baea0c00cfcb14f76cfde4bd648a783f5ff8bd5510b305f",
+    "commitmentHash": null,
+    "revealedSeed": "pony_code_20261204",
+    "revealedSalt": null,
+    "manifestHash": "b4bb0e1a7ab66a04b79ef3f95a54b4f4bae0106ff04b3d459d3065ca0b1aebe3",
+    "manifest": {
+      "scheme": "hr-manifest-v1",
+      "trackType": "code",
+      "raceClass": "pony",
+      "provider": "lmstudio",
+      "endpoint": "http://Mac-mini.local:1234",
+      "grade": "standard",
+      "generatorVersion": 3,
+      "distance": "mile",
+      "fences": 12,
+      "raceConditions": {
+        "scoringVersion": 3,
+        "order": [
+          "clears",
+          "partial",
+          "tokens",
+          "seconds"
+        ],
+        "faultsPerKnock": 4,
+        "partial": "each clear counts 1; a knocked fence counts constraintsEarned/constraintsEarnable (rules a blank reply would fail) or testsPassed/testsTotal",
+        "tokensBasis": "completion tokens over every fence; a failed call or a missing count is charged the token cap",
+        "unraced": "a horse with no judged fences places behind every horse that ran",
+        "voidRule": "no horse clears a fence or earns partial credit: the race is void",
+        "formAffectsTime": false
+      },
+      "inference": {
+        "temperature": 0,
+        "maxTokens": 2048,
+        "timeoutMs": 300000
+      },
+      "codeVersion": "be0f031095669c5df19af272369c1f41fd724c5b-dirty-f938bfd78a8e80f0",
+      "field": [
+        {
+          "horseId": "gemma3_270m",
+          "name": "Gemma 3 270M",
+          "modelId": "gemma-3-270m-it-qat",
+          "format": "gguf",
+          "quantization": "Q4_0",
+          "arch": "gemma3"
+        },
+        {
+          "horseId": "llama32_1b",
+          "name": "Llama 3.2 1B",
+          "modelId": "llama-3.2-1b-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "llama"
+        },
+        {
+          "horseId": "qwen25_05b",
+          "name": "Qwen 2.5 0.5B",
+          "modelId": "qwen2.5-0.5b-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "qwen2"
+        },
+        {
+          "horseId": "qwen3_06b",
+          "name": "Qwen 3 0.6B",
+          "modelId": "qwen3-0.6b",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "qwen3"
+        },
+        {
+          "horseId": "smollm2_135m",
+          "name": "SmolLM2 135M",
+          "modelId": "smollm2-135m-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "llama"
+        },
+        {
+          "horseId": "smollm2_360m",
+          "name": "SmolLM2 360M",
+          "modelId": "smollm2-360m-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "llama"
+        }
+      ]
+    },
+    "reproducible": false,
+    "tasks": [
+      {
+        "id": "CODE_TASK_1",
+        "kind": "code",
+        "prompt": "[CODE_TASK] What does this Python program print? Trace it line by line first.\n\n```python\nstock = {\"apple\": 26, \"pear\": 17, \"fig\": 27}\nstock[\"pear\"] += 16\nstock[\"apple\"] -= 3\nprint(max(stock.values()))\n```\n\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 33
+        },
+        "code": "stock = {\"apple\": 26, \"pear\": 17, \"fig\": 27}\nstock[\"pear\"] += 16\nstock[\"apple\"] -= 3\nprint(max(stock.values()))",
+        "simAnswer": "Tracing it, the program prints 33.\nANSWER: 33",
+        "simWrongAnswer": "ANSWER: 36",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "easy"
+      },
+      {
+        "id": "CODE_TASK_2",
+        "kind": "code",
+        "prompt": "[CODE_TASK] What does this Python program print? Trace it line by line first.\n\n```python\ntotal = 0\nfor i in range(3, 11):\n    if i % 3 == 0:\n        total += i\nprint(total)\n```\n\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 18
+        },
+        "code": "total = 0\nfor i in range(3, 11):\n    if i % 3 == 0:\n        total += i\nprint(total)",
+        "simAnswer": "Tracing it, the program prints 18.\nANSWER: 18",
+        "simWrongAnswer": "ANSWER: 21",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "easy"
+      },
+      {
+        "id": "CODE_TASK_3",
+        "kind": "code",
+        "prompt": "[CODE_TASK] What does this Python program print? Trace it line by line first.\n\n```python\ntotal = 0\nfor i in range(10, 29):\n    if i % 2 == 0:\n        total += i\nprint(total)\n```\n\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 190
+        },
+        "code": "total = 0\nfor i in range(10, 29):\n    if i % 2 == 0:\n        total += i\nprint(total)",
+        "simAnswer": "Tracing it, the program prints 190.\nANSWER: 190",
+        "simWrongAnswer": "ANSWER: 193",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "easy"
+      },
+      {
+        "id": "CODE_TASK_4",
+        "kind": "code",
+        "prompt": "[CODE_TASK] What does this Python program print? Trace it line by line first.\n\n```python\nstock = {\"apple\": 26, \"pear\": 20, \"fig\": 28}\nstock[\"pear\"] += 15\nstock[\"apple\"] -= 8\nprint(max(stock.values()))\n```\n\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 35
+        },
+        "code": "stock = {\"apple\": 26, \"pear\": 20, \"fig\": 28}\nstock[\"pear\"] += 15\nstock[\"apple\"] -= 8\nprint(max(stock.values()))",
+        "simAnswer": "Tracing it, the program prints 35.\nANSWER: 35",
+        "simWrongAnswer": "ANSWER: 38",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "easy"
+      },
+      {
+        "id": "CODE_TASK_5",
+        "kind": "code",
+        "prompt": "[CODE_TASK] What does this Python program print? Trace it line by line first.\n\n```python\nword = \"committee\"\nprint(word.count(\"e\") * len(word))\n```\n\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 18
+        },
+        "code": "word = \"committee\"\nprint(word.count(\"e\") * len(word))",
+        "simAnswer": "Tracing it, the program prints 18.\nANSWER: 18",
+        "simWrongAnswer": "ANSWER: 21",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "medium"
+      },
+      {
+        "id": "CODE_TASK_6",
+        "kind": "code",
+        "prompt": "[CODE_TASK] What does this Python program print? Trace it line by line first.\n\n```python\nnums = [10, 46, 9, 8, 28, 13]\nnums.sort()\nprint(nums[0] + nums[-2])\n```\n\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 36
+        },
+        "code": "nums = [10, 46, 9, 8, 28, 13]\nnums.sort()\nprint(nums[0] + nums[-2])",
+        "simAnswer": "Tracing it, the program prints 36.\nANSWER: 36",
+        "simWrongAnswer": "ANSWER: 39",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "medium"
+      },
+      {
+        "id": "CODE_TASK_7",
+        "kind": "code",
+        "prompt": "[CODE_TASK] What does this Python program print? Trace it line by line first.\n\n```python\nxs = list(range(9, 19))\nprint(sum(xs[1:9:2]))\n```\n\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 52
+        },
+        "code": "xs = list(range(9, 19))\nprint(sum(xs[1:9:2]))",
+        "simAnswer": "Tracing it, the program prints 52.\nANSWER: 52",
+        "simWrongAnswer": "ANSWER: 55",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "medium"
+      },
+      {
+        "id": "CODE_TASK_8",
+        "kind": "code",
+        "prompt": "[CODE_TASK] What does this Python program print? Trace it line by line first.\n\n```python\nxs = list(range(9, 19))\nprint(sum(xs[2:9:2]))\n```\n\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 56
+        },
+        "code": "xs = list(range(9, 19))\nprint(sum(xs[2:9:2]))",
+        "simAnswer": "Tracing it, the program prints 56.\nANSWER: 56",
+        "simWrongAnswer": "ANSWER: 59",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "medium"
+      },
+      {
+        "id": "CODE_TASK_9",
+        "kind": "code",
+        "prompt": "[CODE_TASK] What does this Python program print? Trace it line by line first.\n\n```python\ndef f(x):\n    return x * x - 16\n\nvals = [f(x) for x in range(9) if x % 2 == 1]\nprint(sum(vals))\n```\n\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 20
+        },
+        "code": "def f(x):\n    return x * x - 16\n\nvals = [f(x) for x in range(9) if x % 2 == 1]\nprint(sum(vals))",
+        "simAnswer": "Tracing it, the program prints 20.\nANSWER: 20",
+        "simWrongAnswer": "ANSWER: 23",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "hard"
+      },
+      {
+        "id": "CODE_TASK_10",
+        "kind": "code",
+        "prompt": "[CODE_TASK] What does this Python program print? Trace it line by line first.\n\n```python\ndef g(n):\n    result = 8\n    for i in range(1, n + 1):\n        if i % 2 == 0:\n            result *= i\n        else:\n            result += i\n    return result\n\nprint(g(8))\n```\n\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 4328
+        },
+        "code": "def g(n):\n    result = 8\n    for i in range(1, n + 1):\n        if i % 2 == 0:\n            result *= i\n        else:\n            result += i\n    return result\n\nprint(g(8))",
+        "simAnswer": "Tracing it, the program prints 4328.\nANSWER: 4328",
+        "simWrongAnswer": "ANSWER: 4331",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "hard"
+      },
+      {
+        "id": "CODE_TASK_11",
+        "kind": "code",
+        "prompt": "[CODE_TASK] What does this Python program print? Trace it line by line first.\n\n```python\ndef g(n):\n    result = 6\n    for i in range(1, n + 1):\n        if i % 2 == 0:\n            result *= i\n        else:\n            result += i\n    return result\n\nprint(g(4))\n```\n\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 68
+        },
+        "code": "def g(n):\n    result = 6\n    for i in range(1, n + 1):\n        if i % 2 == 0:\n            result *= i\n        else:\n            result += i\n    return result\n\nprint(g(4))",
+        "simAnswer": "Tracing it, the program prints 68.\nANSWER: 68",
+        "simWrongAnswer": "ANSWER: 71",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "hard"
+      },
+      {
+        "id": "CODE_TASK_12",
+        "kind": "code",
+        "prompt": "[CODE_TASK] What does this Python program print? Trace it line by line first.\n\n```python\nn = 18\nsteps = 0\nwhile n != 1:\n    n = n // 2 if n % 2 == 0 else 3 * n + 1\n    steps += 1\nprint(steps)\n```\n\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 20
+        },
+        "code": "n = 18\nsteps = 0\nwhile n != 1:\n    n = n // 2 if n % 2 == 0 else 3 * n + 1\n    steps += 1\nprint(steps)",
+        "simAnswer": "Tracing it, the program prints 20.\nANSWER: 20",
+        "simWrongAnswer": "ANSWER: 23",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "hard"
+      }
+    ]
+  }
+}

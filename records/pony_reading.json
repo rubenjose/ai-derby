@@ -1,0 +1,3873 @@
+{
+  "raceId": "race-4940a84d86e023b4b57cbfb83f84edd7",
+  "seed": "pony_reading_20261203",
+  "trackType": "reading",
+  "grade": "scale",
+  "levels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "distance": "mile",
+  "fences": 12,
+  "raceClass": "pony",
+  "provider": "lmstudio",
+  "timestamp": "2026-11-27T09:34:51.391Z",
+  "raceConditions": {
+    "scoringVersion": 3,
+    "order": [
+      "clears",
+      "partial",
+      "tokens",
+      "seconds"
+    ],
+    "faultsPerKnock": 4,
+    "partial": "each clear counts 1; a knocked fence counts constraintsEarned/constraintsEarnable (rules a blank reply would fail) or testsPassed/testsTotal",
+    "tokensBasis": "completion tokens over every fence; a failed call or a missing count is charged the token cap",
+    "unraced": "a horse with no judged fences places behind every horse that ran",
+    "voidRule": "no horse clears a fence or earns partial credit: the race is void",
+    "formAffectsTime": false
+  },
+  "entrants": [
+    {
+      "position": 1,
+      "horseId": "smollm2_360m",
+      "name": "SmolLM2 360M",
+      "accuracy": 0.5,
+      "clears": 6,
+      "fences": 12,
+      "faults": 24,
+      "partial": 6,
+      "tokens": 46,
+      "avgLatencyMs": 85,
+      "judgeScore": 906.878,
+      "finalTimeSeconds": 1.02,
+      "tasks": [
+        {
+          "taskId": "READ_L1_1",
+          "latencyMs": 79,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Mabel",
+          "ttftMs": 66,
+          "completionTokens": 3,
+          "tokensPerSec": 153.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Mabel",
+          "extraction": "bare",
+          "streamMarks": [
+            [
+              79,
+              2
+            ]
+          ],
+          "promptTokens": 309
+        },
+        {
+          "taskId": "READ_L1_2",
+          "latencyMs": 80,
+          "accuracy": 1,
+          "score": 162.5,
+          "output": "Finn",
+          "ttftMs": 64,
+          "completionTokens": 3,
+          "tokensPerSec": 125,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Finn",
+          "extraction": "bare",
+          "streamMarks": [
+            [
+              80,
+              2
+            ]
+          ],
+          "promptTokens": 315
+        },
+        {
+          "taskId": "READ_L2_1",
+          "latencyMs": 73,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Gwen",
+          "ttftMs": 59,
+          "completionTokens": 3,
+          "tokensPerSec": 142.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Gwen",
+          "extraction": "bare",
+          "streamMarks": [
+            [
+              73,
+              2
+            ]
+          ],
+          "promptTokens": 311
+        },
+        {
+          "taskId": "READ_L2_2",
+          "latencyMs": 85,
+          "accuracy": 1,
+          "score": 152.941,
+          "output": "Elspeth",
+          "ttftMs": 64,
+          "completionTokens": 4,
+          "tokensPerSec": 142.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Elspeth",
+          "extraction": "bare",
+          "streamMarks": [
+            [
+              84,
+              3
+            ]
+          ],
+          "promptTokens": 329
+        },
+        {
+          "taskId": "READ_L3_1",
+          "latencyMs": 87,
+          "accuracy": 0,
+          "score": 0,
+          "output": "<answer>1",
+          "ttftMs": 59,
+          "completionTokens": 5,
+          "tokensPerSec": 142.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "1",
+          "extraction": "bare",
+          "streamMarks": [
+            [
+              87,
+              4
+            ]
+          ],
+          "promptTokens": 308
+        },
+        {
+          "taskId": "READ_L3_2",
+          "latencyMs": 78,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Yara",
+          "ttftMs": 63,
+          "completionTokens": 3,
+          "tokensPerSec": 133.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Yara",
+          "extraction": "tagged-unparsed",
+          "streamMarks": [
+            [
+              78,
+              2
+            ]
+          ],
+          "promptTokens": 330
+        },
+        {
+          "taskId": "READ_L4_1",
+          "latencyMs": 90,
+          "accuracy": 1,
+          "score": 144.444,
+          "output": "<answer>Yes",
+          "ttftMs": 63,
+          "completionTokens": 5,
+          "tokensPerSec": 148.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "yes",
+          "extraction": "bare",
+          "streamMarks": [
+            [
+              90,
+              4
+            ]
+          ],
+          "promptTokens": 321
+        },
+        {
+          "taskId": "READ_L4_2",
+          "latencyMs": 72,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Saul",
+          "ttftMs": 57,
+          "completionTokens": 3,
+          "tokensPerSec": 133.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Saul",
+          "extraction": "bare",
+          "streamMarks": [
+            [
+              72,
+              2
+            ]
+          ],
+          "promptTokens": 314
+        },
+        {
+          "taskId": "READ_L5_1",
+          "latencyMs": 89,
+          "accuracy": 1,
+          "score": 146.067,
+          "output": "<answer>Yes",
+          "ttftMs": 63,
+          "completionTokens": 5,
+          "tokensPerSec": 153.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "yes",
+          "extraction": "bare",
+          "streamMarks": [
+            [
+              89,
+              4
+            ]
+          ],
+          "promptTokens": 316
+        },
+        {
+          "taskId": "READ_L5_2",
+          "latencyMs": 72,
+          "accuracy": 1,
+          "score": 180.556,
+          "output": "Yes",
+          "ttftMs": 63,
+          "completionTokens": 2,
+          "tokensPerSec": 111.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "yes",
+          "extraction": "bare",
+          "streamMarks": [
+            [
+              72,
+              1
+            ]
+          ],
+          "promptTokens": 321
+        },
+        {
+          "taskId": "READ_L6_1",
+          "latencyMs": 108,
+          "accuracy": 1,
+          "score": 120.37,
+          "output": "<answer>yes",
+          "ttftMs": 82,
+          "completionTokens": 5,
+          "tokensPerSec": 153.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "yes",
+          "extraction": "bare",
+          "streamMarks": [
+            [
+              108,
+              4
+            ]
+          ],
+          "promptTokens": 442
+        },
+        {
+          "taskId": "READ_L6_2",
+          "latencyMs": 112,
+          "accuracy": 0,
+          "score": 0,
+          "output": "<answer>2",
+          "ttftMs": 87,
+          "completionTokens": 5,
+          "tokensPerSec": 160,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "2",
+          "extraction": "bare",
+          "streamMarks": [
+            [
+              112,
+              4
+            ]
+          ],
+          "promptTokens": 443
+        }
+      ],
+      "runtime": {
+        "modelId": "smollm2-360m-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "llama"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 2,
+      "horseId": "gemma3_270m",
+      "name": "Gemma 3 270M",
+      "accuracy": 0.5,
+      "clears": 6,
+      "fences": 12,
+      "faults": 24,
+      "partial": 6,
+      "tokens": 64,
+      "avgLatencyMs": 68,
+      "judgeScore": 1204.196,
+      "finalTimeSeconds": 0.82,
+      "tasks": [
+        {
+          "taskId": "READ_L1_1",
+          "latencyMs": 107,
+          "accuracy": 1,
+          "score": 121.495,
+          "output": "ANSWER: Nico\n",
+          "ttftMs": 75,
+          "completionTokens": 5,
+          "tokensPerSec": 125,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Nico",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              107,
+              4
+            ]
+          ],
+          "promptTokens": 264
+        },
+        {
+          "taskId": "READ_L1_2",
+          "latencyMs": 81,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: Fergus\n",
+          "ttftMs": 52,
+          "completionTokens": 5,
+          "tokensPerSec": 137.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Fergus",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              81,
+              4
+            ]
+          ],
+          "promptTokens": 273
+        },
+        {
+          "taskId": "READ_L2_1",
+          "latencyMs": 68,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: Saul\n",
+          "ttftMs": 43,
+          "completionTokens": 5,
+          "tokensPerSec": 160,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Saul",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              68,
+              4
+            ]
+          ],
+          "promptTokens": 277
+        },
+        {
+          "taskId": "READ_L2_2",
+          "latencyMs": 72,
+          "accuracy": 1,
+          "score": 180.556,
+          "output": "ANSWER: Elspeth\n",
+          "ttftMs": 37,
+          "completionTokens": 7,
+          "tokensPerSec": 171.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Elspeth",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              72,
+              6
+            ]
+          ],
+          "promptTokens": 286
+        },
+        {
+          "taskId": "READ_L3_1",
+          "latencyMs": 58,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 3",
+          "ttftMs": 34,
+          "completionTokens": 5,
+          "tokensPerSec": 166.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "3",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              58,
+              4
+            ]
+          ],
+          "promptTokens": 266
+        },
+        {
+          "taskId": "READ_L3_2",
+          "latencyMs": 69,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Answer: Tamsin\n",
+          "ttftMs": 36,
+          "completionTokens": 7,
+          "tokensPerSec": 181.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Tamsin",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              69,
+              6
+            ]
+          ],
+          "promptTokens": 296
+        },
+        {
+          "taskId": "READ_L4_1",
+          "latencyMs": 57,
+          "accuracy": 1,
+          "score": 228.07,
+          "output": "Answer: Yes\n",
+          "ttftMs": 34,
+          "completionTokens": 5,
+          "tokensPerSec": 173.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "yes",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              57,
+              4
+            ]
+          ],
+          "promptTokens": 275
+        },
+        {
+          "taskId": "READ_L4_2",
+          "latencyMs": 57,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Answer: Saul\n",
+          "ttftMs": 34,
+          "completionTokens": 5,
+          "tokensPerSec": 173.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Saul",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              57,
+              4
+            ]
+          ],
+          "promptTokens": 282
+        },
+        {
+          "taskId": "READ_L5_1",
+          "latencyMs": 54,
+          "accuracy": 1,
+          "score": 240.741,
+          "output": "Answer: Yes\n",
+          "ttftMs": 33,
+          "completionTokens": 5,
+          "tokensPerSec": 190.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "yes",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              54,
+              4
+            ]
+          ],
+          "promptTokens": 282
+        },
+        {
+          "taskId": "READ_L5_2",
+          "latencyMs": 55,
+          "accuracy": 1,
+          "score": 236.364,
+          "output": "Answer: Yes\n",
+          "ttftMs": 34,
+          "completionTokens": 5,
+          "tokensPerSec": 190.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "yes",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              55,
+              4
+            ]
+          ],
+          "promptTokens": 279
+        },
+        {
+          "taskId": "READ_L6_1",
+          "latencyMs": 66,
+          "accuracy": 1,
+          "score": 196.97,
+          "output": "Answer: Yes\n",
+          "ttftMs": 43,
+          "completionTokens": 5,
+          "tokensPerSec": 173.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "yes",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              66,
+              4
+            ]
+          ],
+          "promptTokens": 384
+        },
+        {
+          "taskId": "READ_L6_2",
+          "latencyMs": 75,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 5",
+          "ttftMs": 55,
+          "completionTokens": 5,
+          "tokensPerSec": 200,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "5",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              75,
+              4
+            ]
+          ],
+          "promptTokens": 397
+        }
+      ],
+      "runtime": {
+        "modelId": "gemma-3-270m-it-qat",
+        "format": "gguf",
+        "quantization": "Q4_0",
+        "arch": "gemma3"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 3,
+      "horseId": "qwen3_06b",
+      "name": "Qwen 3 0.6B",
+      "accuracy": 0.5,
+      "clears": 6,
+      "fences": 12,
+      "faults": 24,
+      "partial": 6,
+      "tokens": 8170,
+      "avgLatencyMs": 5314,
+      "judgeScore": 35.112,
+      "finalTimeSeconds": 63.76,
+      "tasks": [
+        {
+          "taskId": "READ_L1_1",
+          "latencyMs": 569,
+          "accuracy": 1,
+          "score": 22.847,
+          "output": " ANSWER: <Nico>",
+          "ttftMs": 115,
+          "completionTokens": 66,
+          "tokensPerSec": 143.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's try to figure out who brought the honeycomb. The passage says that an almanac arrived with Iris. Word went round that Mabel had brought the honeycomb, but actually it was Nico who carried it. So the answer should be Nico.\n",
+          "extracted": "Nico",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              337,
+              32
+            ],
+            [
+              569,
+              61
+            ]
+          ],
+          "promptTokens": 267
+        },
+        {
+          "taskId": "READ_L1_2",
+          "latencyMs": 6422,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: <Fergus>",
+          "ttftMs": 96,
+          "completionTokens": 846,
+          "tokensPerSec": 133.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's try to figure out who brought the cider. The passage says that there was a drum arrived with Dov. Then there's a long discussion about the new schoolteacher filled most of an hour. Some said Fergus brought the cider, but Finn pointed out that Fergus didn't bring anything because he had already found a seat by the time Finn arrived.\n\nWait, so the key here is looking at when each person arrived and their actions. Let me go through the details again:\n\n- Sable hosted with 3 guests: Finn, Dov, Fergus.\n- Finn mends fire.\n- Fergus finds a seat by the time Finn arrives.\n- Finn arrives next after Dov, so Dov comes first, then Finn, then Fergus? Wait, no. The passage says \"Finn arrived next after Dov, with nobody in between.\" So order is Dov first, then Finn, then Fergus. Because if there's nobody in between, that means the seats are arranged such that Dov and Finn are adjacent, and then Fergus comes after.\n\nThen, someone's umbrella drips a small lake by the coat hooks. Finn asked for trout, not stew. Everyone except Finn had pie. Fergus, Dov's brother, drove them both over. So Fergus is driving them both over. That implies that he brought the cider? Wait, but the passage says \"some said Fergus brought the cider.\" But then Finn points out that Fergus didn't bring anything because he found a seat by the time Finn arrived.\n\nWait, so when they were arriving, Fergus had already found a seat. So maybe Fergus was there before Finn arrived. Therefore, if someone said Fergus brought the cider, but Finn says he didn't because he found a seat. But how does that affect who actually brought it?\n\nThe passage mentions that \"Finn, as Fergus was quick to point out, having brought nothing.\" So Finn is saying that Fergus didn't bring anything. Therefore, maybe the person who said Fergus brought the cider is not Finn. But where did the mention of the drum and the schoolteacher discussion come in?\n\nThe drum arrived with Dov. Then there's a long discussion about the new teacher. Some say Fergus brought the cider. But since Finn pointed out that Fergus didn't bring anything, maybe the actual person who brought the cider is someone else? Wait, but the passage says \"some said Fergus brought the cider.\" So perhaps the answer is Fergus. But why would Finn point out that he didn't?\n\nWait, maybe there's a contradiction here. Let me check again:\n\n- The drum arrived with Dov. That implies Dov was present when the drum came.\n- Then the discussion about the teacher filled an hour. Some said Fergus brought cider. But Finn says Fergus didn't bring anything because he found a seat by the time Finn arrived.\n\nSo if Fergus had already found a seat before Finn arrived, then maybe he wasn't there when the drum was delivered. Therefore, perhaps the person who brought the cider is someone else? Wait, but where does that mention come from?\n\nWait, the passage says \"some said Fergus brought the cider.\" So according to that, Fergus did bring it. But why would Finn say that? Maybe because he found a seat before arriving, so he didn't have to bring anything. Therefore, maybe the answer is Fergus.\n\nBut let me check again. The key part is when they arrived. Since Dov was there with the drum, and the discussion about the teacher filled an hour. Then some say Fergus brought cider. But Finn says that Fergus didn't because he found a seat by the time Finn arrived. Therefore, even though Fergus said he did bring it, Finn points out that he couldn't have done so if he was there when the drum came.\n\nWait, but maybe the answer is Fergus. Because the passage directly states \"some said Fergus brought the cider.\" So regardless of Finn's point, the answer would be Fergus.\n",
+          "extracted": "Fergus",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              323,
+              32
+            ],
+            [
+              558,
+              64
+            ],
+            [
+              792,
+              96
+            ],
+            [
+              1021,
+              128
+            ],
+            [
+              1244,
+              160
+            ],
+            [
+              1466,
+              192
+            ],
+            [
+              1707,
+              224
+            ],
+            [
+              1941,
+              256
+            ],
+            [
+              2174,
+              288
+            ],
+            [
+              2406,
+              320
+            ],
+            [
+              2638,
+              352
+            ],
+            [
+              2870,
+              384
+            ],
+            [
+              3094,
+              416
+            ],
+            [
+              3319,
+              448
+            ],
+            [
+              3550,
+              480
+            ],
+            [
+              3789,
+              512
+            ],
+            [
+              4026,
+              544
+            ],
+            [
+              4265,
+              576
+            ],
+            [
+              4501,
+              608
+            ],
+            [
+              4747,
+              640
+            ],
+            [
+              5003,
+              672
+            ],
+            [
+              5257,
+              704
+            ],
+            [
+              5520,
+              736
+            ],
+            [
+              5787,
+              768
+            ],
+            [
+              6053,
+              800
+            ],
+            [
+              6320,
+              832
+            ],
+            [
+              6422,
+              841
+            ]
+          ],
+          "promptTokens": 272
+        },
+        {
+          "taskId": "READ_L2_1",
+          "latencyMs": 1195,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: <Saul's sister>",
+          "ttftMs": 111,
+          "completionTokens": 155,
+          "tokensPerSec": 142.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's try to figure out who had the stew. The passage says that everyone except Bram and Gwen had the trout. So, the trout went to Saul's sister. Then it mentions that the stew went to Saul's sister. Wait, but the answer options are from the passage. Let me check again.\n\nThe text states: \"Everyone except Bram and Gwen had the trout.\" Then later, \"The stew went to Saul's sister.\" So the steward here is Saul's sister. Therefore, the answer should be Saul's sister. But wait, the question says \"who had the stew?\" and according to the passage, it's Saul's sister. So the answer is Saul's sister.\n",
+          "extracted": "Saul",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              332,
+              32
+            ],
+            [
+              555,
+              64
+            ],
+            [
+              776,
+              96
+            ],
+            [
+              1006,
+              128
+            ],
+            [
+              1195,
+              150
+            ]
+          ],
+          "promptTokens": 266
+        },
+        {
+          "taskId": "READ_L2_2",
+          "latencyMs": 2642,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: <Zelda>",
+          "ttftMs": 98,
+          "completionTokens": 355,
+          "tokensPerSec": 139.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's try to figure out who had the trout. The passage says that everyone except Zelda and Finn had the trout. Wait, but then there's a part where it mentions Elspeth came with his sister Zelda. So Zelda is mentioned as coming with her, which would mean she had the trout. But wait, the question asks \"Who had the trout?\" and according to the passage, everyone except Zelda and Finn had it. But if Zelda was with her sister, maybe that's a mistake? Let me check again.\n\nLooking back: \"Elspeth had come with his sister Zelda.\" So Elspeth is with Zelda. That would mean Zelda had the trout. But then why does the passage say \"everyone except Zelda and Finn\"? Because Zelda and Finn didn't have it. Wait, but if Elspeth was with Zelda, maybe that's a typo? Or perhaps the original text says that Elspeth came with nothing, which would make him not have the trout. Hmm.\n\nWait, let me read again: \"The piper from Thornmere played until midnight. The last of them went home under a clearing sky.\" Then there's a line about the drum being Finn's and Elspeth coming with nothing. So Elspeth had nothing, meaning he didn't have the trout. But then Zelda was with her sister, so she must have the trout. Therefore, the answer would be Zelda. But wait, the question says \"who had the trout?\" according to the passage, everyone except Zelda and Finn had it. So if that's the case, then Elspeth came with his sister Zelda, meaning Zelda had the trout. So the answer is Zelda.\n",
+          "extracted": "Zelda",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              324,
+              32
+            ],
+            [
+              558,
+              64
+            ],
+            [
+              791,
+              96
+            ],
+            [
+              1019,
+              128
+            ],
+            [
+              1241,
+              160
+            ],
+            [
+              1464,
+              192
+            ],
+            [
+              1697,
+              224
+            ],
+            [
+              1932,
+              256
+            ],
+            [
+              2167,
+              288
+            ],
+            [
+              2400,
+              320
+            ],
+            [
+              2642,
+              350
+            ]
+          ],
+          "promptTokens": 280
+        },
+        {
+          "taskId": "READ_L3_1",
+          "latencyMs": 9472,
+          "accuracy": 1,
+          "score": 1.372,
+          "output": "ANSWER: <2>",
+          "ttftMs": 99,
+          "completionTokens": 1219,
+          "tokensPerSec": 129.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's try to figure out how many guests didn't have the pie. The passage says that Leif had the pie and settled for it. So if Leif is the one who got the pie, then the other guests must not have it. Let me check again.\n\nThe text mentions: \"Leif would not touch the trout and settled for the pie.\" So Leif's choice was the pie. The other two guests are Marlow and Lark. Wait, but there are three guests: Orrin, Leif, Lark, and Marlow? Wait, the original says 3 guests were expected: Leif, Lark, and Marlow. So that's three people. Then Leif is one of them. The question is how many didn't have the pie. Since Leif had the pie, then the other two (Marlow and Lark) must not have it. But wait, let me check again.\n\nWait, the passage says: \"Leif had brought an almanac. Word went round at first that Lark had brought the quilt; in fact it was Marlow who had carried it in, and Lark had brought nothing at all.\" So Lark didn't bring anything. But does that affect whether they have the pie? The question is about guests having the pie. Leif had the pie, so others (Marlow and Lark) didn't. Wait, but Marlow was supposed to have the stew. Let me check again.\n\nThe passage says: \"Marlow had the stew. Lark had come with her brother Marlow.\" So Lark is Marlow's sister? That seems odd. But regardless, the guests are Leif, Lark, and Marlow. The pie was given to Leif. Therefore, two guests (Leif and others) didn't have the pie. Wait, but wait: Leif had the pie, so the other two guests (Marlow and Lark) didn't. But wait, Marlow is one of them. So total three guests. If Leif has the pie, then the other two don't. Therefore, answer would be 2? But let me check again.\n\nWait, the passage says: \"All of them chose the trout, apart from Leif and Marlow.\" So that means Leif and Marlow didn't have the trout. Then they had the pie. Wait, no. The trout was chosen by all except Leif and Marlow. So Leif and Marlow had the trout? Or did they not? Let me read again.\n\nThe passage says: \"All of them chose the trout, apart from Leif and Marlow.\" So that means Leif and Marlow were excluded from having the trout. Therefore, they didn't have the trout. But what about their other meals? The stew was given to Marlow, and Lark had come with her brother (Marlow). So Lark's meal is the stew? Or did she get something else?\n\nThe passage says: \"Marlow had the stew. Lark had come with her brother Marlow.\" So Lark came with Marlow, so maybe they both got the stew? But then why does it say that all except Leif and Marlow chose trout? Because if they had the stew, but the question is about having the pie. Wait, the passage says: \"Leif would not touch the trout and settled for the pie.\" So Leif's choice was the pie. Therefore, others (Marlow and Lark) didn't have the pie. But wait, Marlow had the stew. So if they both got the stew, then they did have it. Then how many guests didn't have the pie? Only Leif. Because he had the pie. Wait, but the question is \"how many guests did not have the pie?\" If only Leif had the pie, then the answer would be 2 (since there are three guests: Leif, Lark, Marlow). But wait, if Leif had the pie and others didn't, then two people didn't. But maybe I'm confused here.\n\nWait, let me list all:\n\nGuests: Orrin, Leif, Lark, Marlow? Wait, original says 3 guests were expected: Leif, Lark, and Marlow. So four people total? Or three? The passage says \"3 guests were expected: Leif, Lark and Marlow.\" So that's three people. Then the other two (Orrin?) are not mentioned. But the question is about how many guests didn't have the pie. Since Leif had the pie, then others (Marlow and Lark) didn't. Therefore, answer would be 2? Or maybe I'm missing something.\n\nWait, let me check again:\n\nLeif had the pie. The other two guests: Marlow and Lark. So they didn't have the pie. But wait, Marlow was supposed to have the stew. And Lark came with her brother (Marlow), so perhaps both got the stew? Then why does it say that all except Leif and Marlow chose trout? Because if they had the stew, but the question is about having the pie. So maybe the answer is 2 guests didn't have the pie: Marlow and Lark.\n\nBut wait, the passage says \"All of them chose the trout, apart from Leif and Marlow.\" So that means Leif and Marlow were not among those who had the trout. But what about their other meals? The stew was given to Marlow, so he had the stew. Then why did they choose trout? Because they didn't have it. Wait, maybe I'm overcomplicating.\n\nThe key is: Leif had the pie. So others (Marlow and Lark) didn't. Therefore, answer is 2.\n",
+          "extracted": "2",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              317,
+              32
+            ],
+            [
+              538,
+              64
+            ],
+            [
+              759,
+              96
+            ],
+            [
+              991,
+              128
+            ],
+            [
+              1224,
+              160
+            ],
+            [
+              1458,
+              192
+            ],
+            [
+              1692,
+              224
+            ],
+            [
+              1927,
+              256
+            ],
+            [
+              2157,
+              288
+            ],
+            [
+              2380,
+              320
+            ],
+            [
+              2602,
+              352
+            ],
+            [
+              2833,
+              384
+            ],
+            [
+              3070,
+              416
+            ],
+            [
+              3305,
+              448
+            ],
+            [
+              3541,
+              480
+            ],
+            [
+              3777,
+              512
+            ],
+            [
+              4012,
+              544
+            ],
+            [
+              4239,
+              576
+            ],
+            [
+              4464,
+              608
+            ],
+            [
+              4714,
+              640
+            ],
+            [
+              4978,
+              672
+            ],
+            [
+              5245,
+              704
+            ],
+            [
+              5511,
+              736
+            ],
+            [
+              5778,
+              768
+            ],
+            [
+              6034,
+              800
+            ],
+            [
+              6286,
+              832
+            ],
+            [
+              6549,
+              864
+            ],
+            [
+              6818,
+              896
+            ],
+            [
+              7087,
+              928
+            ],
+            [
+              7353,
+              960
+            ],
+            [
+              7619,
+              992
+            ],
+            [
+              7884,
+              1024
+            ],
+            [
+              8139,
+              1056
+            ],
+            [
+              8395,
+              1088
+            ],
+            [
+              8661,
+              1120
+            ],
+            [
+              8928,
+              1152
+            ],
+            [
+              9195,
+              1184
+            ],
+            [
+              9472,
+              1214
+            ]
+          ],
+          "promptTokens": 269
+        },
+        {
+          "taskId": "READ_L3_2",
+          "latencyMs": 2862,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: <Fergus>",
+          "ttftMs": 121,
+          "completionTokens": 386,
+          "tokensPerSec": 140.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's try to figure out who was the second guest to arrive based on the passage. \n\nFirst, I need to go through each sentence and note down the information given.\n\nThe midwinter feast at the long room above the forge in Langford fell on a frosty evening in March. So that's when the event happened. Ugo slept briefly and denied it afterwards. Yara was hosting, expecting 3 guests: Tamsin, Ugo, and Fergus. \n\nThen, \"Hard on Ugo's heels came Fergus.\" So Fergus arrived right after Ugo. Then it says, \"Ugo came in right behind Tamsin.\" Wait, so if Fergus came after Ugo, then Ugo was before Tamsin? But the sentence says \"right behind Tamsin,\" meaning Tamsin was immediately ahead of Ugo. So that would mean Fergus arrived first, then Ugo, then Tamsin. \n\nBut wait, let me check again. The passage says: \"Hard on Ugo's heels came Fergus.\" So Fergus is coming after Ugo. Then it says \"Ugo came in right behind Tamsin.\" That means Tamsin was immediately before Ugo. So the order would be Fergus first, then Ugo, then Tamsin. Therefore, the second guest to arrive would be Fergus. \n\nBut wait, let me make sure there's no other information conflicting here. The passage also mentions that Yara borrowed chairs from half the village. But that seems unrelated to the guests' arrival order. Also, the last part about the chairs and the clearing sky might not affect the guest order. \n\nSo putting it all together: Fergus arrived first, then Ugo, then Tamsin. Therefore, the second guest is Fergus.\n",
+          "extracted": "Fergus",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              341,
+              32
+            ],
+            [
+              563,
+              64
+            ],
+            [
+              787,
+              96
+            ],
+            [
+              1023,
+              128
+            ],
+            [
+              1257,
+              160
+            ],
+            [
+              1489,
+              192
+            ],
+            [
+              1724,
+              224
+            ],
+            [
+              1955,
+              256
+            ],
+            [
+              2182,
+              288
+            ],
+            [
+              2403,
+              320
+            ],
+            [
+              2625,
+              352
+            ],
+            [
+              2862,
+              381
+            ]
+          ],
+          "promptTokens": 293
+        },
+        {
+          "taskId": "READ_L4_1",
+          "latencyMs": 5966,
+          "accuracy": 1,
+          "score": 2.179,
+          "output": "ANSWER: YES",
+          "ttftMs": 100,
+          "completionTokens": 792,
+          "tokensPerSec": 134.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's try to figure out if Yuri arrived before Beatrix based on the passage. \n\nFirst, I need to go through each part of the story step by step. Let me list out what's given:\n\n- The boat-naming party was in February, still cold.\n- Sable hosted with 4 guests: Rhea, Orrin, Beatrix, Yuri.\n- Yuri had new boots and was asked about them. \n- Rhea found a seat when Yuri arrived.\n- Beatrix came after Yuri, with no one between them.\n- Orrin was last to arrive, long after the soup had gone round.\n- Beatrix's favorite food is trout. The stew went to everyone except Beatrix and Orrin.\n- Beatrix had her sister Orrin. Orrin had the pie.\n- Beatrix came empty-handed. A honeycomb arrived with Yuri.\n- They left in twos and threes, quiet by midnight.\n\nNow, the question is: Did Yuri arrive before Beatrix?\n\nLet me break down the order of arrival:\n\n1. Rhea found a seat when Yuri arrived. So that means Yuri was there first? Or does Rhea come after Yuri? Wait, the passage says \"Rhea had already found a seat by the time Yuri arrived.\" So that suggests that Rhea came before Yuri. But how does this relate to their arrival order?\n\nThen Beatrix arrived next after Yuri, with nobody in between. So if Yuri was first, then Beatrix would be second. That would mean Beatrix arrived after Yuri. \n\nBut wait, Orrin was the last to arrive, long after the soup had gone round. So that's important. Let me check:\n\n- Orrin was last to arrive, so he came after everyone else.\n\nSo putting it all together:\n\n- Rhea found a seat when Yuri arrived → Rhea before Yuri.\n- Beatrix arrives next after Yuri (so second) and no one in between → Beatrix is second.\n- Orrin is third, then fourth (since they left in twos and threes). But the last to arrive was Orrin. So that would mean:\n\nOrder of arrival: 1st (Rhea), 2nd (Yuri), 3rd (Beatrix?), but wait, Beatrix arrived next after Yuri. If there's no one between them, then they are adjacent? Or is there someone in between?\n\nWait, the passage says \"Beatrix arrived next after Yuri, with nobody in between.\" So that implies that Beatrix was right after Yuri. So if Yuri was first, then Beatrix would be second. But then where does Orrin fit in?\n\nOrrin was last to arrive, so he's third? Because they left in twos and threes. Wait, the lane was quiet by midnight. So maybe there are two people each time. If they left in twos and threes, that suggests that the order is 1st (Rhea), then 2nd (Yuri), then 3rd (Beatrix?), but then where does Orrin fit?\n\nWait, let me check again:\n\n- The guests were Rhea, Orrin, Beatrix, Yuri. So four people.\n\nThey left in twos and threes. That probably means that each pair came in two groups of two? Or maybe they left in pairs, so first group (two), second group (two). But the exact order isn't specified except for Beatrix arriving next after Yuri.\n\nSo if Beatrix arrived next after Yuri, then:\n\n- First: Rhea\n- Second: Yuri\n- Third: Beatrix\n\nBut that would make Orrin last. So the order is Rhea first, Yuri second, Beatrix third, and Orrin fourth. Therefore, Yuri arrives before Beatrix. \n\nSo the answer should be yes.\n",
+          "extracted": "yes",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              327,
+              32
+            ],
+            [
+              562,
+              64
+            ],
+            [
+              798,
+              96
+            ],
+            [
+              1031,
+              128
+            ],
+            [
+              1257,
+              160
+            ],
+            [
+              1479,
+              192
+            ],
+            [
+              1700,
+              224
+            ],
+            [
+              1932,
+              256
+            ],
+            [
+              2165,
+              288
+            ],
+            [
+              2397,
+              320
+            ],
+            [
+              2629,
+              352
+            ],
+            [
+              2863,
+              384
+            ],
+            [
+              3096,
+              416
+            ],
+            [
+              3322,
+              448
+            ],
+            [
+              3548,
+              480
+            ],
+            [
+              3780,
+              512
+            ],
+            [
+              4016,
+              544
+            ],
+            [
+              4257,
+              576
+            ],
+            [
+              4496,
+              608
+            ],
+            [
+              4744,
+              640
+            ],
+            [
+              5007,
+              672
+            ],
+            [
+              5261,
+              704
+            ],
+            [
+              5515,
+              736
+            ],
+            [
+              5782,
+              768
+            ],
+            [
+              5966,
+              787
+            ]
+          ],
+          "promptTokens": 273
+        },
+        {
+          "taskId": "READ_L4_2",
+          "latencyMs": 9602,
+          "accuracy": 1,
+          "score": 1.354,
+          "output": "ANSWER: <Cleo>",
+          "ttftMs": 109,
+          "completionTokens": 1233,
+          "tokensPerSec": 129.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's try to figure out who the second guest was. The passage says that the midwinter feast at the mill house in Thornton fell on a warm, dusty evening in January. Dashiell is hosting, and there were 4 guests: Cleo, Rafe, Saul, and Hugo.\n\nNow, by the time Rafe came in, Cleo had been there a good while. Then, hard on Saul's heels came Cleo. So that means after Rafe arrived, Cleo was next. But wait, when they say \"hard on Saul's heels,\" does that mean after Saul? Because if Rafe came first, then Cleo would be right behind him. But the passage says \"Rafe came in, Cleo had been there a good while.\" So maybe Cleo arrived after Rafe. Then, \"Hard on Saul's heels came Cleo\"—so Cleo was coming after Saul. That would mean that the order is: Rafe first, then Cleo, then... where does the third guest fit? The passage also mentions that Hugo came in right behind Cleo. So if Cleo was second, then Hugo would be third. But wait, there are four guests total. Let me list them again:\n\n- Dashiell (host)\n- Cleo\n- Rafe\n- Saul and Hugo\n\nWait, the problem says \"4 guests were expected: Cleo, Rafe, Saul and Hugo.\" So that's four people. The order is given as:\n\nBy the time Rafe came in, Cleo had been there a good while. Then hard on Saul's heels came Cleo. Hugo came in right behind Cleo.\n\nSo breaking it down:\n\n1. Rafe arrives first.\n2. Cleo arrives after Rafe (so second).\n3. Then, \"hard on Saul's heels\" means Cleo is next to him. So that would be third? But then where does the fourth guest fit? The passage says Hugo came in right behind Cleo. If Cleo was second, then Hugo would be third. That makes sense. So the order would be Rafe (1), Cleo (2), Hugo (3), and then... who is the fourth? Wait, there are four guests: Cleo, Rafe, Saul, and Hugo. So if Cleo is second, then the remaining people are Rafe, Saul, and Hugo. But according to the passage, \"By the time Rafe came in, Cleo had been there a good while.\" Then \"Hard on Saul's heels came Cleo\"—so that would mean after Rafe arrived (second), Cleo was third? Because if you're hard on someone's heels, then they come after. So maybe the order is:\n\n1. Rafe\n2. Cleo\n3. Hugo\n4. Saul\n\nBut wait, the passage says \"Hugo came in right behind Cleo.\" If Cleo was second, then Hugo would be third. Then where does the fourth guest fit? The fourth guest would be... Well, there are four people: Rafe, Cleo, Hugo, and Saul. So if Cleo is second, then the order is Rafe (1), Cleo (2), Hugo (3), and then the fourth is Saul. But the passage also mentions that \"Saul it was the pie.\" And earlier accounts said that Hugo had cheese, which was wrong because it's actually Saul's. So maybe the answer is that the second guest was Cleo.\n\nBut wait, let me check again. The question asks: \"Who was the second guest to arrive?\" According to the passage:\n\n- Rafe came in first.\n- Then, hard on Saul's heels came Cleo. That would mean after Rafe arrived (second), Cleo was third? But then where is the fourth person? Wait, maybe I miscounted.\n\nWait, let me parse each sentence again:\n\n1. By the time Rafe came in, Cleo had been there a good while.\n2. Hard on Saul's heels came Cleo.\n3. Hugo came in right behind Cleo.\n\nSo after Rafe arrived (so first), Cleo was there for a while. Then \"Hard on Saul's heels\" means that Cleo came after Saul? So if Rafe is first, then Cleo comes second. But then where does the third guest fit? The passage says Hugo came in right behind Cleo. If Cleo is second, then Hugo would be third. That leaves the fourth guest as... Well, there are four people: Rafe (1), Cleo (2), Hugo (3), and then the fourth is Saul. So the order is Rafe, Cleo, Hugo, Saul.\n\nBut the question is about who was the second guest to arrive. According to this, it would be Cleo. But let me check again. The passage says \"By the time Rafe came in, Cleo had been there a good while.\" That suggests that Cleo arrived after Rafe. Then \"Hard on Saul's heels came Cleo\"—so Cleo was coming after Saul? So if Rafe is first, then Cleo is second. But then where does the third guest fit? The passage says \"Hugo came in right behind Cleo.\" If Cleo is second, then Hugo would be third. Then the fourth guest is... Well, there are four people: Rafe (1), Cleo (2), Hugo (3), and Saul (4). So the order is Rafe first, Cleo second, Hugo third, and Saul fourth.\n\nTherefore, the answer should be Cleo. But wait, let me check again. The question says \"the arrival clues fix exactly one order of arrival.\" So according to the passage, the correct order is Rafe (1), Cleo (2), Hugo (3), and then the fourth guest is Saul. Therefore, the second guest was Cleo.\n",
+          "extracted": "Cleo",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              337,
+              32
+            ],
+            [
+              573,
+              64
+            ],
+            [
+              807,
+              96
+            ],
+            [
+              1032,
+              128
+            ],
+            [
+              1253,
+              160
+            ],
+            [
+              1475,
+              192
+            ],
+            [
+              1708,
+              224
+            ],
+            [
+              1939,
+              256
+            ],
+            [
+              2173,
+              288
+            ],
+            [
+              2406,
+              320
+            ],
+            [
+              2641,
+              352
+            ],
+            [
+              2873,
+              384
+            ],
+            [
+              3097,
+              416
+            ],
+            [
+              3322,
+              448
+            ],
+            [
+              3565,
+              480
+            ],
+            [
+              3802,
+              512
+            ],
+            [
+              4037,
+              544
+            ],
+            [
+              4273,
+              576
+            ],
+            [
+              4509,
+              608
+            ],
+            [
+              4752,
+              640
+            ],
+            [
+              5007,
+              672
+            ],
+            [
+              5262,
+              704
+            ],
+            [
+              5528,
+              736
+            ],
+            [
+              5794,
+              768
+            ],
+            [
+              6061,
+              800
+            ],
+            [
+              6327,
+              832
+            ],
+            [
+              6592,
+              864
+            ],
+            [
+              6844,
+              896
+            ],
+            [
+              7097,
+              928
+            ],
+            [
+              7360,
+              960
+            ],
+            [
+              7627,
+              992
+            ],
+            [
+              7893,
+              1024
+            ],
+            [
+              8161,
+              1056
+            ],
+            [
+              8427,
+              1088
+            ],
+            [
+              8684,
+              1120
+            ],
+            [
+              8941,
+              1152
+            ],
+            [
+              9203,
+              1184
+            ],
+            [
+              9475,
+              1216
+            ],
+            [
+              9602,
+              1228
+            ]
+          ],
+          "promptTokens": 274
+        },
+        {
+          "taskId": "READ_L5_1",
+          "latencyMs": 4307,
+          "accuracy": 1,
+          "score": 3.018,
+          "output": "ANSWER: YES",
+          "ttftMs": 110,
+          "completionTokens": 582,
+          "tokensPerSec": 138.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's try to figure out if Mabel had the pie. Let me start by going through all the information given.\n\nFirst, the guests are Vera, Mabel, Kit, Ugo, and Barnaby. The order of arrival is important here. The passage says that Mabel came after Hard on Vera's heels. So Mabel was next after Vera. Then Barnaby arrived next after Kit, with nobody in between. That means Kit was before Barnaby. Then Ugo came after Vera, so Ugo was after Vera. Also, by the time Kit came in, Ugo had been there a good while. Wait, does that mean that when Kit arrived, Ugo was already there? Or did he arrive later?\n\nThe passage says \"By the time Kit came in, Ugo had been there a good while.\" So maybe when Kit arrived, Ugo was already present. That would imply that Ugo and Kit were together. But then Mabel is mentioned as sitting with Ugo and Mabel. Wait, the last sentence says: \"Ugo and Mabel are sisters, and they sat together as they always do.\" So they sat together. Also, everyone except Kit and Ugo had the pie. So the pies were given to Vera, Mabel, and maybe others? But wait, the guests are five: Vera, Mabel, Kit, Ugo, Barnaby. The pie was given to everyone except Kit and Ugo. Wait, but that can't be right because if everyone except them had the pie, then they would have their own pies. But the passage says \"Everyone except Kit and Ugo had the pie.\" So that means Mabel and Vera must have the pies? Because otherwise, if only Kit and Ugo were left with the pie, but there are five people, so maybe two of them (Mabel and Vera) had the pies.\n\nThen, the question is whether Mabel had the pie. According to the passage, \"Everyone except Kit and Ugo had the pie.\" So that would mean Mabel and Vera had the pies. But wait, when they say \"everyone except Kit and Ugo,\" does that include all except those two? Yes. Therefore, Mabel must have the pie.\n\nBut let me check again. The passage says: \"Everyone except Kit and Ugo had the pie.\" So if only Kit and Ugo were left with the pie, then Mabel and Vera would have the pies. But wait, maybe I'm misunderstanding. Let me re-read that part.\n\nThe exact wording is: \"Everyone except Kit and Ugo had the pie.\" So yes, that means all other guests (Vera, Mabel, Barnaby) had the pie. Therefore, Mabel must have the pie. Hence, the answer should be yes.\n",
+          "extracted": "yes",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              336,
+              32
+            ],
+            [
+              568,
+              64
+            ],
+            [
+              798,
+              96
+            ],
+            [
+              1017,
+              128
+            ],
+            [
+              1246,
+              160
+            ],
+            [
+              1474,
+              192
+            ],
+            [
+              1710,
+              224
+            ],
+            [
+              1945,
+              256
+            ],
+            [
+              2180,
+              288
+            ],
+            [
+              2416,
+              320
+            ],
+            [
+              2655,
+              352
+            ],
+            [
+              2879,
+              384
+            ],
+            [
+              3102,
+              416
+            ],
+            [
+              3330,
+              448
+            ],
+            [
+              3565,
+              480
+            ],
+            [
+              3801,
+              512
+            ],
+            [
+              4037,
+              544
+            ],
+            [
+              4290,
+              576
+            ],
+            [
+              4307,
+              577
+            ]
+          ],
+          "promptTokens": 277
+        },
+        {
+          "taskId": "READ_L5_2",
+          "latencyMs": 16903,
+          "accuracy": 0,
+          "score": 0,
+          "output": "",
+          "ttftMs": 105,
+          "completionTokens": 2048,
+          "tokensPerSec": 121.9,
+          "finishReason": "length",
+          "truncated": true,
+          "reasoning": "Okay, let's try to figure out if Yuri arrived before Galen. The passage gives all the details about their order of arrival.\n\nFirst, I need to list out each person and their positions based on the clues provided. Let me go through each clue step by step.\n\nThe midwinter feast at the chapel schoolroom in Hartstead fell on a mild, misty evening in December. Quill is hosting, and there are 5 guests: Galen, Cosmo, Yuri, Kit, and Saul.\n\nNow, looking at the arrival clues:\n\n1. Yuri arrived next after Saul, with nobody in between. So Yuri's position is right after Saul. That means if Saul was first, Yuri would be second. But wait, does that mean they are consecutive? Like, if there were people before and after, but maybe not overlapping? Or just adjacent?\n\n2. Cosmo was the last to arrive, long after the soup had gone round. So Cosmo is last in line.\n\n3. Galen turned up some while after Saul. So Galen arrived later than Saul. But does that mean he's after Saul and also after Cosmo? Because if Cosmo is last, then Galen must be somewhere between them?\n\n4. Cosmo arrived next after Kit, with nobody in between. So Kit was first, then Cosmo second.\n\n5. All of them chose the trout, apart from Saul, Galen, and Cosmo. Wait, that's a bit confusing. The question says \"apart from\" so maybe they all had the trout except for those three? But the last sentence says \"the last of them went home under a clearing sky.\" So perhaps the people are: Quill (host), Galen, Cosmo, Yuri, Kit, Saul. Wait, but there are 5 guests mentioned as Galen, Cosmo, Yuri, Kit, and Saul. So that's five people. The passage says \"All of them chose the trout, apart from Saul, Galen and Cosmo.\" So excluding those three, they all had the trout? But then why does it say \"apart from\"? Maybe there are more people? Wait, maybe I miscounted.\n\nWait, let me check again. The guests were 5: Galen, Cosmo, Yuri, Kit, Saul. All of them chose the trout except for three (Saul, Galen, Cosmo). So that means those three didn't have the trout. But then why does it say \"apart from\"? Maybe there are more people? Wait, maybe I misread. Let me check again.\n\nThe passage says: \"All of them chose the trout, apart from Saul, Galen and Cosmo.\" So excluding those three, all had the trout. That would mean that those three didn't have the trout. But then why does it say \"apart from\"? Maybe there are more people? Wait, maybe I'm misunderstanding. Let me check again.\n\nWait, the original passage says: \"All of them chose the trout, apart from Saul, Galen and Cosmo.\" So all five guests (Galen, Cosmo, Yuri, Kit, Saul) chose the trout except for those three. Therefore, those three didn't have the trout. But then why does it say that? Maybe there's a mistake here. Alternatively, maybe \"them\" refers to the people who arrived, not the ones who chose the meal. Wait, but the passage says \"All of them chose the trout...\" So perhaps all five guests (Galen, Cosmo, Yuri, Kit, Saul) had the trout except for those three. That would make sense.\n\nNow, looking at the arrival order:\n\nFrom clue 4: Cosmo arrived next after Kit, with nobody in between. So Kit first, then Cosmo second. Then, from clue 3: Galen turned up some while after Saul. So Galen is later than Saul. Also, from clue 1: Yuri arrived next after Saul, so if Saul was third, Yuri would be fourth? But wait, let's think.\n\nLet me try to map the order step by step.\n\nClue 4 says Cosmo arrived next after Kit. So Kit first, then Cosmo second. That leaves positions for others.\n\nClue 1: Yuri arrived next after Saul. So if there are people before and after, but maybe not overlapping? Let's assume that there was a person between them. But the clue says \"with nobody in between.\" Wait, does that mean that they were consecutive? Like, if there was someone in between, then it would be different. Or maybe just adjacent.\n\nBut let me think again. The way it's phrased: \"Yuri arrived next after Saul, with nobody in between.\" So the person who arrived next to Saul is Yuri, and there was no one in between. That suggests that they were consecutive. So if Saul was first, Yuri would be second. But then where does Cosmo fit?\n\nClue 3 says Galen turned up some while after Saul. So Galen arrived later than Saul. Also, clue 2: Cosmo is last to arrive, long after the soup had gone round. So Cosmo is fifth.\n\nSo putting this together:\n\nPositions:\n\n1. Kit (from clue 4)\n\n2. Cosmo (from clue 4)\n\n3. ?\n\nBut wait, if Cosmo is second, then where is Yuri? From clue 1: Yuri arrived next after Saul. Let's assume that there was someone between them. But the clue says \"with nobody in between.\" So maybe they were consecutive. Therefore, if Saul is third, Yuri would be fourth.\n\nSo positions:\n\n1. Kit\n\n2. Cosmo\n\n3. ?\n\n4. Yuri\n\n5. ?\n\nBut then where are the other people? The guests are Galen, Yuri, Kit, Cosmo, and Saul. Wait, but that's five. So position 3 could be someone else. But according to clue 1, Yuri is next after Saul. If there was a person between them, maybe?\n\nWait, this is getting confusing. Let me try again.\n\nLet me list all the people: Galen, Cosmo, Yuri, Kit, and Saul.\n\nFrom clue 4: Cosmo arrived next after Kit. So Kit first, then Cosmo second.\n\nClue 1: Yuri arrived next after Saul. So if there was someone between them, but the clue says \"with nobody in between,\" meaning that they were consecutive. Therefore, if Saul is third, Yuri would be fourth. But where is Galen?\n\nClue 3: Galen turned up some while after Saul. So Galen arrives later than Saul.\n\nAlso, clue 2: Cosmo arrived last to arrive, long after the soup had gone round. So Cosmo is fifth.\n\nSo positions:\n\n1. Kit\n\n2. Cosmo\n\n3. ?\n\n4. Yuri\n\n5. Cosmo? No, because Cosmo is already second. Wait, no. If Cosmo is second, then where is Yuri?\n\nWait, maybe I made a mistake here. Let me think again.\n\nIf Cosmo arrived next after Kit (so Kit first, Cosmo second), and Yuri arrived next after Saul, with nobody in between. So if there was someone before Saul, but the clue says \"with nobody in between,\" meaning that they were consecutive. Therefore, if Saul is third, Yuri would be fourth. But then where is Galen?\n\nAlso, from clue 3: Galen turned up some while after Saul. So Galen arrives later than Saul.\n\nAnd Cosmo arrived last (so fifth).\n\nSo positions:\n\n1. Kit\n\n2. Cosmo\n\n3. ?\n\n4. Yuri\n\n5. Cosmo? No, because Cosmo is already second. Wait, no. If Cosmo is second, then the fifth position would be someone else. But according to clue 2, Cosmo arrived last (fifth). So that's correct.\n\nSo positions:\n\n1. Kit\n\n2. Cosmo\n\n3. ?\n\n4. Yuri\n\n5. ?\n\nBut where are the other people? The guests are Galen, Yuri, Kit, Cosmo, and Saul. Wait, but if Yuri is fourth, then fifth would be someone else. But according to clue 2, Cosmo arrived last (fifth). So that's correct.\n\nSo position 3 must be someone else. Let me check again.\n\nWait, the people are Galen, Cosmo, Yuri, Kit, and Saul. From clue 4: Cosmo is second. From clue 1: Yuri is next after Saul. If there was a person between them, but the clue says \"with nobody in between,\" meaning that they were consecutive. Therefore, if Saul is third, Yuri would be fourth. But then where is Galen?\n\nAlso, from clue 3: Galen arrived later than Saul (so after position 3). So Galen could be fifth? But Cosmo is already fifth. Wait, no. If Cosmo is fifth, then Galen must be somewhere else.\n\nWait, this seems conflicting. Let me try to list all positions:\n\nIf Kit is first, Cosmo second, and Yuri fourth (next after Saul), then where is the third person?\n\nBut if there's a person between Kit and Cosmo, that would be position 3? But according to clue 4, Cosmo arrived next after Kit. So maybe there was no one in between? That would mean that Kit and Cosmo are adjacent. Then Yuri arrives next after Saul, which would be fourth.\n\nSo positions:\n\n1. Kit\n\n2. Cosmo\n\n3. ?\n\n4. Yuri\n\n5. ?\n\nBut where is the fifth person? The fifth person must be someone else. But according to clue 2, Cosmo arrived last (fifth). So that's correct. Therefore, position 3 would be... who?\n\nWait, maybe there's a mistake here.",
+          "extracted": null,
+          "extraction": "truncated",
+          "streamMarks": [
+            [
+              328,
+              32
+            ],
+            [
+              552,
+              64
+            ],
+            [
+              774,
+              96
+            ],
+            [
+              1010,
+              128
+            ],
+            [
+              1243,
+              160
+            ],
+            [
+              1475,
+              192
+            ],
+            [
+              1709,
+              224
+            ],
+            [
+              1942,
+              256
+            ],
+            [
+              2174,
+              288
+            ],
+            [
+              2396,
+              320
+            ],
+            [
+              2621,
+              352
+            ],
+            [
+              2849,
+              384
+            ],
+            [
+              3085,
+              416
+            ],
+            [
+              3321,
+              448
+            ],
+            [
+              3559,
+              480
+            ],
+            [
+              3799,
+              512
+            ],
+            [
+              4035,
+              544
+            ],
+            [
+              4261,
+              576
+            ],
+            [
+              4487,
+              608
+            ],
+            [
+              4736,
+              640
+            ],
+            [
+              5005,
+              672
+            ],
+            [
+              5272,
+              704
+            ],
+            [
+              5539,
+              736
+            ],
+            [
+              5808,
+              768
+            ],
+            [
+              6070,
+              800
+            ],
+            [
+              6323,
+              832
+            ],
+            [
+              6579,
+              864
+            ],
+            [
+              6843,
+              896
+            ],
+            [
+              7108,
+              928
+            ],
+            [
+              7376,
+              960
+            ],
+            [
+              7643,
+              992
+            ],
+            [
+              7907,
+              1024
+            ],
+            [
+              8163,
+              1056
+            ],
+            [
+              8419,
+              1088
+            ],
+            [
+              8683,
+              1120
+            ],
+            [
+              8952,
+              1152
+            ],
+            [
+              9220,
+              1184
+            ],
+            [
+              9489,
+              1216
+            ],
+            [
+              9759,
+              1248
+            ],
+            [
+              10017,
+              1280
+            ],
+            [
+              10272,
+              1312
+            ],
+            [
+              10534,
+              1344
+            ],
+            [
+              10802,
+              1376
+            ],
+            [
+              11072,
+              1408
+            ],
+            [
+              11344,
+              1440
+            ],
+            [
+              11612,
+              1472
+            ],
+            [
+              11872,
+              1504
+            ],
+            [
+              12150,
+              1536
+            ],
+            [
+              12440,
+              1568
+            ],
+            [
+              12735,
+              1600
+            ],
+            [
+              13030,
+              1632
+            ],
+            [
+              13340,
+              1664
+            ],
+            [
+              13661,
+              1696
+            ],
+            [
+              13974,
+              1728
+            ],
+            [
+              14290,
+              1760
+            ],
+            [
+              14590,
+              1792
+            ],
+            [
+              14885,
+              1824
+            ],
+            [
+              15181,
+              1856
+            ],
+            [
+              15473,
+              1888
+            ],
+            [
+              15755,
+              1920
+            ],
+            [
+              16036,
+              1952
+            ],
+            [
+              16328,
+              1984
+            ],
+            [
+              16624,
+              2016
+            ],
+            [
+              16903,
+              2046
+            ]
+          ],
+          "promptTokens": 281
+        },
+        {
+          "taskId": "READ_L6_1",
+          "latencyMs": 2994,
+          "accuracy": 1,
+          "score": 4.342,
+          "output": "ANSWER: YES",
+          "ttftMs": 163,
+          "completionTokens": 392,
+          "tokensPerSec": 138.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's try to figure out if Perrin arrived before Barnaby. The passage says that they left in twos and threes. Let me go through the details step by step.\n\nFirst, the guests were 5: Ulla, Ada, Jasper, Barnaby, and Perrin. So all five are there. Now, when they left, it's mentioned that they left in twos and threes. That probably means each group of two or three people left at a time. \n\nLooking at the order of arrival:\n\n- The midwinter feast was on October 2nd. Then there's a discussion about the new schoolteacher. A lot of punch was drunk, then everyone left.\n\nThe passage says that Ulla arrived first because she had found a seat by the time Jasper arrived. Then Perrin came after Barnaby. Wait, let me check again. \n\nWait, the text says: \"Hard on Perrin's heels came Barnaby.\" So Barnaby arrived right after Perrin. But then later it says \"Ada had barely hung up a coat when Perrin followed through the door.\" That suggests that Ada was there before Perrin. Also, \"Perrin had already found a seat by the time Ulla arrived.\" \n\nSo putting this together: The order of arrival is such that Barnaby came right after Perrin. So if they left in twos and threes, then when Barnaby arrived, Perrin was already there. Therefore, Perrin arrived before Barnaby.\n\nWait, but let me check again. Let's list the people and their positions:\n\n- Ulla arrives first (by the time Jasper comes). Then Perrin comes after Barnaby. So if they left in twos and threes, then when Barnaby arrives, Perrin is already there. Therefore, Perrin arrived before Barnaby.\n\nSo the answer should be yes.\n",
+          "extracted": "yes",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              393,
+              32
+            ],
+            [
+              621,
+              64
+            ],
+            [
+              844,
+              96
+            ],
+            [
+              1068,
+              128
+            ],
+            [
+              1301,
+              160
+            ],
+            [
+              1535,
+              192
+            ],
+            [
+              1768,
+              224
+            ],
+            [
+              2002,
+              256
+            ],
+            [
+              2237,
+              288
+            ],
+            [
+              2467,
+              320
+            ],
+            [
+              2694,
+              352
+            ],
+            [
+              2962,
+              384
+            ],
+            [
+              2994,
+              387
+            ]
+          ],
+          "promptTokens": 388
+        },
+        {
+          "taskId": "READ_L6_2",
+          "latencyMs": 828,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: <2>",
+          "ttftMs": 143,
+          "completionTokens": 96,
+          "tokensPerSec": 138.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's try to figure out how many guests didn't have the stew. The passage says that all of them chose the stew except Tobin, Ugo, and Ada. Wait, so if there are 5 guests total (Ada, Ugo, Tobin, Vance, Odile), then excluding those three, we're left with two people who had the stew. So the answer should be 2.\n",
+          "extracted": "2",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              372,
+              32
+            ],
+            [
+              608,
+              64
+            ],
+            [
+              828,
+              91
+            ]
+          ],
+          "promptTokens": 397
+        }
+      ],
+      "runtime": {
+        "modelId": "qwen3-0.6b",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "qwen3"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 4,
+      "horseId": "llama32_1b",
+      "name": "Llama 3.2 1B",
+      "accuracy": 0.42,
+      "clears": 5,
+      "fences": 12,
+      "faults": 28,
+      "partial": 5,
+      "tokens": 191,
+      "avgLatencyMs": 283,
+      "judgeScore": 246.654,
+      "finalTimeSeconds": 3.4,
+      "tasks": [
+        {
+          "taskId": "READ_L1_1",
+          "latencyMs": 184,
+          "accuracy": 1,
+          "score": 70.652,
+          "output": "ANSWER: Nico",
+          "ttftMs": 141,
+          "completionTokens": 5,
+          "tokensPerSec": 93,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Nico",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              183,
+              4
+            ]
+          ],
+          "promptTokens": 269
+        },
+        {
+          "taskId": "READ_L1_2",
+          "latencyMs": 204,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Fergus\nANSWER: Fergus",
+          "ttftMs": 126,
+          "completionTokens": 9,
+          "tokensPerSec": 102.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Fergus",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              204,
+              8
+            ]
+          ],
+          "promptTokens": 274
+        },
+        {
+          "taskId": "READ_L2_1",
+          "latencyMs": 358,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The second verse of the song was sung twice, so it must have been sung by Gwen. \n\nANSWER: Gwen",
+          "ttftMs": 131,
+          "completionTokens": 25,
+          "tokensPerSec": 105.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Gwen",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              358,
+              24
+            ]
+          ],
+          "promptTokens": 268
+        },
+        {
+          "taskId": "READ_L2_2",
+          "latencyMs": 199,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Finn\nANSWER: Finn",
+          "ttftMs": 131,
+          "completionTokens": 8,
+          "tokensPerSec": 102.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Finn",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              199,
+              7
+            ]
+          ],
+          "promptTokens": 282
+        },
+        {
+          "taskId": "READ_L3_1",
+          "latencyMs": 263,
+          "accuracy": 1,
+          "score": 49.43,
+          "output": "Leif and Marlow had the pie.\n\nANSWER: 2",
+          "ttftMs": 130,
+          "completionTokens": 15,
+          "tokensPerSec": 105.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "2",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              263,
+              14
+            ]
+          ],
+          "promptTokens": 271
+        },
+        {
+          "taskId": "READ_L3_2",
+          "latencyMs": 222,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Yara\nANSWER: Yara",
+          "ttftMs": 144,
+          "completionTokens": 9,
+          "tokensPerSec": 102.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Yara",
+          "extraction": "tagged-unparsed",
+          "streamMarks": [
+            [
+              222,
+              8
+            ]
+          ],
+          "promptTokens": 295
+        },
+        {
+          "taskId": "READ_L4_1",
+          "latencyMs": 247,
+          "accuracy": 1,
+          "score": 52.632,
+          "output": "Yuri arrived after Rhea. \n\nANSWER: yes",
+          "ttftMs": 131,
+          "completionTokens": 13,
+          "tokensPerSec": 103.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "yes",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              247,
+              12
+            ]
+          ],
+          "promptTokens": 275
+        },
+        {
+          "taskId": "READ_L4_2",
+          "latencyMs": 175,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: Rafe",
+          "ttftMs": 127,
+          "completionTokens": 6,
+          "tokensPerSec": 104.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Rafe",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              175,
+              5
+            ]
+          ],
+          "promptTokens": 276
+        },
+        {
+          "taskId": "READ_L5_1",
+          "latencyMs": 326,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The passage implies that Ugo brought the cider and therefore did not bring the pie. \n\nANSWER: No",
+          "ttftMs": 126,
+          "completionTokens": 23,
+          "tokensPerSec": 110,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "no",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              326,
+              22
+            ]
+          ],
+          "promptTokens": 279
+        },
+        {
+          "taskId": "READ_L5_2",
+          "latencyMs": 231,
+          "accuracy": 1,
+          "score": 56.277,
+          "output": "Yuri arrived after Saul. \nANSWER: yes",
+          "ttftMs": 126,
+          "completionTokens": 12,
+          "tokensPerSec": 104.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "yes",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              231,
+              11
+            ]
+          ],
+          "promptTokens": 283
+        },
+        {
+          "taskId": "READ_L6_1",
+          "latencyMs": 256,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Perrin arrived after Barnaby.",
+          "ttftMs": 176,
+          "completionTokens": 9,
+          "tokensPerSec": 100,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Perrin arrived after Barnaby",
+          "extraction": "tagged-unparsed",
+          "streamMarks": [
+            [
+              256,
+              8
+            ]
+          ],
+          "promptTokens": 390
+        },
+        {
+          "taskId": "READ_L6_2",
+          "latencyMs": 736,
+          "accuracy": 1,
+          "score": 17.663,
+          "output": "The passage implies that 3 guests did not have the stew. \n\nThe guests who had the stew were:\n\n1. Ugo\n2. Ada\n3. Tobin\n4. Vance\n5. Odile\n\nTherefore, the answer is:\nANSWER: 3",
+          "ttftMs": 208,
+          "completionTokens": 57,
+          "tokensPerSec": 106.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "3",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              501,
+              32
+            ],
+            [
+              736,
+              56
+            ]
+          ],
+          "promptTokens": 399
+        }
+      ],
+      "runtime": {
+        "modelId": "llama-3.2-1b-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "llama"
+      },
+      "pedigree": {
+        "bloodline": "Llama",
+        "stable": "Meta AI",
+        "silks": {
+          "primary": "#0064e0",
+          "secondary": "#ffffff"
+        }
+      }
+    },
+    {
+      "position": 5,
+      "horseId": "qwen25_05b",
+      "name": "Qwen 2.5 0.5B",
+      "accuracy": 0.33,
+      "clears": 4,
+      "fences": 12,
+      "faults": 32,
+      "partial": 4,
+      "tokens": 64,
+      "avgLatencyMs": 98,
+      "judgeScore": 531.232,
+      "finalTimeSeconds": 1.17,
+      "tasks": [
+        {
+          "taskId": "READ_L1_1",
+          "latencyMs": 106,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: Mabel",
+          "ttftMs": 64,
+          "completionTokens": 6,
+          "tokensPerSec": 119,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Mabel",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              106,
+              5
+            ]
+          ],
+          "promptTokens": 288
+        },
+        {
+          "taskId": "READ_L1_2",
+          "latencyMs": 89,
+          "accuracy": 1,
+          "score": 146.067,
+          "output": "ANSWER: Finn",
+          "ttftMs": 59,
+          "completionTokens": 5,
+          "tokensPerSec": 133.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Finn",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              89,
+              4
+            ]
+          ],
+          "promptTokens": 293
+        },
+        {
+          "taskId": "READ_L2_1",
+          "latencyMs": 87,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: Saul",
+          "ttftMs": 58,
+          "completionTokens": 5,
+          "tokensPerSec": 137.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Saul",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              87,
+              4
+            ]
+          ],
+          "promptTokens": 287
+        },
+        {
+          "taskId": "READ_L2_2",
+          "latencyMs": 87,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: Finn",
+          "ttftMs": 59,
+          "completionTokens": 5,
+          "tokensPerSec": 142.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Finn",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              87,
+              4
+            ]
+          ],
+          "promptTokens": 301
+        },
+        {
+          "taskId": "READ_L3_1",
+          "latencyMs": 121,
+          "accuracy": 1,
+          "score": 107.438,
+          "output": "ANSWER: 2",
+          "ttftMs": 61,
+          "completionTokens": 6,
+          "tokensPerSec": 83.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "2",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              121,
+              5
+            ]
+          ],
+          "promptTokens": 290
+        },
+        {
+          "taskId": "READ_L3_2",
+          "latencyMs": 100,
+          "accuracy": 1,
+          "score": 130,
+          "output": "ANSWER: Ugo",
+          "ttftMs": 65,
+          "completionTokens": 6,
+          "tokensPerSec": 142.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Ugo",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              100,
+              5
+            ]
+          ],
+          "promptTokens": 314
+        },
+        {
+          "taskId": "READ_L4_1",
+          "latencyMs": 87,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: NO",
+          "ttftMs": 58,
+          "completionTokens": 5,
+          "tokensPerSec": 137.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "no",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              87,
+              4
+            ]
+          ],
+          "promptTokens": 294
+        },
+        {
+          "taskId": "READ_L4_2",
+          "latencyMs": 88,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: Saul",
+          "ttftMs": 58,
+          "completionTokens": 5,
+          "tokensPerSec": 133.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Saul",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              88,
+              4
+            ]
+          ],
+          "promptTokens": 295
+        },
+        {
+          "taskId": "READ_L5_1",
+          "latencyMs": 88,
+          "accuracy": 1,
+          "score": 147.727,
+          "output": "ANSWER: Yes",
+          "ttftMs": 59,
+          "completionTokens": 5,
+          "tokensPerSec": 137.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "yes",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              88,
+              4
+            ]
+          ],
+          "promptTokens": 298
+        },
+        {
+          "taskId": "READ_L5_2",
+          "latencyMs": 86,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: NO",
+          "ttftMs": 57,
+          "completionTokens": 5,
+          "tokensPerSec": 137.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "no",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              86,
+              4
+            ]
+          ],
+          "promptTokens": 302
+        },
+        {
+          "taskId": "READ_L6_1",
+          "latencyMs": 109,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: NO",
+          "ttftMs": 79,
+          "completionTokens": 5,
+          "tokensPerSec": 133.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "no",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              109,
+              4
+            ]
+          ],
+          "promptTokens": 409
+        },
+        {
+          "taskId": "READ_L6_2",
+          "latencyMs": 122,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 2",
+          "ttftMs": 85,
+          "completionTokens": 6,
+          "tokensPerSec": 135.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "2",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              122,
+              5
+            ]
+          ],
+          "promptTokens": 418
+        }
+      ],
+      "runtime": {
+        "modelId": "qwen2.5-0.5b-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "qwen2"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 6,
+      "horseId": "smollm2_135m",
+      "name": "SmolLM2 135M",
+      "accuracy": 0.33,
+      "clears": 4,
+      "fences": 12,
+      "faults": 32,
+      "partial": 4,
+      "tokens": 448,
+      "avgLatencyMs": 170,
+      "judgeScore": 1218.956,
+      "finalTimeSeconds": 2.04,
+      "tasks": [
+        {
+          "taskId": "READ_L1_1",
+          "latencyMs": 759,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The midwinter feast at the long room above the forge in Morham fell on a frosty evening in March, and Jory gave a short speech and forgot the ending. Jory was hosting, and 3 guests were expected: Nico, Mabel, and Iris.\n\nHard on Nico's heels came Mabel. Iris came in right behind Mabel. Iris knew a verse of a song nobody else did.\n\nA bet was laid on the weather and never settled. Mabel and Nico are brothers, and they sat together as they always do. The pie went to everyone but Mabel.\n\nAn almanac arrived with Iris. Word went round at first that Mabel had brought the honeycomb; in fact it was Nico who had carried it in, and Mabel had brought nothing at all.\n\nThe last of them went home under a clearing sky. The piper from Kingsgate played until midnight.",
+          "ttftMs": 30,
+          "completionTokens": 194,
+          "tokensPerSec": 264.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": null,
+          "extraction": "none",
+          "streamMarks": [
+            [
+              149,
+              32
+            ],
+            [
+              269,
+              64
+            ],
+            [
+              383,
+              96
+            ],
+            [
+              505,
+              128
+            ],
+            [
+              625,
+              160
+            ],
+            [
+              751,
+              192
+            ],
+            [
+              759,
+              193
+            ]
+          ],
+          "promptTokens": 309
+        },
+        {
+          "taskId": "READ_L1_2",
+          "latencyMs": 208,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The boat-naming party at the old tithe barn in Thornmere fell on a frosty evening in February. Finn, Dov, and Fergus were all there to help with the arrival of the new schoolteacher.",
+          "ttftMs": 30,
+          "completionTokens": 48,
+          "tokensPerSec": 264,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": null,
+          "extraction": "none",
+          "streamMarks": [
+            [
+              149,
+              32
+            ],
+            [
+              208,
+              47
+            ]
+          ],
+          "promptTokens": 315
+        },
+        {
+          "taskId": "READ_L2_1",
+          "latencyMs": 251,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The midwinter feast at the chapel schoolroom in Langham fell on a still, cold evening in October. Kestrel was hosting and 3 guests were expected: Saul, Bram, and Gwen.\n\nAnswer with a single name or word from the passage: Saul.",
+          "ttftMs": 29,
+          "completionTokens": 59,
+          "tokensPerSec": 261.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": null,
+          "extraction": "none",
+          "streamMarks": [
+            [
+              149,
+              32
+            ],
+            [
+              251,
+              58
+            ]
+          ],
+          "promptTokens": 311
+        },
+        {
+          "taskId": "READ_L2_2",
+          "latencyMs": 120,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The piper from Thornmere played until midnight, and the last of them went home under a clearing sky.",
+          "ttftMs": 30,
+          "completionTokens": 24,
+          "tokensPerSec": 255.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": null,
+          "extraction": "none",
+          "streamMarks": [
+            [
+              120,
+              23
+            ]
+          ],
+          "promptTokens": 329
+        },
+        {
+          "taskId": "READ_L3_1",
+          "latencyMs": 174,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Leif had brought an almanac, which was Marlow's brother. Marlow had brought nothing at all.\n\nThe last guest who did not have the pie is Leif.",
+          "ttftMs": 29,
+          "completionTokens": 39,
+          "tokensPerSec": 262.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": null,
+          "extraction": "none",
+          "streamMarks": [
+            [
+              147,
+              32
+            ],
+            [
+              173,
+              38
+            ]
+          ],
+          "promptTokens": 308
+        },
+        {
+          "taskId": "READ_L3_2",
+          "latencyMs": 110,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The second guest to arrive is Ugo, who fell asleep briefly in the corner and denied it afterwards.",
+          "ttftMs": 30,
+          "completionTokens": 22,
+          "tokensPerSec": 262.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": null,
+          "extraction": "none",
+          "streamMarks": [
+            [
+              110,
+              21
+            ]
+          ],
+          "promptTokens": 330
+        },
+        {
+          "taskId": "READ_L4_1",
+          "latencyMs": 37,
+          "accuracy": 1,
+          "score": 351.351,
+          "output": "Yes",
+          "ttftMs": 31,
+          "completionTokens": 2,
+          "tokensPerSec": 166.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "yes",
+          "extraction": "bare",
+          "streamMarks": [
+            [
+              37,
+              1
+            ]
+          ],
+          "promptTokens": 321
+        },
+        {
+          "taskId": "READ_L4_2",
+          "latencyMs": 99,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Cleo was the second guest to arrive, and she chose the stew instead of the pie.",
+          "ttftMs": 27,
+          "completionTokens": 20,
+          "tokensPerSec": 263.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": null,
+          "extraction": "none",
+          "streamMarks": [
+            [
+              99,
+              19
+            ]
+          ],
+          "promptTokens": 314
+        },
+        {
+          "taskId": "READ_L5_1",
+          "latencyMs": 36,
+          "accuracy": 1,
+          "score": 361.111,
+          "output": "Yes",
+          "ttftMs": 30,
+          "completionTokens": 2,
+          "tokensPerSec": 166.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "yes",
+          "extraction": "bare",
+          "streamMarks": [
+            [
+              36,
+              1
+            ]
+          ],
+          "promptTokens": 316
+        },
+        {
+          "taskId": "READ_L5_2",
+          "latencyMs": 66,
+          "accuracy": 1,
+          "score": 196.97,
+          "output": "Yes, Yuri arrived before Galen.",
+          "ttftMs": 29,
+          "completionTokens": 10,
+          "tokensPerSec": 243.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "yes",
+          "extraction": "bare",
+          "streamMarks": [
+            [
+              66,
+              9
+            ]
+          ],
+          "promptTokens": 321
+        },
+        {
+          "taskId": "READ_L6_1",
+          "latencyMs": 42,
+          "accuracy": 1,
+          "score": 309.524,
+          "output": "Yes",
+          "ttftMs": 36,
+          "completionTokens": 2,
+          "tokensPerSec": 166.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "yes",
+          "extraction": "bare",
+          "streamMarks": [
+            [
+              42,
+              1
+            ]
+          ],
+          "promptTokens": 442
+        },
+        {
+          "taskId": "READ_L6_2",
+          "latencyMs": 142,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The villagers had 5 guests who were expected to arrive by March 14th, and they all chose the stew.",
+          "ttftMs": 38,
+          "completionTokens": 26,
+          "tokensPerSec": 240.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": null,
+          "extraction": "none",
+          "streamMarks": [
+            [
+              142,
+              25
+            ]
+          ],
+          "promptTokens": 443
+        }
+      ],
+      "runtime": {
+        "modelId": "smollm2-135m-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "llama"
+      },
+      "pedigree": null
+    }
+  ],
+  "verificationProof": {
+    "seedHash": "70256063d60a571fae6e5cb9ffc137977f7d9ac01284342121ed0ce916fe3eba",
+    "commitmentHash": null,
+    "revealedSeed": "pony_reading_20261203",
+    "revealedSalt": null,
+    "manifestHash": "78bbddea1a72fde073c1b7a5c1980f9b92297088f0f939cde599794fe21146ad",
+    "manifest": {
+      "scheme": "hr-manifest-v1",
+      "trackType": "reading",
+      "raceClass": "pony",
+      "provider": "lmstudio",
+      "endpoint": "http://Mac-mini.local:1234",
+      "grade": "standard",
+      "generatorVersion": 3,
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "scaleVersion": 12,
+      "distance": "mile",
+      "fences": 12,
+      "raceConditions": {
+        "scoringVersion": 3,
+        "order": [
+          "clears",
+          "partial",
+          "tokens",
+          "seconds"
+        ],
+        "faultsPerKnock": 4,
+        "partial": "each clear counts 1; a knocked fence counts constraintsEarned/constraintsEarnable (rules a blank reply would fail) or testsPassed/testsTotal",
+        "tokensBasis": "completion tokens over every fence; a failed call or a missing count is charged the token cap",
+        "unraced": "a horse with no judged fences places behind every horse that ran",
+        "voidRule": "no horse clears a fence or earns partial credit: the race is void",
+        "formAffectsTime": false
+      },
+      "inference": {
+        "temperature": 0,
+        "maxTokens": 2048,
+        "timeoutMs": 300000
+      },
+      "codeVersion": "be0f031095669c5df19af272369c1f41fd724c5b-dirty-980a2abce2c46224",
+      "field": [
+        {
+          "horseId": "gemma3_270m",
+          "name": "Gemma 3 270M",
+          "modelId": "gemma-3-270m-it-qat",
+          "format": "gguf",
+          "quantization": "Q4_0",
+          "arch": "gemma3"
+        },
+        {
+          "horseId": "llama32_1b",
+          "name": "Llama 3.2 1B",
+          "modelId": "llama-3.2-1b-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "llama"
+        },
+        {
+          "horseId": "qwen25_05b",
+          "name": "Qwen 2.5 0.5B",
+          "modelId": "qwen2.5-0.5b-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "qwen2"
+        },
+        {
+          "horseId": "qwen3_06b",
+          "name": "Qwen 3 0.6B",
+          "modelId": "qwen3-0.6b",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "qwen3"
+        },
+        {
+          "horseId": "smollm2_135m",
+          "name": "SmolLM2 135M",
+          "modelId": "smollm2-135m-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "llama"
+        },
+        {
+          "horseId": "smollm2_360m",
+          "name": "SmolLM2 360M",
+          "modelId": "smollm2-360m-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "llama"
+        }
+      ]
+    },
+    "reproducible": false,
+    "tasks": [
+      {
+        "id": "READ_L1_1",
+        "kind": "reading",
+        "prompt": "[READ_SCALE] Read the passage, then answer the question from what it says and implies. The arrival clues fix exactly one order of arrival.\n\nThe midwinter feast at the long room above the forge in Morham fell on a frosty evening in March. Jory gave a short speech and forgot the ending. Jory was hosting, and 3 guests were expected: Nico, Mabel and Iris.\n\nHard on Nico's heels came Mabel. Iris came in right behind Mabel. Iris knew a verse of a song nobody else did.\n\nA bet was laid on the weather and never settled. Mabel would not touch the pie and settled for the stew. Mabel and Nico are brothers, and they sat together as they always do. The pie went to everyone but Mabel.\n\nAn almanac arrived with Iris. Word went round at first that Mabel had brought the honeycomb; in fact it was Nico who had carried it in, and Mabel had brought nothing at all.\n\nThe last of them went home under a clearing sky. The piper from Kingsgate played until midnight.\n\nQuestion: Who brought the honeycomb?\nAnswer with a single name or word from the passage.\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "choice",
+          "expected": "Nico",
+          "candidates": [
+            "Mabel",
+            "Nico",
+            "Iris"
+          ],
+          "statedOnly": true
+        },
+        "facts": {
+          "guests": [
+            "Mabel",
+            "Nico",
+            "Iris"
+          ],
+          "order": [
+            "Nico",
+            "Mabel",
+            "Iris"
+          ],
+          "clues": [
+            {
+              "type": "justAfter",
+              "a": "Iris",
+              "b": "Mabel"
+            },
+            {
+              "type": "justAfter",
+              "a": "Mabel",
+              "b": "Nico"
+            }
+          ],
+          "dish": {
+            "Mabel": "stew",
+            "Nico": "pie",
+            "Iris": "pie"
+          },
+          "brought": {
+            "Mabel": null,
+            "Nico": "honeycomb",
+            "Iris": "almanac"
+          },
+          "siblings": [
+            [
+              "Mabel",
+              "Nico"
+            ]
+          ],
+          "pronoun": {
+            "Mabel": "he",
+            "Nico": "he",
+            "Iris": "she"
+          },
+          "correction": {
+            "item": "honeycomb",
+            "truly": "Nico",
+            "falsely": "Mabel"
+          },
+          "question": "brought",
+          "wordCount": 153,
+          "spec": {
+            "guests": 3,
+            "words": 150,
+            "depth": 1,
+            "corefClues": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "Working through the passage, the answer is Nico.\nANSWER: Nico",
+        "simWrongAnswer": "ANSWER: Mabel",
+        "weight": 1.3,
+        "scaleVersion": 1,
+        "level": 1,
+        "rung": "level 1"
+      },
+      {
+        "id": "READ_L1_2",
+        "kind": "reading",
+        "prompt": "[READ_SCALE] Read the passage, then answer the question from what it says and implies. The arrival clues fix exactly one order of arrival.\n\nThe boat-naming party at the old tithe barn in Thornmere fell on a frosty evening in February. Sable was hosting, and 3 guests were expected: Finn, Dov and Fergus. Finn kept mending the fire.\n\nFergus had already found a seat by the time Finn arrived. Finn arrived next after Dov, with nobody in between.\n\nSomeone's umbrella dripped a small lake by the coat hooks. Finn asked for the trout, not the stew. Everyone except Finn had the pie. Fergus, Dov's brother, had driven them both over.\n\nA drum arrived with Dov. A long discussion about the new schoolteacher filled most of an hour. Some said Fergus brought the cider. It was Finn, as Fergus was quick to point out, having brought nothing.\n\nThere were eleven chairs and never quite enough of them in the right place. It was agreed, as it is every year, that it had been the best one yet.\n\nQuestion: Who brought the cider?\nAnswer with a single name or word from the passage.\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "choice",
+          "expected": "Finn",
+          "candidates": [
+            "Fergus",
+            "Dov",
+            "Finn"
+          ],
+          "statedOnly": true
+        },
+        "facts": {
+          "guests": [
+            "Fergus",
+            "Dov",
+            "Finn"
+          ],
+          "order": [
+            "Fergus",
+            "Dov",
+            "Finn"
+          ],
+          "clues": [
+            {
+              "type": "justAfter",
+              "a": "Finn",
+              "b": "Dov"
+            },
+            {
+              "type": "before",
+              "a": "Fergus",
+              "b": "Finn"
+            }
+          ],
+          "dish": {
+            "Fergus": "pie",
+            "Dov": "pie",
+            "Finn": "trout"
+          },
+          "brought": {
+            "Fergus": null,
+            "Dov": "drum",
+            "Finn": "cider"
+          },
+          "siblings": [
+            [
+              "Dov",
+              "Fergus"
+            ]
+          ],
+          "pronoun": {
+            "Fergus": "he",
+            "Dov": "he",
+            "Finn": "he"
+          },
+          "correction": {
+            "item": "cider",
+            "truly": "Finn",
+            "falsely": "Fergus"
+          },
+          "question": "brought",
+          "wordCount": 152,
+          "spec": {
+            "guests": 3,
+            "words": 150,
+            "depth": 1,
+            "corefClues": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "Working through the passage, the answer is Finn.\nANSWER: Finn",
+        "simWrongAnswer": "ANSWER: Fergus",
+        "weight": 1.3,
+        "scaleVersion": 1,
+        "level": 1,
+        "rung": "level 1"
+      },
+      {
+        "id": "READ_L2_1",
+        "kind": "reading",
+        "prompt": "[READ_SCALE] Read the passage, then answer the question from what it says and implies. The arrival clues fix exactly one order of arrival.\n\nThe midwinter feast at the chapel schoolroom in Langham fell on a still, cold evening in October. Kestrel was hosting, and 3 guests were expected: Saul, Bram and Gwen.\n\nHard on Saul's heels came Gwen. Bram arrived to an empty room and helped light the candles.\n\nNobody could remember the second verse of the song, so they sang the first twice. Gwen asked for the pie, not the stew. Saul, Bram's sister, had driven them both over. The stew went to Saul's sister. Everyone except Bram and Gwen had the trout.\n\nWord went round at first that Bram had brought the loaf; in fact it was Saul who had carried it in, and Bram had brought nothing at all. Bram told a long story about a goat that nobody quite believed. Gwen came with a kite under one arm.\n\nChildren were sent to bed twice and came back three times. The last of them went home under a clearing sky.\n\nQuestion: Who had the stew?\nAnswer with a single name or word from the passage.\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "choice",
+          "expected": "Bram",
+          "candidates": [
+            "Bram",
+            "Gwen",
+            "Saul"
+          ],
+          "statedOnly": true
+        },
+        "facts": {
+          "guests": [
+            "Bram",
+            "Gwen",
+            "Saul"
+          ],
+          "order": [
+            "Bram",
+            "Saul",
+            "Gwen"
+          ],
+          "clues": [
+            {
+              "type": "justAfter",
+              "a": "Gwen",
+              "b": "Saul"
+            },
+            {
+              "type": "first",
+              "a": "Bram"
+            }
+          ],
+          "dish": {
+            "Bram": "stew",
+            "Gwen": "pie",
+            "Saul": "trout"
+          },
+          "brought": {
+            "Bram": null,
+            "Gwen": "kite",
+            "Saul": "loaf"
+          },
+          "siblings": [
+            [
+              "Bram",
+              "Saul"
+            ]
+          ],
+          "pronoun": {
+            "Bram": "she",
+            "Gwen": "she",
+            "Saul": "she"
+          },
+          "correction": {
+            "item": "loaf",
+            "truly": "Saul",
+            "falsely": "Bram"
+          },
+          "question": "coref",
+          "wordCount": 160,
+          "spec": {
+            "guests": 3,
+            "words": 150,
+            "depth": 2,
+            "corefClues": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "Working through the passage, the answer is Bram.\nANSWER: Bram",
+        "simWrongAnswer": "ANSWER: Saul",
+        "weight": 1.3,
+        "scaleVersion": 1,
+        "level": 2,
+        "rung": "level 2"
+      },
+      {
+        "id": "READ_L2_2",
+        "kind": "reading",
+        "prompt": "[READ_SCALE] Read the passage, then answer the question from what it says and implies. The arrival clues fix exactly one order of arrival.\n\nThe harvest supper at the mill house in Dunmere fell on a wet evening in December. Fergus was hosting, and 3 guests were expected: Elspeth, Zelda and Finn. The tame jackdaw begged shamelessly from chair to chair.\n\nZelda came in right behind Finn. Finn was there before Elspeth, though not necessarily right before. The arguing about the bridge went on long after the plates were cleared. Two candles had to be replaced before the speeches.\n\nA moth circled the nearest candle for most of the evening. Everyone except Zelda and Finn had the trout. For Zelda it was the stew. Finn would not touch the trout and settled for the pie. Elspeth had come with his sister Zelda.\n\nZelda came with a loaf under one arm. Earlier accounts credited Elspeth with the drum. That was wrong: the drum was Finn's, and Elspeth came with nothing.\n\nThe piper from Thornmere played until midnight. The last of them went home under a clearing sky.\n\nQuestion: Who had the trout?\nAnswer with a single name or word from the passage.\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "choice",
+          "expected": "Elspeth",
+          "candidates": [
+            "Zelda",
+            "Finn",
+            "Elspeth"
+          ],
+          "statedOnly": true
+        },
+        "facts": {
+          "guests": [
+            "Zelda",
+            "Finn",
+            "Elspeth"
+          ],
+          "order": [
+            "Finn",
+            "Zelda",
+            "Elspeth"
+          ],
+          "clues": [
+            {
+              "type": "before",
+              "a": "Finn",
+              "b": "Elspeth"
+            },
+            {
+              "type": "justAfter",
+              "a": "Zelda",
+              "b": "Finn"
+            }
+          ],
+          "dish": {
+            "Zelda": "stew",
+            "Finn": "pie",
+            "Elspeth": "trout"
+          },
+          "brought": {
+            "Zelda": "loaf",
+            "Finn": "drum",
+            "Elspeth": null
+          },
+          "siblings": [
+            [
+              "Elspeth",
+              "Zelda"
+            ]
+          ],
+          "pronoun": {
+            "Zelda": "she",
+            "Finn": "he",
+            "Elspeth": "he"
+          },
+          "correction": {
+            "item": "drum",
+            "truly": "Finn",
+            "falsely": "Elspeth"
+          },
+          "question": "coref",
+          "wordCount": 162,
+          "spec": {
+            "guests": 3,
+            "words": 150,
+            "depth": 2,
+            "corefClues": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "Working through the passage, the answer is Elspeth.\nANSWER: Elspeth",
+        "simWrongAnswer": "ANSWER: Zelda",
+        "weight": 1.3,
+        "scaleVersion": 1,
+        "level": 2,
+        "rung": "level 2"
+      },
+      {
+        "id": "READ_L3_1",
+        "kind": "reading",
+        "prompt": "[READ_SCALE] Read the passage, then answer the question from what it says and implies. The arrival clues fix exactly one order of arrival.\n\nThe boat-naming party at the mill house in Belstead fell on a raw, windy evening in February. Orrin was hosting, and 3 guests were expected: Leif, Lark and Marlow. A long discussion about sheep dip filled most of an hour.\n\nMarlow arrived next after Lark, with nobody in between. Nobody had arrived yet when Lark came in.\n\nMarlow had the stew. Lark had come with her brother Marlow. All of them chose the trout, apart from Leif and Marlow. Marlow fell asleep briefly in the corner and denied it afterwards. Leif would not touch the trout and settled for the pie.\n\nLeif had brought an almanac. Word went round at first that Lark had brought the quilt; in fact it was Marlow who had carried it in, and Lark had brought nothing at all.\n\nThe last of them went home under a clearing sky. Toasts were drunk to the new roof.\n\nQuestion: How many guests did not have the pie?\nAnswer with a number.\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 2,
+          "statedOnly": true
+        },
+        "facts": {
+          "guests": [
+            "Leif",
+            "Lark",
+            "Marlow"
+          ],
+          "order": [
+            "Lark",
+            "Marlow",
+            "Leif"
+          ],
+          "clues": [
+            {
+              "type": "first",
+              "a": "Lark"
+            },
+            {
+              "type": "justAfter",
+              "a": "Marlow",
+              "b": "Lark"
+            }
+          ],
+          "dish": {
+            "Leif": "pie",
+            "Lark": "trout",
+            "Marlow": "stew"
+          },
+          "brought": {
+            "Leif": "almanac",
+            "Lark": null,
+            "Marlow": "quilt"
+          },
+          "siblings": [
+            [
+              "Lark",
+              "Marlow"
+            ]
+          ],
+          "pronoun": {
+            "Leif": "she",
+            "Lark": "she",
+            "Marlow": "he"
+          },
+          "correction": {
+            "item": "quilt",
+            "truly": "Marlow",
+            "falsely": "Lark"
+          },
+          "question": "countNot",
+          "wordCount": 151,
+          "spec": {
+            "guests": 3,
+            "words": 150,
+            "depth": 3,
+            "corefClues": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "Working through the passage, the answer is 2.\nANSWER: 2",
+        "simWrongAnswer": "ANSWER: 1",
+        "weight": 1.3,
+        "scaleVersion": 1,
+        "level": 3,
+        "rung": "level 3"
+      },
+      {
+        "id": "READ_L3_2",
+        "kind": "reading",
+        "prompt": "[READ_SCALE] Read the passage, then answer the question from what it says and implies. The arrival clues fix exactly one order of arrival.\n\nThe midwinter feast at the long room above the forge in Langford fell on a frosty evening in March. Ugo fell asleep briefly in the corner and denied it afterwards. Yara was hosting, and 3 guests were expected: Tamsin, Ugo and Fergus.\n\nHard on Ugo's heels came Fergus. Ugo came in right behind Tamsin.\n\nUgo said the roads would be bad by morning. Ugo and Tamsin are sister and brother, and they sat together as they always do. Tamsin asked for the stew, not the trout. Everyone except Tamsin had the pie.\n\nEarlier accounts credited Ugo with the almanac. That was wrong: the almanac was Fergus's, and Ugo came with nothing. Tamsin came with a cheese under one arm.\n\nOutside, the lane was loud with wind. There were twenty chairs and never quite enough of them in the right place. The last of them went home under a clearing sky. Yara had borrowed chairs from half the village.\n\nQuestion: Who was the second guest to arrive?\nAnswer with a single name or word from the passage.\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "choice",
+          "expected": "Ugo",
+          "candidates": [
+            "Ugo",
+            "Fergus",
+            "Tamsin"
+          ],
+          "statedOnly": true
+        },
+        "facts": {
+          "guests": [
+            "Ugo",
+            "Fergus",
+            "Tamsin"
+          ],
+          "order": [
+            "Tamsin",
+            "Ugo",
+            "Fergus"
+          ],
+          "clues": [
+            {
+              "type": "justAfter",
+              "a": "Fergus",
+              "b": "Ugo"
+            },
+            {
+              "type": "justAfter",
+              "a": "Ugo",
+              "b": "Tamsin"
+            }
+          ],
+          "dish": {
+            "Ugo": "pie",
+            "Fergus": "pie",
+            "Tamsin": "stew"
+          },
+          "brought": {
+            "Ugo": null,
+            "Fergus": "almanac",
+            "Tamsin": "cheese"
+          },
+          "siblings": [
+            [
+              "Ugo",
+              "Tamsin"
+            ]
+          ],
+          "pronoun": {
+            "Ugo": "she",
+            "Fergus": "he",
+            "Tamsin": "he"
+          },
+          "correction": {
+            "item": "almanac",
+            "truly": "Fergus",
+            "falsely": "Ugo"
+          },
+          "question": "kth",
+          "wordCount": 158,
+          "spec": {
+            "guests": 3,
+            "words": 150,
+            "depth": 3,
+            "corefClues": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "Working through the passage, the answer is Ugo.\nANSWER: Ugo",
+        "simWrongAnswer": "ANSWER: Fergus",
+        "weight": 1.3,
+        "scaleVersion": 1,
+        "level": 3,
+        "rung": "level 3"
+      },
+      {
+        "id": "READ_L4_1",
+        "kind": "reading",
+        "prompt": "[READ_SCALE] Read the passage, then answer the question from what it says and implies. The arrival clues fix exactly one order of arrival.\n\nThe boat-naming party at the long room above the forge in Thornfield fell on a still, cold evening in February. Toasts were drunk to the new roof. Sable was hosting, and 4 guests were expected: Rhea, Orrin, Beatrix and Yuri.\n\nYuri had new boots and was asked about them by everyone. Rhea had already found a seat by the time Yuri arrived. Beatrix arrived next after Yuri, with nobody in between. Orrin was the last to arrive, long after the soup had gone round.\n\nFor Beatrix it was the trout. The stew went to everyone but Beatrix and Orrin. Beatrix had come with his sister Orrin. Orrin had the pie.\n\nBeatrix came empty-handed. A honeycomb arrived with Yuri. Some said Rhea brought the cheese. It was Orrin, as Rhea was quick to point out, having brought nothing.\n\nThey left in twos and threes, and the lane was quiet by midnight.\n\nQuestion: Did Yuri arrive before Beatrix?\nAnswer with yes or no.\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "choice",
+          "expected": "yes",
+          "candidates": [
+            "yes",
+            "no"
+          ],
+          "statedOnly": true
+        },
+        "facts": {
+          "guests": [
+            "Yuri",
+            "Beatrix",
+            "Orrin",
+            "Rhea"
+          ],
+          "order": [
+            "Rhea",
+            "Yuri",
+            "Beatrix",
+            "Orrin"
+          ],
+          "clues": [
+            {
+              "type": "justAfter",
+              "a": "Beatrix",
+              "b": "Yuri"
+            },
+            {
+              "type": "before",
+              "a": "Rhea",
+              "b": "Yuri"
+            },
+            {
+              "type": "last",
+              "a": "Orrin"
+            }
+          ],
+          "dish": {
+            "Yuri": "stew",
+            "Beatrix": "trout",
+            "Orrin": "pie",
+            "Rhea": "stew"
+          },
+          "brought": {
+            "Yuri": "honeycomb",
+            "Beatrix": null,
+            "Orrin": "cheese",
+            "Rhea": null
+          },
+          "siblings": [
+            [
+              "Beatrix",
+              "Orrin"
+            ]
+          ],
+          "pronoun": {
+            "Yuri": "she",
+            "Beatrix": "he",
+            "Orrin": "she",
+            "Rhea": "he"
+          },
+          "correction": {
+            "item": "cheese",
+            "truly": "Orrin",
+            "falsely": "Rhea"
+          },
+          "question": "yesno",
+          "wordCount": 150,
+          "spec": {
+            "guests": 4,
+            "words": 150,
+            "depth": 3,
+            "corefClues": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "Working through the passage, the answer is yes.\nANSWER: yes",
+        "simWrongAnswer": "ANSWER: no",
+        "weight": 1.3,
+        "scaleVersion": 1,
+        "level": 4,
+        "rung": "level 4"
+      },
+      {
+        "id": "READ_L4_2",
+        "kind": "reading",
+        "prompt": "[READ_SCALE] Read the passage, then answer the question from what it says and implies. The arrival clues fix exactly one order of arrival.\n\nThe midwinter feast at the mill house in Thornton fell on a warm, dusty evening in January. Dashiell was hosting, and 4 guests were expected: Cleo, Rafe, Saul and Hugo.\n\nBy the time Rafe came in, Cleo had been there a good while. Hard on Saul's heels came Cleo. Hugo came in right behind Cleo.\n\nCleo asked for the trout, not the pie. All of them chose the stew, apart from Cleo and Saul. Rafe and Cleo are sisters, and they sat together as they always do. For Saul it was the pie.\n\nChildren were sent to bed twice and came back three times. Rafe came with a honeycomb under one arm. Cleo brought nothing but an appetite. Earlier accounts credited Hugo with the cheese. That was wrong: the cheese was Saul's, and Hugo came with nothing.\n\nThey left in twos and threes, and the lane was quiet by midnight.\n\nQuestion: Who was the second guest to arrive?\nAnswer with a single name or word from the passage.\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "choice",
+          "expected": "Cleo",
+          "candidates": [
+            "Cleo",
+            "Hugo",
+            "Saul",
+            "Rafe"
+          ],
+          "statedOnly": true
+        },
+        "facts": {
+          "guests": [
+            "Cleo",
+            "Hugo",
+            "Saul",
+            "Rafe"
+          ],
+          "order": [
+            "Saul",
+            "Cleo",
+            "Hugo",
+            "Rafe"
+          ],
+          "clues": [
+            {
+              "type": "justAfter",
+              "a": "Cleo",
+              "b": "Saul"
+            },
+            {
+              "type": "before",
+              "a": "Cleo",
+              "b": "Rafe"
+            },
+            {
+              "type": "justAfter",
+              "a": "Hugo",
+              "b": "Cleo"
+            }
+          ],
+          "dish": {
+            "Cleo": "trout",
+            "Hugo": "stew",
+            "Saul": "pie",
+            "Rafe": "stew"
+          },
+          "brought": {
+            "Cleo": null,
+            "Hugo": null,
+            "Saul": "cheese",
+            "Rafe": "honeycomb"
+          },
+          "siblings": [
+            [
+              "Rafe",
+              "Cleo"
+            ]
+          ],
+          "pronoun": {
+            "Cleo": "she",
+            "Hugo": "she",
+            "Saul": "he",
+            "Rafe": "she"
+          },
+          "correction": {
+            "item": "cheese",
+            "truly": "Saul",
+            "falsely": "Hugo"
+          },
+          "question": "kth",
+          "wordCount": 150,
+          "spec": {
+            "guests": 4,
+            "words": 150,
+            "depth": 3,
+            "corefClues": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "Working through the passage, the answer is Cleo.\nANSWER: Cleo",
+        "simWrongAnswer": "ANSWER: Hugo",
+        "weight": 1.3,
+        "scaleVersion": 1,
+        "level": 4,
+        "rung": "level 4"
+      },
+      {
+        "id": "READ_L5_1",
+        "kind": "reading",
+        "prompt": "[READ_SCALE] Read the passage, then answer the question from what it says and implies. The arrival clues fix exactly one order of arrival.\n\nThe harvest supper at the mill house in Kingsfield fell on a warm, dusty evening in December. Flint was hosting, and 5 guests were expected: Vera, Mabel, Kit, Ugo and Barnaby.\n\nHard on Vera's heels came Mabel. Barnaby arrived next after Kit, with nobody in between. Hard on Ugo's heels came Vera. By the time Kit came in, Ugo had been there a good while.\n\nUgo and Mabel are sisters, and they sat together as they always do. Everyone except Kit and Ugo had the pie. Ugo had the stew. Kit had the stew.\n\nVera brought nothing but an appetite. Word went round at first that Ugo had brought the cider; in fact it was Barnaby who had carried it in, and Ugo had brought nothing at all. Kit came with a quilt under one arm. Mabel had brought an almanac.\n\nIt was agreed, as it is every year, that it had been the best one yet.\n\nQuestion: Did Mabel have the pie?\nAnswer with yes or no.\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "choice",
+          "expected": "yes",
+          "candidates": [
+            "yes",
+            "no"
+          ],
+          "statedOnly": true
+        },
+        "facts": {
+          "guests": [
+            "Vera",
+            "Mabel",
+            "Kit",
+            "Ugo",
+            "Barnaby"
+          ],
+          "order": [
+            "Ugo",
+            "Vera",
+            "Mabel",
+            "Kit",
+            "Barnaby"
+          ],
+          "clues": [
+            {
+              "type": "justAfter",
+              "a": "Vera",
+              "b": "Ugo"
+            },
+            {
+              "type": "before",
+              "a": "Ugo",
+              "b": "Kit"
+            },
+            {
+              "type": "justAfter",
+              "a": "Barnaby",
+              "b": "Kit"
+            },
+            {
+              "type": "justAfter",
+              "a": "Mabel",
+              "b": "Vera"
+            }
+          ],
+          "dish": {
+            "Vera": "pie",
+            "Mabel": "pie",
+            "Kit": "stew",
+            "Ugo": "stew",
+            "Barnaby": "pie"
+          },
+          "brought": {
+            "Vera": null,
+            "Mabel": "almanac",
+            "Kit": "quilt",
+            "Ugo": null,
+            "Barnaby": "cider"
+          },
+          "siblings": [
+            [
+              "Ugo",
+              "Mabel"
+            ]
+          ],
+          "pronoun": {
+            "Vera": "he",
+            "Mabel": "she",
+            "Kit": "she",
+            "Ugo": "she",
+            "Barnaby": "he"
+          },
+          "correction": {
+            "item": "cider",
+            "truly": "Barnaby",
+            "falsely": "Ugo"
+          },
+          "question": "yesno",
+          "wordCount": 157,
+          "spec": {
+            "guests": 5,
+            "words": 150,
+            "depth": 3,
+            "corefClues": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "Working through the passage, the answer is yes.\nANSWER: yes",
+        "simWrongAnswer": "ANSWER: no",
+        "weight": 1.3,
+        "scaleVersion": 1,
+        "level": 5,
+        "rung": "level 5"
+      },
+      {
+        "id": "READ_L5_2",
+        "kind": "reading",
+        "prompt": "[READ_SCALE] Read the passage, then answer the question from what it says and implies. The arrival clues fix exactly one order of arrival.\n\nThe midwinter feast at the chapel schoolroom in Hartstead fell on a mild, misty evening in December. Quill was hosting, and 5 guests were expected: Galen, Cosmo, Yuri, Kit and Saul.\n\nYuri arrived next after Saul, with nobody in between. Cosmo was the last to arrive, long after the soup had gone round. Galen turned up some while after Saul. Cosmo arrived next after Kit, with nobody in between.\n\nAll of them chose the trout, apart from Saul, Galen and Cosmo. For Cosmo it was the stew. Saul had the pie. Galen would not touch the trout and settled for the pie. Galen had come with his sister Cosmo.\n\nYuri came with a cider under one arm. Kit had brought an almanac. Word went round at first that Cosmo had brought the cheese; in fact it was Saul who had carried it in, and Cosmo had brought nothing at all.\n\nThe last of them went home under a clearing sky.\n\nQuestion: Did Yuri arrive before Galen?\nAnswer with yes or no.\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "choice",
+          "expected": "yes",
+          "candidates": [
+            "yes",
+            "no"
+          ],
+          "statedOnly": true
+        },
+        "facts": {
+          "guests": [
+            "Saul",
+            "Yuri",
+            "Kit",
+            "Galen",
+            "Cosmo"
+          ],
+          "order": [
+            "Saul",
+            "Yuri",
+            "Galen",
+            "Kit",
+            "Cosmo"
+          ],
+          "clues": [
+            {
+              "type": "justAfter",
+              "a": "Yuri",
+              "b": "Saul"
+            },
+            {
+              "type": "before",
+              "a": "Saul",
+              "b": "Galen"
+            },
+            {
+              "type": "last",
+              "a": "Cosmo"
+            },
+            {
+              "type": "justAfter",
+              "a": "Cosmo",
+              "b": "Kit"
+            }
+          ],
+          "dish": {
+            "Saul": "pie",
+            "Yuri": "trout",
+            "Kit": "trout",
+            "Galen": "pie",
+            "Cosmo": "stew"
+          },
+          "brought": {
+            "Saul": "cheese",
+            "Yuri": "cider",
+            "Kit": "almanac",
+            "Galen": null,
+            "Cosmo": null
+          },
+          "siblings": [
+            [
+              "Galen",
+              "Cosmo"
+            ]
+          ],
+          "pronoun": {
+            "Saul": "she",
+            "Yuri": "he",
+            "Kit": "she",
+            "Galen": "he",
+            "Cosmo": "she"
+          },
+          "correction": {
+            "item": "cheese",
+            "truly": "Saul",
+            "falsely": "Cosmo"
+          },
+          "question": "yesno",
+          "wordCount": 160,
+          "spec": {
+            "guests": 5,
+            "words": 150,
+            "depth": 3,
+            "corefClues": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "Working through the passage, the answer is yes.\nANSWER: yes",
+        "simWrongAnswer": "ANSWER: no",
+        "weight": 1.3,
+        "scaleVersion": 1,
+        "level": 5,
+        "rung": "level 5"
+      },
+      {
+        "id": "READ_L6_1",
+        "kind": "reading",
+        "prompt": "[READ_SCALE] Read the passage, then answer the question from what it says and implies. The arrival clues fix exactly one order of arrival.\n\nThe midwinter feast at the long room above the forge in Carby fell on a mild, misty evening in October. A long discussion about the new schoolteacher filled most of an hour. A good deal of punch was drunk before anyone thought of leaving. Saul was hosting, and 5 guests were expected: Ulla, Ada, Jasper, Barnaby and Perrin.\n\nNobody could remember the second verse of the song, so they sang the first twice. Ulla had already found a seat by the time Jasper arrived. Perrin fell asleep briefly in the corner and denied it afterwards. A dog slept under the bench and twitched at every laugh. Hard on Perrin's heels came Barnaby. Ada had barely hung up a coat when Perrin followed through the door. Perrin had already found a seat by the time Ulla arrived.\n\nFor Ulla it was the stew. Everyone except Jasper, Perrin and Ulla had the trout. Jasper had the stew. Ada had come with her brother Ulla. For Perrin it was the pie.\n\nThe chimney smoked whenever the wind backed to the east. The draught came and went as it pleased. There was a great deal of laughter about very little. Jasper came empty-handed. Word went round at first that Perrin had brought the almanac; in fact it was Ada who had carried it in, and Perrin had brought nothing at all. Barnaby had brought a cheese. Ulla had brought a drum.\n\nThey left in twos and threes, and the lane was quiet by midnight.\n\nQuestion: Did Perrin arrive before Barnaby?\nAnswer with yes or no.\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "choice",
+          "expected": "yes",
+          "candidates": [
+            "yes",
+            "no"
+          ],
+          "statedOnly": true
+        },
+        "facts": {
+          "guests": [
+            "Barnaby",
+            "Ada",
+            "Jasper",
+            "Perrin",
+            "Ulla"
+          ],
+          "order": [
+            "Ada",
+            "Perrin",
+            "Barnaby",
+            "Ulla",
+            "Jasper"
+          ],
+          "clues": [
+            {
+              "type": "before",
+              "a": "Ulla",
+              "b": "Jasper"
+            },
+            {
+              "type": "justAfter",
+              "a": "Barnaby",
+              "b": "Perrin"
+            },
+            {
+              "type": "before",
+              "a": "Perrin",
+              "b": "Ulla"
+            },
+            {
+              "type": "justAfter",
+              "a": "Perrin",
+              "b": "Ada"
+            }
+          ],
+          "dish": {
+            "Barnaby": "trout",
+            "Ada": "trout",
+            "Jasper": "stew",
+            "Perrin": "pie",
+            "Ulla": "stew"
+          },
+          "brought": {
+            "Barnaby": "cheese",
+            "Ada": "almanac",
+            "Jasper": null,
+            "Perrin": null,
+            "Ulla": "drum"
+          },
+          "siblings": [
+            [
+              "Ada",
+              "Ulla"
+            ]
+          ],
+          "pronoun": {
+            "Barnaby": "he",
+            "Ada": "she",
+            "Jasper": "he",
+            "Perrin": "she",
+            "Ulla": "he"
+          },
+          "correction": {
+            "item": "almanac",
+            "truly": "Ada",
+            "falsely": "Perrin"
+          },
+          "question": "yesno",
+          "wordCount": 250,
+          "spec": {
+            "guests": 5,
+            "words": 250,
+            "depth": 3,
+            "corefClues": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "Working through the passage, the answer is yes.\nANSWER: yes",
+        "simWrongAnswer": "ANSWER: no",
+        "weight": 1.3,
+        "scaleVersion": 1,
+        "level": 6,
+        "rung": "level 6"
+      },
+      {
+        "id": "READ_L6_2",
+        "kind": "reading",
+        "prompt": "[READ_SCALE] Read the passage, then answer the question from what it says and implies. The arrival clues fix exactly one order of arrival.\n\nThe harvest supper at the mill house in Carford fell on a mild, misty evening in March. Ugo drew a map of the parish on the back of a bill and got the river wrong. The pudding was late and nobody complained. Galen was hosting, and 5 guests were expected: Ada, Ugo, Tobin, Vance and Odile. Tobin and Ada compared notes on the late frost.\n\nOdile was there before Vance, though not necessarily right before. Hard on Vance's heels came Ugo. Vance came in right behind Tobin. Odile arrived next after Ada, with nobody in between. Ada admired the brass lamps.\n\nUgo had the pie. For Ada it was the pie. Odile had come with her brother Vance. Tobin had the trout. All of them chose the stew, apart from Tobin, Ugo and Ada. Ada mended a broken chair leg with string and confidence.\n\nChildren were sent to bed twice and came back three times. Vance came with a loaf under one arm. Earlier accounts credited Tobin with the cider. That was wrong: the cider was Odile's, and Tobin came with nothing. Ada brought nothing but an appetite. Ada told a long story about a rowing boat that nobody quite believed. A kite arrived with Ugo.\n\nGalen had chalked the seating plan on a slate and nobody followed it. They left in twos and threes, and the lane was quiet by midnight. Someone had hung dried hops from the beams. Nobody could remember the second verse of the song, so they sang the first twice.\n\nQuestion: How many guests did not have the stew?\nAnswer with a number.\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 3,
+          "statedOnly": true
+        },
+        "facts": {
+          "guests": [
+            "Vance",
+            "Tobin",
+            "Odile",
+            "Ugo",
+            "Ada"
+          ],
+          "order": [
+            "Ada",
+            "Odile",
+            "Tobin",
+            "Vance",
+            "Ugo"
+          ],
+          "clues": [
+            {
+              "type": "justAfter",
+              "a": "Vance",
+              "b": "Tobin"
+            },
+            {
+              "type": "justAfter",
+              "a": "Odile",
+              "b": "Ada"
+            },
+            {
+              "type": "justAfter",
+              "a": "Ugo",
+              "b": "Vance"
+            },
+            {
+              "type": "before",
+              "a": "Odile",
+              "b": "Vance"
+            }
+          ],
+          "dish": {
+            "Vance": "stew",
+            "Tobin": "trout",
+            "Odile": "stew",
+            "Ugo": "pie",
+            "Ada": "pie"
+          },
+          "brought": {
+            "Vance": "loaf",
+            "Tobin": null,
+            "Odile": "cider",
+            "Ugo": "kite",
+            "Ada": null
+          },
+          "siblings": [
+            [
+              "Odile",
+              "Vance"
+            ]
+          ],
+          "pronoun": {
+            "Vance": "he",
+            "Tobin": "he",
+            "Odile": "she",
+            "Ugo": "he",
+            "Ada": "he"
+          },
+          "correction": {
+            "item": "cider",
+            "truly": "Odile",
+            "falsely": "Tobin"
+          },
+          "question": "countNot",
+          "wordCount": 255,
+          "spec": {
+            "guests": 5,
+            "words": 250,
+            "depth": 3,
+            "corefClues": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "Working through the passage, the answer is 3.\nANSWER: 3",
+        "simWrongAnswer": "ANSWER: 2",
+        "weight": 1.3,
+        "scaleVersion": 1,
+        "level": 6,
+        "rung": "level 6"
+      }
+    ]
+  }
+}

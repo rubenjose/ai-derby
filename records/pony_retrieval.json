@@ -1,0 +1,2885 @@
+{
+  "raceId": "race-35ed02b07b4272684ff2ca8a86bff10d",
+  "seed": "pony_retrieval_20261129",
+  "trackType": "retrieval",
+  "grade": "standard",
+  "distance": "mile",
+  "fences": 12,
+  "raceClass": "pony",
+  "provider": "lmstudio",
+  "timestamp": "2026-11-27T09:27:54.528Z",
+  "raceConditions": {
+    "scoringVersion": 3,
+    "order": [
+      "clears",
+      "partial",
+      "tokens",
+      "seconds"
+    ],
+    "faultsPerKnock": 4,
+    "partial": "each clear counts 1; a knocked fence counts constraintsEarned/constraintsEarnable (rules a blank reply would fail) or testsPassed/testsTotal",
+    "tokensBasis": "completion tokens over every fence; a failed call or a missing count is charged the token cap",
+    "unraced": "a horse with no judged fences places behind every horse that ran",
+    "voidRule": "no horse clears a fence or earns partial credit: the race is void",
+    "formAffectsTime": false
+  },
+  "entrants": [
+    {
+      "position": 1,
+      "horseId": "qwen3_06b",
+      "name": "Qwen 3 0.6B",
+      "accuracy": 1,
+      "clears": 12,
+      "fences": 12,
+      "faults": 0,
+      "partial": 12,
+      "tokens": 4244,
+      "avgLatencyMs": 2736,
+      "judgeScore": 61.569,
+      "finalTimeSeconds": 32.83,
+      "tasks": [
+        {
+          "taskId": "RETR_TASK_1",
+          "latencyMs": 1269,
+          "accuracy": 1,
+          "score": 7.88,
+          "output": "ANSWER: <Yara>",
+          "ttftMs": 83,
+          "completionTokens": 166,
+          "tokensPerSec": 139.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. The question is asking who is the courier for Belton. I need to look at the dispatch ledger provided and find the entry for Belton.\n\nLooking through the list of towns and their couriers:\n\nElmwick - Linus  \nKingston - Vera  \nLangfield - Fergus  \nElmmore - Jory  \nThornford - Jasper  \nKingsstead - Niamh  \nAshmore - Dov  \nCarham - Greer  \nBelmere - Rhea  \nBelton - Yara  \nHartmore - Kestrel  \nKingsmore - Wren  \n\nSo, the entry for Belton is under \"Belton\" with the courier listed as Yara. Therefore, the answer should be Yara.\n",
+          "extracted": "Yara",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              313,
+              32
+            ],
+            [
+              543,
+              64
+            ],
+            [
+              776,
+              96
+            ],
+            [
+              1010,
+              128
+            ],
+            [
+              1254,
+              160
+            ],
+            [
+              1269,
+              161
+            ]
+          ],
+          "promptTokens": 146
+        },
+        {
+          "taskId": "RETR_TASK_2",
+          "latencyMs": 1458,
+          "accuracy": 1,
+          "score": 6.859,
+          "output": "ANSWER: <Juno>",
+          "ttftMs": 61,
+          "completionTokens": 201,
+          "tokensPerSec": 143.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. The question is asking who is the courier for Hartgate. I need to look at the dispatch ledger provided and find the entry related to Hartgate.\n\nLooking through the list of towns and their couriers:\n\nHartton: Finn  \nCarmore: Yuri  \nHartford: Hugo  \nLangmere: Kestrel  \nHartgate: Juno  \nFenby: Hester  \nCarstead: Rhea  \nCarton: Zelda  \nMorgate: Greer  \nBelby: Wren  \nKingston: Tobin  \nFenmore: Zeke  \n\nSo, the entry for Hartgate is Juno. The courier for Hartgate is Juno. I should make sure there's no other entry with Hartgate in the list. Let me double-check. Yes, only one line mentions Hartgate as the town with courier Juno. Therefore, the answer should be Juno.\n",
+          "extracted": "Juno",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              285,
+              32
+            ],
+            [
+              514,
+              64
+            ],
+            [
+              734,
+              96
+            ],
+            [
+              954,
+              128
+            ],
+            [
+              1177,
+              160
+            ],
+            [
+              1421,
+              192
+            ],
+            [
+              1457,
+              196
+            ]
+          ],
+          "promptTokens": 144
+        },
+        {
+          "taskId": "RETR_TASK_3",
+          "latencyMs": 1602,
+          "accuracy": 1,
+          "score": 6.242,
+          "output": "ANSWER: <Jory>",
+          "ttftMs": 64,
+          "completionTokens": 219,
+          "tokensPerSec": 141.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. The question is asking who is the courier for Ashwick. I need to look at the dispatch ledger provided and find out which courier is assigned to that town.\n\nFirst, I'll go through each line one by one. Let me start with Glenstead: courier Tobin. Then Dunby: Pia. Langstead: Beatrix. Hartby: Nell. Kingsmere: Delphine. Carham: Saul. Ashwick: Jory. Oh, there we go! So the town is Ashwick and the courier is Jory.\n\nWait, let me double-check to make sure I didn't mix up any names. The list goes from Glenstead to Ashwick, then Langmore, Kingsgate, etc. Each line clearly states the town and the courier. Since Ashwick's entry is \"Ashwick: courier Jory,\" that must be the correct answer.\n\nI don't see any other entries for Ashwick, so I'm confident that Jory is the right courier.\n",
+          "extracted": "Jory",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              288,
+              32
+            ],
+            [
+              520,
+              64
+            ],
+            [
+              752,
+              96
+            ],
+            [
+              981,
+              128
+            ],
+            [
+              1203,
+              160
+            ],
+            [
+              1425,
+              192
+            ],
+            [
+              1602,
+              214
+            ]
+          ],
+          "promptTokens": 147
+        },
+        {
+          "taskId": "RETR_TASK_4",
+          "latencyMs": 1856,
+          "accuracy": 1,
+          "score": 5.388,
+          "output": "ANSWER: <Cosmo>",
+          "ttftMs": 68,
+          "completionTokens": 255,
+          "tokensPerSec": 142.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. The question is asking who is the courier for Glenfield. I need to look at the dispatch ledger provided and find out which courier is assigned to that town.\n\nFirst, I'll go through each line of the ledger one by one. Let me start with the first entry: \n\nKingston: courier Ulla\nGlenfield: courier Cosmo\nHartstead: courier Ugo\nKingsgate: courier Jory\nAshmore: courier Hollis\nThornby: courier Iris\nBelham: courier Beatrix\nFenby: courier Kit\nKingsstead: courier Willa\nDunford: courier Perrin\nCarham: courier Orrin\nLanggate: courier Marlow\n\nSo, looking at the second line, which is for Glenfield. The town name here is Glenfield, and the corresponding courier is Cosmo. \n\nI need to make sure there's no other entry with the same town. Let me check again. No, each line lists a different town and its courier. So Glenfield's courier must be Cosmo.\n\nTherefore, the answer should be ANSWER: <answer> where the answer is Cosmo.\n",
+          "extracted": "Cosmo",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              291,
+              32
+            ],
+            [
+              520,
+              64
+            ],
+            [
+              751,
+              96
+            ],
+            [
+              983,
+              128
+            ],
+            [
+              1212,
+              160
+            ],
+            [
+              1432,
+              192
+            ],
+            [
+              1653,
+              224
+            ],
+            [
+              1856,
+              250
+            ]
+          ],
+          "promptTokens": 145
+        },
+        {
+          "taskId": "RETR_TASK_5",
+          "latencyMs": 1437,
+          "accuracy": 1,
+          "score": 6.959,
+          "output": "ANSWER: <Imogen>",
+          "ttftMs": 108,
+          "completionTokens": 187,
+          "tokensPerSec": 140,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. The question is asking who is the courier for Kingsmore. I need to look at the dispatch ledger provided and find the entry for Kingsmore.\n\nFirst, I'll go through each line one by one. Let me start with Elmmore: Jory. Then Carstead: Beatrix. Glenford: Odile. Hartton: Ezra. Belmore: Rhea. Langford: Cleo. Fenham: Wren. Kingsmore: Imogen. Oh, there we go! So the courier for Kingsmore is Imogen.\n\nWait, let me double-check to make sure I didn't miss any other entries. The list continues with others like Cargate: Kit, Glenstead: Niamh, etc. Yes, Kingsmore's entry is clearly listed as Imogen. So the answer should be Imogen.\n",
+          "extracted": "Imogen",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              334,
+              32
+            ],
+            [
+              566,
+              64
+            ],
+            [
+              801,
+              96
+            ],
+            [
+              1032,
+              128
+            ],
+            [
+              1263,
+              160
+            ],
+            [
+              1437,
+              182
+            ]
+          ],
+          "promptTokens": 280
+        },
+        {
+          "taskId": "RETR_TASK_6",
+          "latencyMs": 1760,
+          "accuracy": 1,
+          "score": 5.682,
+          "output": "ANSWER: <Jory>",
+          "ttftMs": 101,
+          "completionTokens": 233,
+          "tokensPerSec": 139.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. The question is asking who is the courier for Glenby. I need to look at the dispatch ledger provided and find the entry for Glenby.\n\nFirst, I'll go through each line one by one. Let me start with Belton: Leif, then Kingsham: Anouk, Cargate: Zeke, Langstead: Barnaby, Fenwick: Tamsin, Morton: Niamh, Morfield: Imogen, Elmgate: Nico, Dunwick: Dashiell, Ashford: Ada, Kingston: Pia, Langham: Ulla, Elmmore: Yara, Fengate: Flint, Ashgate: Bram, Kingsmere: Cosmo, Carham: Kai, Carmere: Quill, Thornford: Fergus, Morgate: Iris, Belwick: Juno, Glenby: Jory. \n\nWait, looking at the list again, after all the other towns and couriers, the last entry is Glenby with courier Jory. So the answer should be Jory.\n",
+          "extracted": "Jory",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              315,
+              32
+            ],
+            [
+              548,
+              64
+            ],
+            [
+              779,
+              96
+            ],
+            [
+              1010,
+              128
+            ],
+            [
+              1242,
+              160
+            ],
+            [
+              1476,
+              192
+            ],
+            [
+              1724,
+              224
+            ],
+            [
+              1760,
+              228
+            ]
+          ],
+          "promptTokens": 278
+        },
+        {
+          "taskId": "RETR_TASK_7",
+          "latencyMs": 1695,
+          "accuracy": 1,
+          "score": 5.9,
+          "output": "ANSWER: <answer>Vera>",
+          "ttftMs": 101,
+          "completionTokens": 227,
+          "tokensPerSec": 141.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. The question is asking who is the courier for Belstead. I need to look at the dispatch ledger provided and find the entry for Belstead.\n\nLooking through the list of town names and their couriers:\n\nBelton: courier Odile  \nGlenford: courier Imogen  \nBelby: courier Zeke  \nAshton: courier Marlow  \nThornton: courier Rhea  \nLanggate: courier Beatrix  \nLangfield: courier Kit  \nThornstead: courier Orrin  \nCargate: courier Gwen  \nAshham: courier Dov  \nMorford: courier Cleo  \nMorton: courier Bram  \nLangstead: courier Juno  \nCarton: courier Jory  \nMorstead: courier Finn  \nCarham: courier Jasper  \nFenford: courier Pia  \nLangford: courier Otto  \nFenstead: courier Saul  \nFengate: courier Hester  \nBelstead: courier Vera  \n\nWait, looking at the last entry, Belstead's courier is Vera. So the answer should be Vera.\n",
+          "extracted": "Vera",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              315,
+              32
+            ],
+            [
+              536,
+              64
+            ],
+            [
+              768,
+              96
+            ],
+            [
+              999,
+              128
+            ],
+            [
+              1228,
+              160
+            ],
+            [
+              1457,
+              192
+            ],
+            [
+              1695,
+              222
+            ]
+          ],
+          "promptTokens": 273
+        },
+        {
+          "taskId": "RETR_TASK_8",
+          "latencyMs": 2393,
+          "accuracy": 1,
+          "score": 4.179,
+          "output": "ANSWER: <Zelda>",
+          "ttftMs": 108,
+          "completionTokens": 323,
+          "tokensPerSec": 140.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. The question is asking who is the courier for Hartham. I need to look at the dispatch ledger provided and find the entry for Hartham.\n\nLooking through the list of towns and their couriers:\n\nFenfield: Ada  \nLangstead: Galen  \nHartford: Odile  \nHartham: Zelda  \nHartton: Jasper  \nHartwick: Orrin  \nAshby: Tamsin  \nLangford: Dashiell  \nHartgate: Willa  \nDunfield: Hester  \nAshham: Yuri  \nLangton: Juno  \nBelgate: Yara  \nAshmere: Jory  \nAshwick: Niamh  \nDungate: Vera  \nGlenford: Lark  \nGlenfield: Ivo  \nThornmere: Kai  \nElmmere: Zeke  \nElmton: Linus  \nElmgate: Mabel  \nKingsfield: Ugo  \nGlenmore: Ezra  \nCarton: Beatrix  \nFenmore: Gwen  \nLangham: Kit  \nCarmore: Sable  \nBelmere: Vance  \nElmham: Hugo  \n\nNow, I need to find the entry for Hartham. The list shows that Hartham's courier is Zelda. Let me double-check to make sure there's no typo or mistake in the order. Yes, the third line after Fenfield starts with Hartham, and the courier listed there is Zelda. \n\nSo the answer should be Zelda.\n",
+          "extracted": "Zelda",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              327,
+              32
+            ],
+            [
+              548,
+              64
+            ],
+            [
+              769,
+              96
+            ],
+            [
+              1003,
+              128
+            ],
+            [
+              1236,
+              160
+            ],
+            [
+              1470,
+              192
+            ],
+            [
+              1703,
+              224
+            ],
+            [
+              1934,
+              256
+            ],
+            [
+              2162,
+              288
+            ],
+            [
+              2393,
+              318
+            ]
+          ],
+          "promptTokens": 278
+        },
+        {
+          "taskId": "RETR_TASK_9",
+          "latencyMs": 2126,
+          "accuracy": 1,
+          "score": 4.704,
+          "output": "ANSWER: <Iris>",
+          "ttftMs": 170,
+          "completionTokens": 273,
+          "tokensPerSec": 139.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. The question is asking who is the courier for Hartgate. I need to look through the list provided and find the entry for Hartgate.\n\nLooking at the dispatch ledger, each line lists a town and its courier. Let me go through them one by one. \n\nFirst, Dunstead: Cleo. Then Kingsby: Corin. Dungate: Jory. Kingston: Yuri. Hartton: Marlow. Cargate: Zelda. Hartmere: Zeke. Glengate: Ulla. Elmstead: Ezra. Hartgate: Iris. Oh, there we go! The entry for Hartgate is Iris.\n\nWait, let me double-check to make sure I didn't miss any other entries. Let's see the order again:\n\n1. Dunstead - Cleo\n2. Kingsby - Corin\n3. Dungate - Jory\n4. Kingston - Yuri\n5. Hartton - Marlow\n6. Cargate - Zelda\n7. Hartmere - Zeke\n8. Glengate - Ulla\n9. Elmstead - Ezra\n10. Hartgate - Iris\n\nYes, that's correct. So the courier for Hartgate is Iris. The answer should be in the format specified.\n",
+          "extracted": "Iris",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              396,
+              32
+            ],
+            [
+              629,
+              64
+            ],
+            [
+              863,
+              96
+            ],
+            [
+              1098,
+              128
+            ],
+            [
+              1333,
+              160
+            ],
+            [
+              1569,
+              192
+            ],
+            [
+              1793,
+              224
+            ],
+            [
+              2018,
+              256
+            ],
+            [
+              2125,
+              268
+            ]
+          ],
+          "promptTokens": 501
+        },
+        {
+          "taskId": "RETR_TASK_10",
+          "latencyMs": 2974,
+          "accuracy": 1,
+          "score": 3.362,
+          "output": "ANSWER: <Marlow>",
+          "ttftMs": 172,
+          "completionTokens": 389,
+          "tokensPerSec": 138.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. The question is asking who is the courier for Carton. I need to look through all the information provided in the dispatch ledger and find where Carton is mentioned.\n\nFirst, I'll start by scanning each line of the ledger. Let me go through them one by one. \n\nThe first entry starts with Langford: courier Tobin. Then Langstead: Otto, Fenmere: Anouk, Kingsford: Jory, Fenby: Galen, Kingston: Kai, Carwick: Zelda, Dunwick: Tamsin, Fenford: Flint, Carmore: Saul, Fenwick: Ivo, Glenstead: Yuri, Belmere: Niamh, Ashmere: Hollis, Fenham: Linus, Thornton: Zeke, Elmgate: Gwen, Carfield: Esme, Thornmere: Quill, Dunford: Kestrel, Thornwick: Pia, Hartmore: Rafe, Glenford: Corin, Glenmore: Delphine, Hartby: Kit, Belham: Elspeth, Hartfield: Orrin, Hartwick: Yara, Thornby: Ulla, Belgate: Dov, Morfield: Iris, Langham: Vance, Langwick: Juno, Morstead: Odile, Fenstead: Beatrix, Carton: Marlow. \n\nWait, looking at the last line, it says \"Carton: courier Marlow\". So according to that entry, the courier for Carton is Marlow. Let me double-check to make sure I didn't miss any other entries where Carton might be mentioned. But in this list, each town has a courier listed. The only mention of Carton is in the last line under \"Carton: courier Marlow\". \n\nSo the answer should be Marlow.\n",
+          "extracted": "Marlow",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              401,
+              32
+            ],
+            [
+              633,
+              64
+            ],
+            [
+              865,
+              96
+            ],
+            [
+              1098,
+              128
+            ],
+            [
+              1328,
+              160
+            ],
+            [
+              1552,
+              192
+            ],
+            [
+              1777,
+              224
+            ],
+            [
+              2006,
+              256
+            ],
+            [
+              2243,
+              288
+            ],
+            [
+              2478,
+              320
+            ],
+            [
+              2714,
+              352
+            ],
+            [
+              2965,
+              384
+            ]
+          ],
+          "promptTokens": 501
+        },
+        {
+          "taskId": "RETR_TASK_11",
+          "latencyMs": 2825,
+          "accuracy": 1,
+          "score": 3.54,
+          "output": "ANSWER: <answer>Mabel>",
+          "ttftMs": 195,
+          "completionTokens": 369,
+          "tokensPerSec": 139.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. The question is asking who is the courier for Carwick. I need to look through the list provided and find where Carwick is mentioned.\n\nLooking at the dispatch ledger, each entry lists a town and its courier. Let me go through each line one by one. \n\nFirst, the first line says Ashby: courier Hester. Then Kingston: Finn, Dunham: Yuri, Fenmere: Iris, Elmfield: Elspeth, Hartwick: Orrin, Ashton: Tobin, Hartmere: Linus, Ashmore: Esme, Elmford: Zeke, Thornwick: Bram, Thornstead: Cleo, Langfield: Juno, Carton: Otto, Kingsby: Ezra, Langby: Gwen, Elmmere: Pia, Belwick: Nell, Kingsfield: Milo, Fenby: Ivo, Glenstead: Kit, Carham: Xavi, Ashham: Ada, Langgate: Vera, Thorngate: Zelda, Thornton: Yara, Fenwick: Perrin, Kingsford: Delphine, Thornford: Ulla, Thornham: Dashiell, Thornby: Rhea, Ashmere: Flint, Kingsmere: Dov, Dunfield: Anouk, Dunford: Niamh, Carwick: Mabel. \n\nWait, in the last line of the dispatch ledger, it's written as \"Carwick: courier Mabel\". So according to that entry, the courier for Carwick is Mabel. Let me double-check to make sure I didn't miss any other entries. No, all the other names are listed with their couriers except for Carwick here. \n\nSo the answer should be Mabel.\n",
+          "extracted": "Mabel",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              420,
+              32
+            ],
+            [
+              641,
+              64
+            ],
+            [
+              863,
+              96
+            ],
+            [
+              1095,
+              128
+            ],
+            [
+              1327,
+              160
+            ],
+            [
+              1562,
+              192
+            ],
+            [
+              1798,
+              224
+            ],
+            [
+              2033,
+              256
+            ],
+            [
+              2267,
+              288
+            ],
+            [
+              2493,
+              320
+            ],
+            [
+              2716,
+              352
+            ],
+            [
+              2825,
+              364
+            ]
+          ],
+          "promptTokens": 500
+        },
+        {
+          "taskId": "RETR_TASK_12",
+          "latencyMs": 11439,
+          "accuracy": 1,
+          "score": 0.874,
+          "output": "ANSWER: <answer>Mabel</answer>",
+          "ttftMs": 171,
+          "completionTokens": 1402,
+          "tokensPerSec": 124.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. The question is asking who is the courier for Ashmore. I need to look through the list provided and find the entry for Ashmore.\n\nLooking at the dispatch ledger, each line lists a town and its courier. Let me go through each name one by one. \n\nFirst, the first line says Ashwick: courier Ada. Then Ashham: Leif... continuing up until the last entry. \n\nI need to check if there's an entry for Ashmore. Let me scan again. Wait, after all the other towns and couriers, I see that the last entry is \"Ashgate: courier Kestrel\". So where does Ashmore fit in?\n\nWait, maybe I made a mistake here. Let me recount. The list starts with:\n\nAshwick: Ada\nAshham: Leif\nFenford: Gwen\nKingsmere: Milo\nGlenmere: Wren\nHartton: Tobin\nKingsford: Esme\nHartstead: Zeke\nDunfield: Xavi\nMormore: Elspeth\nBelwick: Kit\nFenwick: Tamsin\nElmham: Vera\nDunwick: Vance\nElmwick: Beatrix\nMorstead: Dashiell\nCarmore: Willa\nBelgate: Lark\nGlenfield: Ulla\nAshmore: Mabel\nGlengate: Kai\nKingston: Hollis\nLangstead: Yara\nAshmere: Ugo\nMorgate: Iris\nBelby: Delphine\nLangfield: Otto\nHartmore: Greer\nAshgate: Kestrel\nMorford: Finn\nLangmere: Flint\nLangford: Bram\nDunham: Rafe\nDunmere: Rhea\nDunby: Orrin\nDunford: Fergus\nElmstead: Nell\nHartfield: Juno\nAshford: Cleo\nLangmore: Cosmo\nBelford: Saul\nGlenton: Dov\nCarwick: Zelda\nThornmore: Quill\nElmfield: Jory\nLangham: Ivo\nDunmore: Hester\nElmmore: Hugo\nFenby: Odile\nHartford: Niamh\nBelstead: Sable\nMorfield: Anouk\nLangwick: Nico\nBelmore: Linus\nElmby: Jasper\nBelham: Pia\nThornwick: Marlow\nThorngate: Imogen\nLanggate: Perrin\nHartwick: Ezra\n\nSo, looking through all these names, the last entry is Ashgate: Kestrel. But where does Ashmore fit? Wait, in the list above, after \"Ashmore\" comes \"Glengate: Kai\". So maybe I missed something here.\n\nWait, let me check again. The towns are listed as:\n\nAshwick\nAshham\nFenford\nKingsmere\nGlenmere\nHartton\nKingsford\nHartstead\nDunfield\nMormore\nBelwick\nFenwick\nElmham\nDunwick\nElmwick\nMorstead\nCarmore\nBelgate\nGlenfield\nAshmore\nGlengate\nKingston\nLangstead\nAshmere\nMorgate\nBelby\nLangfield\nHartmore\nAshgate\nMorford\nLangmere\nLangford\nDunham\nDunmere\nDunby\nDunford\nElmstead\nHartfield\nAshford\nLangmore\nBelford\nGlenton\nCarwick\nThornmore\nElmfield\nLangham\nDunmore\nElmmore\nFenby\nHartford\nBelstead\nMorfield\nLangwick\nBelmore\nElmby\nBelham\nThornwick\nThorngate\nLanggate\nHartwick\nEzra\n\nSo, the last entry is \"Ashgate: Kestrel\". But where does Ashmore come in? Wait, looking at the list again, after \"Ashmore\" comes \"Glengate: Kai\". So maybe there's a typo or I misread. Let me check once more.\n\nWait, perhaps I made a mistake here. Let me count the entries again. The first line is Ashwick: Ada. Then each subsequent line continues until the last one. Let me list them in order:\n\n1. Ashwick\n2. Ashham\n3. Fenford\n4. Kingsmere\n5. Glenmere\n6. Hartton\n7. Kingsford\n8. Hartstead\n9. Dunfield\n10. Mormore\n11. Belwick\n12. Fenwick\n13. Elmham\n14. Dunwick\n15. Elmwick\n16. Morstead\n17. Carmore\n18. Belgate\n19. Glenfield\n20. Ashmore\n21. Glengate\n22. Kingston\n23. Langstead\n24. Ashmere\n25. Morgate\n26. Belby\n27. Langfield\n28. Hartmore\n29. Ashgate\n30. Morford\n31. Langmere\n32. Langford\n33. Dunham\n34. Dunmere\n35. Dunby\n36. Dunford\n37. Elmstead\n38. Hartfield\n39. Ashford\n40. Langmore\n41. Belford\n42. Glenton\n43. Carwick\n44. Thornmore\n45. Elmfield\n46. Langham\n47. Dunmore\n48. Elmmore\n49. Fenby\n50. Hartford\n51. Belstead\n52. Morfield\n53. Langwick\n54. Belmore\n55. Elmby\n56. Belham\n57. Thornwick\n58. Thorngate\n59. Langgate\n60. Hartwick\n61. Ezra\n\nSo, the last entry is 61: Ezra. But where does Ashmore fit? It's at position 20. So the answer should be Mabel for Ashmore.\n\nWait, but in the list above, after \"Ashmore\" comes \"Glengate: Kai\". Therefore, the courier for Ashmore is Mabel. Because the entry for Ashmore is listed as \"Ashmore: Mabel\".\n\nSo the final answer would be ANSWER: <answer>Mabel</answer>.\n",
+          "extracted": "Mabel",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              399,
+              32
+            ],
+            [
+              631,
+              64
+            ],
+            [
+              862,
+              96
+            ],
+            [
+              1095,
+              128
+            ],
+            [
+              1326,
+              160
+            ],
+            [
+              1551,
+              192
+            ],
+            [
+              1775,
+              224
+            ],
+            [
+              2013,
+              256
+            ],
+            [
+              2249,
+              288
+            ],
+            [
+              2486,
+              320
+            ],
+            [
+              2722,
+              352
+            ],
+            [
+              2958,
+              384
+            ],
+            [
+              3202,
+              416
+            ],
+            [
+              3455,
+              448
+            ],
+            [
+              3709,
+              480
+            ],
+            [
+              3973,
+              512
+            ],
+            [
+              4242,
+              544
+            ],
+            [
+              4509,
+              576
+            ],
+            [
+              4775,
+              608
+            ],
+            [
+              5042,
+              640
+            ],
+            [
+              5295,
+              672
+            ],
+            [
+              5573,
+              704
+            ],
+            [
+              5832,
+              736
+            ],
+            [
+              6125,
+              768
+            ],
+            [
+              6391,
+              800
+            ],
+            [
+              6657,
+              832
+            ],
+            [
+              6922,
+              864
+            ],
+            [
+              7179,
+              896
+            ],
+            [
+              7434,
+              928
+            ],
+            [
+              7699,
+              960
+            ],
+            [
+              7974,
+              992
+            ],
+            [
+              8248,
+              1024
+            ],
+            [
+              8517,
+              1056
+            ],
+            [
+              8783,
+              1088
+            ],
+            [
+              9041,
+              1120
+            ],
+            [
+              9295,
+              1152
+            ],
+            [
+              9554,
+              1184
+            ],
+            [
+              9826,
+              1216
+            ],
+            [
+              10095,
+              1248
+            ],
+            [
+              10364,
+              1280
+            ],
+            [
+              10647,
+              1312
+            ],
+            [
+              10936,
+              1344
+            ],
+            [
+              11223,
+              1376
+            ],
+            [
+              11439,
+              1396
+            ]
+          ],
+          "promptTokens": 499
+        }
+      ],
+      "runtime": {
+        "modelId": "qwen3-0.6b",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "qwen3"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 2,
+      "horseId": "llama32_1b",
+      "name": "Llama 3.2 1B",
+      "accuracy": 0.83,
+      "clears": 10,
+      "fences": 12,
+      "faults": 8,
+      "partial": 10,
+      "tokens": 73,
+      "avgLatencyMs": 213,
+      "judgeScore": 554.448,
+      "finalTimeSeconds": 2.56,
+      "tasks": [
+        {
+          "taskId": "RETR_TASK_1",
+          "latencyMs": 142,
+          "accuracy": 1,
+          "score": 70.423,
+          "output": "ANSWER: Yara",
+          "ttftMs": 93,
+          "completionTokens": 6,
+          "tokensPerSec": 102,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Yara",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              141,
+              5
+            ]
+          ],
+          "promptTokens": 148
+        },
+        {
+          "taskId": "RETR_TASK_2",
+          "latencyMs": 121,
+          "accuracy": 1,
+          "score": 82.645,
+          "output": "ANSWER: Juno",
+          "ttftMs": 74,
+          "completionTokens": 6,
+          "tokensPerSec": 106.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Juno",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              121,
+              5
+            ]
+          ],
+          "promptTokens": 146
+        },
+        {
+          "taskId": "RETR_TASK_3",
+          "latencyMs": 124,
+          "accuracy": 1,
+          "score": 80.645,
+          "output": "ANSWER: Jory",
+          "ttftMs": 77,
+          "completionTokens": 6,
+          "tokensPerSec": 106.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Jory",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              124,
+              5
+            ]
+          ],
+          "promptTokens": 149
+        },
+        {
+          "taskId": "RETR_TASK_4",
+          "latencyMs": 127,
+          "accuracy": 1,
+          "score": 78.74,
+          "output": "ANSWER: Cosmo",
+          "ttftMs": 79,
+          "completionTokens": 6,
+          "tokensPerSec": 104.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Cosmo",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              127,
+              5
+            ]
+          ],
+          "promptTokens": 147
+        },
+        {
+          "taskId": "RETR_TASK_5",
+          "latencyMs": 237,
+          "accuracy": 1,
+          "score": 42.194,
+          "output": "ANSWER: Kingsmore: courier Imogen",
+          "ttftMs": 149,
+          "completionTokens": 10,
+          "tokensPerSec": 102.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Imogen",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              237,
+              9
+            ]
+          ],
+          "promptTokens": 282
+        },
+        {
+          "taskId": "RETR_TASK_6",
+          "latencyMs": 200,
+          "accuracy": 1,
+          "score": 50,
+          "output": "ANSWER: Jory",
+          "ttftMs": 148,
+          "completionTokens": 6,
+          "tokensPerSec": 96.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Jory",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              200,
+              5
+            ]
+          ],
+          "promptTokens": 280
+        },
+        {
+          "taskId": "RETR_TASK_7",
+          "latencyMs": 194,
+          "accuracy": 1,
+          "score": 51.546,
+          "output": "ANSWER: Vera",
+          "ttftMs": 153,
+          "completionTokens": 5,
+          "tokensPerSec": 97.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Vera",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              194,
+              4
+            ]
+          ],
+          "promptTokens": 275
+        },
+        {
+          "taskId": "RETR_TASK_8",
+          "latencyMs": 192,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: Jasper",
+          "ttftMs": 151,
+          "completionTokens": 5,
+          "tokensPerSec": 97.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Jasper",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              192,
+              4
+            ]
+          ],
+          "promptTokens": 280
+        },
+        {
+          "taskId": "RETR_TASK_9",
+          "latencyMs": 306,
+          "accuracy": 1,
+          "score": 32.68,
+          "output": "ANSWER: Iris",
+          "ttftMs": 260,
+          "completionTokens": 5,
+          "tokensPerSec": 87,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Iris",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              306,
+              4
+            ]
+          ],
+          "promptTokens": 503
+        },
+        {
+          "taskId": "RETR_TASK_10",
+          "latencyMs": 306,
+          "accuracy": 1,
+          "score": 32.68,
+          "output": "ANSWER: Marlow",
+          "ttftMs": 258,
+          "completionTokens": 6,
+          "tokensPerSec": 104.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Marlow",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              305,
+              5
+            ]
+          ],
+          "promptTokens": 503
+        },
+        {
+          "taskId": "RETR_TASK_11",
+          "latencyMs": 304,
+          "accuracy": 1,
+          "score": 32.895,
+          "output": "ANSWER: Mabel",
+          "ttftMs": 254,
+          "completionTokens": 6,
+          "tokensPerSec": 100,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Mabel",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              304,
+              5
+            ]
+          ],
+          "promptTokens": 502
+        },
+        {
+          "taskId": "RETR_TASK_12",
+          "latencyMs": 305,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: Ulla",
+          "ttftMs": 255,
+          "completionTokens": 6,
+          "tokensPerSec": 100,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Ulla",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              305,
+              5
+            ]
+          ],
+          "promptTokens": 501
+        }
+      ],
+      "runtime": {
+        "modelId": "llama-3.2-1b-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "llama"
+      },
+      "pedigree": {
+        "bloodline": "Llama",
+        "stable": "Meta AI",
+        "silks": {
+          "primary": "#0064e0",
+          "secondary": "#ffffff"
+        }
+      }
+    },
+    {
+      "position": 3,
+      "horseId": "qwen25_05b",
+      "name": "Qwen 2.5 0.5B",
+      "accuracy": 0.33,
+      "clears": 4,
+      "fences": 12,
+      "faults": 32,
+      "partial": 4,
+      "tokens": 78,
+      "avgLatencyMs": 118,
+      "judgeScore": 424.565,
+      "finalTimeSeconds": 1.41,
+      "tasks": [
+        {
+          "taskId": "RETR_TASK_1",
+          "latencyMs": 83,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: Hartmore",
+          "ttftMs": 45,
+          "completionTokens": 6,
+          "tokensPerSec": 131.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Hartmore",
+          "extraction": "tagged-unparsed",
+          "streamMarks": [
+            [
+              83,
+              5
+            ]
+          ],
+          "promptTokens": 167
+        },
+        {
+          "taskId": "RETR_TASK_2",
+          "latencyMs": 75,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: Finn",
+          "ttftMs": 41,
+          "completionTokens": 5,
+          "tokensPerSec": 117.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Finn",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              75,
+              4
+            ]
+          ],
+          "promptTokens": 165
+        },
+        {
+          "taskId": "RETR_TASK_3",
+          "latencyMs": 75,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: Thorngate",
+          "ttftMs": 36,
+          "completionTokens": 7,
+          "tokensPerSec": 153.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Thorngate",
+          "extraction": "tagged-unparsed",
+          "streamMarks": [
+            [
+              75,
+              6
+            ]
+          ],
+          "promptTokens": 168
+        },
+        {
+          "taskId": "RETR_TASK_4",
+          "latencyMs": 69,
+          "accuracy": 1,
+          "score": 144.928,
+          "output": "ANSWER: Cosmo",
+          "ttftMs": 36,
+          "completionTokens": 6,
+          "tokensPerSec": 151.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Cosmo",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              69,
+              5
+            ]
+          ],
+          "promptTokens": 166
+        },
+        {
+          "taskId": "RETR_TASK_5",
+          "latencyMs": 119,
+          "accuracy": 1,
+          "score": 84.034,
+          "output": "ANSWER: Kingsmore: courier Imogen",
+          "ttftMs": 58,
+          "completionTokens": 10,
+          "tokensPerSec": 147.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Imogen",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              119,
+              9
+            ]
+          ],
+          "promptTokens": 301
+        },
+        {
+          "taskId": "RETR_TASK_6",
+          "latencyMs": 122,
+          "accuracy": 1,
+          "score": 81.967,
+          "output": "ANSWER: Glenby: courier Jory",
+          "ttftMs": 62,
+          "completionTokens": 10,
+          "tokensPerSec": 150,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Jory",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              122,
+              9
+            ]
+          ],
+          "promptTokens": 299
+        },
+        {
+          "taskId": "RETR_TASK_7",
+          "latencyMs": 99,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: Oliver Sable",
+          "ttftMs": 59,
+          "completionTokens": 7,
+          "tokensPerSec": 150,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Sable",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              99,
+              6
+            ]
+          ],
+          "promptTokens": 294
+        },
+        {
+          "taskId": "RETR_TASK_8",
+          "latencyMs": 88,
+          "accuracy": 1,
+          "score": 113.636,
+          "output": "ANSWER: Zelda",
+          "ttftMs": 59,
+          "completionTokens": 5,
+          "tokensPerSec": 137.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Zelda",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              88,
+              4
+            ]
+          ],
+          "promptTokens": 299
+        },
+        {
+          "taskId": "RETR_TASK_9",
+          "latencyMs": 145,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: courier Yuri",
+          "ttftMs": 107,
+          "completionTokens": 6,
+          "tokensPerSec": 131.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Yuri",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              145,
+              5
+            ]
+          ],
+          "promptTokens": 522
+        },
+        {
+          "taskId": "RETR_TASK_10",
+          "latencyMs": 147,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: Vanessa",
+          "ttftMs": 108,
+          "completionTokens": 6,
+          "tokensPerSec": 128.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Vanessa",
+          "extraction": "tagged-unparsed",
+          "streamMarks": [
+            [
+              147,
+              5
+            ]
+          ],
+          "promptTokens": 522
+        },
+        {
+          "taskId": "RETR_TASK_11",
+          "latencyMs": 244,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: Oliver",
+          "ttftMs": 216,
+          "completionTokens": 5,
+          "tokensPerSec": 142.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Oliver",
+          "extraction": "tagged-unparsed",
+          "streamMarks": [
+            [
+              244,
+              4
+            ]
+          ],
+          "promptTokens": 521
+        },
+        {
+          "taskId": "RETR_TASK_12",
+          "latencyMs": 145,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: Ada",
+          "ttftMs": 115,
+          "completionTokens": 5,
+          "tokensPerSec": 133.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Ada",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              145,
+              4
+            ]
+          ],
+          "promptTokens": 520
+        }
+      ],
+      "runtime": {
+        "modelId": "qwen2.5-0.5b-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "qwen2"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 4,
+      "horseId": "smollm2_360m",
+      "name": "SmolLM2 360M",
+      "accuracy": 0.17,
+      "clears": 2,
+      "fences": 12,
+      "faults": 40,
+      "partial": 2,
+      "tokens": 121,
+      "avgLatencyMs": 141,
+      "judgeScore": 201.015,
+      "finalTimeSeconds": 1.69,
+      "tasks": [
+        {
+          "taskId": "RETR_TASK_1",
+          "latencyMs": 107,
+          "accuracy": 0,
+          "score": 0,
+          "output": "<answer>Courier: Jasper",
+          "ttftMs": 49,
+          "completionTokens": 10,
+          "tokensPerSec": 155.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Jasper",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              107,
+              9
+            ]
+          ],
+          "promptTokens": 190
+        },
+        {
+          "taskId": "RETR_TASK_2",
+          "latencyMs": 89,
+          "accuracy": 0,
+          "score": 0,
+          "output": "<answer>Courier Zelda",
+          "ttftMs": 46,
+          "completionTokens": 9,
+          "tokensPerSec": 186,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Zelda",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              89,
+              8
+            ]
+          ],
+          "promptTokens": 188
+        },
+        {
+          "taskId": "RETR_TASK_3",
+          "latencyMs": 116,
+          "accuracy": 0,
+          "score": 0,
+          "output": "<answer>The courier for Ashwick is Ada.",
+          "ttftMs": 45,
+          "completionTokens": 13,
+          "tokensPerSec": 169,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Ada",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              116,
+              12
+            ]
+          ],
+          "promptTokens": 192
+        },
+        {
+          "taskId": "RETR_TASK_4",
+          "latencyMs": 84,
+          "accuracy": 1,
+          "score": 119.048,
+          "output": "Glenfield: courier Cosmo",
+          "ttftMs": 38,
+          "completionTokens": 9,
+          "tokensPerSec": 173.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Cosmo",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              84,
+              8
+            ]
+          ],
+          "promptTokens": 190
+        },
+        {
+          "taskId": "RETR_TASK_5",
+          "latencyMs": 122,
+          "accuracy": 1,
+          "score": 81.967,
+          "output": "<answer>Courier: Imogen",
+          "ttftMs": 68,
+          "completionTokens": 10,
+          "tokensPerSec": 166.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Imogen",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              122,
+              9
+            ]
+          ],
+          "promptTokens": 346
+        },
+        {
+          "taskId": "RETR_TASK_6",
+          "latencyMs": 117,
+          "accuracy": 0,
+          "score": 0,
+          "output": "<answer>Courier Ezra",
+          "ttftMs": 75,
+          "completionTokens": 8,
+          "tokensPerSec": 166.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Ezra",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              117,
+              7
+            ]
+          ],
+          "promptTokens": 342
+        },
+        {
+          "taskId": "RETR_TASK_7",
+          "latencyMs": 110,
+          "accuracy": 0,
+          "score": 0,
+          "output": "<answer>Odile",
+          "ttftMs": 75,
+          "completionTokens": 7,
+          "tokensPerSec": 171.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Odile",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              110,
+              6
+            ]
+          ],
+          "promptTokens": 341
+        },
+        {
+          "taskId": "RETR_TASK_8",
+          "latencyMs": 89,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Ada",
+          "ttftMs": 75,
+          "completionTokens": 3,
+          "tokensPerSec": 142.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Ada",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              89,
+              2
+            ]
+          ],
+          "promptTokens": 348
+        },
+        {
+          "taskId": "RETR_TASK_9",
+          "latencyMs": 214,
+          "accuracy": 0,
+          "score": 0,
+          "output": "<answer>The courier for Hartgate is Zelda.",
+          "ttftMs": 131,
+          "completionTokens": 14,
+          "tokensPerSec": 156.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Zelda",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              214,
+              13
+            ]
+          ],
+          "promptTokens": 602
+        },
+        {
+          "taskId": "RETR_TASK_10",
+          "latencyMs": 218,
+          "accuracy": 0,
+          "score": 0,
+          "output": "<answer>The courier for Carton is Juno.",
+          "ttftMs": 139,
+          "completionTokens": 13,
+          "tokensPerSec": 151.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Juno",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              218,
+              12
+            ]
+          ],
+          "promptTokens": 604
+        },
+        {
+          "taskId": "RETR_TASK_11",
+          "latencyMs": 225,
+          "accuracy": 0,
+          "score": 0,
+          "output": "<answer>The courier for Carwick is Dov.",
+          "ttftMs": 139,
+          "completionTokens": 14,
+          "tokensPerSec": 151.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Dov",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              225,
+              13
+            ]
+          ],
+          "promptTokens": 602
+        },
+        {
+          "taskId": "RETR_TASK_12",
+          "latencyMs": 200,
+          "accuracy": 0,
+          "score": 0,
+          "output": "<answer>Ashmere: courier Ugo",
+          "ttftMs": 131,
+          "completionTokens": 11,
+          "tokensPerSec": 144.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Ugo",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              200,
+              10
+            ]
+          ],
+          "promptTokens": 604
+        }
+      ],
+      "runtime": {
+        "modelId": "smollm2-360m-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "llama"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 5,
+      "horseId": "gemma3_270m",
+      "name": "Gemma 3 270M",
+      "accuracy": 0,
+      "clears": 0,
+      "fences": 12,
+      "faults": 48,
+      "partial": 0,
+      "tokens": 67,
+      "avgLatencyMs": 104,
+      "judgeScore": 0,
+      "finalTimeSeconds": 1.25,
+      "tasks": [
+        {
+          "taskId": "RETR_TASK_1",
+          "latencyMs": 237,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Answer: Linus\n",
+          "ttftMs": 208,
+          "completionTokens": 6,
+          "tokensPerSec": 172.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Linus",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              237,
+              5
+            ]
+          ],
+          "promptTokens": 139
+        },
+        {
+          "taskId": "RETR_TASK_2",
+          "latencyMs": 221,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Answer: Yuri\n",
+          "ttftMs": 188,
+          "completionTokens": 5,
+          "tokensPerSec": 121.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Yuri",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              221,
+              4
+            ]
+          ],
+          "promptTokens": 133
+        },
+        {
+          "taskId": "RETR_TASK_3",
+          "latencyMs": 89,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Answer: Beatrix\n",
+          "ttftMs": 43,
+          "completionTokens": 6,
+          "tokensPerSec": 108.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Beatrix",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              89,
+              5
+            ]
+          ],
+          "promptTokens": 137
+        },
+        {
+          "taskId": "RETR_TASK_4",
+          "latencyMs": 85,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Answer: Ulla\n",
+          "ttftMs": 44,
+          "completionTokens": 6,
+          "tokensPerSec": 122,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Ulla",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              84,
+              5
+            ]
+          ],
+          "promptTokens": 138
+        },
+        {
+          "taskId": "RETR_TASK_5",
+          "latencyMs": 99,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Answer: Corvus\n",
+          "ttftMs": 62,
+          "completionTokens": 6,
+          "tokensPerSec": 135.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Corvus",
+          "extraction": "tagged-unparsed",
+          "streamMarks": [
+            [
+              99,
+              5
+            ]
+          ],
+          "promptTokens": 259
+        },
+        {
+          "taskId": "RETR_TASK_6",
+          "latencyMs": 74,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Answer: Bolt\n",
+          "ttftMs": 50,
+          "completionTokens": 5,
+          "tokensPerSec": 166.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Bolt",
+          "extraction": "tagged-unparsed",
+          "streamMarks": [
+            [
+              74,
+              4
+            ]
+          ],
+          "promptTokens": 263
+        },
+        {
+          "taskId": "RETR_TASK_7",
+          "latencyMs": 61,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Answer: Corbin\n",
+          "ttftMs": 36,
+          "completionTokens": 5,
+          "tokensPerSec": 160,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Corbin",
+          "extraction": "tagged-unparsed",
+          "streamMarks": [
+            [
+              61,
+              4
+            ]
+          ],
+          "promptTokens": 252
+        },
+        {
+          "taskId": "RETR_TASK_8",
+          "latencyMs": 61,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Answer: Ada\n",
+          "ttftMs": 38,
+          "completionTokens": 5,
+          "tokensPerSec": 173.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Ada",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              61,
+              4
+            ]
+          ],
+          "promptTokens": 261
+        },
+        {
+          "taskId": "RETR_TASK_9",
+          "latencyMs": 80,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Answer: Corin\n",
+          "ttftMs": 52,
+          "completionTokens": 6,
+          "tokensPerSec": 178.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Corin",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              80,
+              5
+            ]
+          ],
+          "promptTokens": 456
+        },
+        {
+          "taskId": "RETR_TASK_10",
+          "latencyMs": 75,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Answer: Carton\n",
+          "ttftMs": 53,
+          "completionTokens": 5,
+          "tokensPerSec": 181.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Carton",
+          "extraction": "tagged-unparsed",
+          "streamMarks": [
+            [
+              75,
+              4
+            ]
+          ],
+          "promptTokens": 458
+        },
+        {
+          "taskId": "RETR_TASK_11",
+          "latencyMs": 85,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Answer: Carwick\n",
+          "ttftMs": 54,
+          "completionTokens": 6,
+          "tokensPerSec": 161.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Carwick",
+          "extraction": "tagged-unparsed",
+          "streamMarks": [
+            [
+              84,
+              5
+            ]
+          ],
+          "promptTokens": 460
+        },
+        {
+          "taskId": "RETR_TASK_12",
+          "latencyMs": 83,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Answer: Ashme\n",
+          "ttftMs": 54,
+          "completionTokens": 6,
+          "tokensPerSec": 172.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Ashme",
+          "extraction": "tagged-unparsed",
+          "streamMarks": [
+            [
+              83,
+              5
+            ]
+          ],
+          "promptTokens": 457
+        }
+      ],
+      "runtime": {
+        "modelId": "gemma-3-270m-it-qat",
+        "format": "gguf",
+        "quantization": "Q4_0",
+        "arch": "gemma3"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 6,
+      "horseId": "smollm2_135m",
+      "name": "SmolLM2 135M",
+      "accuracy": 0,
+      "clears": 0,
+      "fences": 12,
+      "faults": 48,
+      "partial": 0,
+      "tokens": 98,
+      "avgLatencyMs": 79,
+      "judgeScore": 0,
+      "finalTimeSeconds": 0.94,
+      "tasks": [
+        {
+          "taskId": "RETR_TASK_1",
+          "latencyMs": 89,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The courier for Belton is Jasper.",
+          "ttftMs": 32,
+          "completionTokens": 11,
+          "tokensPerSec": 175.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Jasper",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              89,
+              10
+            ]
+          ],
+          "promptTokens": 190
+        },
+        {
+          "taskId": "RETR_TASK_2",
+          "latencyMs": 88,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The courier for Hartgate is Kestrel.",
+          "ttftMs": 28,
+          "completionTokens": 12,
+          "tokensPerSec": 183.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Kestrel",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              88,
+              11
+            ]
+          ],
+          "promptTokens": 188
+        },
+        {
+          "taskId": "RETR_TASK_3",
+          "latencyMs": 73,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The courier for Lark is Laura.",
+          "ttftMs": 28,
+          "completionTokens": 10,
+          "tokensPerSec": 200,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Lark",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              73,
+              9
+            ]
+          ],
+          "promptTokens": 192
+        },
+        {
+          "taskId": "RETR_TASK_4",
+          "latencyMs": 56,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Kingston: Ulla",
+          "ttftMs": 29,
+          "completionTokens": 6,
+          "tokensPerSec": 185.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Ulla",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              56,
+              5
+            ]
+          ],
+          "promptTokens": 190
+        },
+        {
+          "taskId": "RETR_TASK_5",
+          "latencyMs": 85,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The courier for Kingsmore is Ezra.",
+          "ttftMs": 47,
+          "completionTokens": 10,
+          "tokensPerSec": 236.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Ezra",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              85,
+              9
+            ]
+          ],
+          "promptTokens": 346
+        },
+        {
+          "taskId": "RETR_TASK_6",
+          "latencyMs": 75,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: <answer>Belgate.",
+          "ttftMs": 33,
+          "completionTokens": 11,
+          "tokensPerSec": 238.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "<answer>Belgate",
+          "extraction": "tagged-unparsed",
+          "streamMarks": [
+            [
+              75,
+              10
+            ]
+          ],
+          "promptTokens": 342
+        },
+        {
+          "taskId": "RETR_TASK_7",
+          "latencyMs": 66,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Answer: <answer>",
+          "ttftMs": 36,
+          "completionTokens": 6,
+          "tokensPerSec": 166.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "<answer>",
+          "extraction": "tagged-unparsed",
+          "streamMarks": [
+            [
+              66,
+              5
+            ]
+          ],
+          "promptTokens": 341
+        },
+        {
+          "taskId": "RETR_TASK_8",
+          "latencyMs": 60,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Fenfield.",
+          "ttftMs": 42,
+          "completionTokens": 5,
+          "tokensPerSec": 222.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": null,
+          "extraction": "none",
+          "streamMarks": [
+            [
+              60,
+              4
+            ]
+          ],
+          "promptTokens": 348
+        },
+        {
+          "taskId": "RETR_TASK_9",
+          "latencyMs": 107,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The courier for Hartgate is Clive.",
+          "ttftMs": 64,
+          "completionTokens": 11,
+          "tokensPerSec": 232.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": null,
+          "extraction": "none",
+          "streamMarks": [
+            [
+              107,
+              10
+            ]
+          ],
+          "promptTokens": 602
+        },
+        {
+          "taskId": "RETR_TASK_10",
+          "latencyMs": 104,
+          "accuracy": 0,
+          "score": 0,
+          "output": "<answer>Anouk</answer>",
+          "ttftMs": 66,
+          "completionTokens": 10,
+          "tokensPerSec": 236.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Anouk",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              104,
+              9
+            ]
+          ],
+          "promptTokens": 604
+        },
+        {
+          "taskId": "RETR_TASK_11",
+          "latencyMs": 70,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Ashwood",
+          "ttftMs": 58,
+          "completionTokens": 3,
+          "tokensPerSec": 166.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": null,
+          "extraction": "none",
+          "streamMarks": [
+            [
+              70,
+              2
+            ]
+          ],
+          "promptTokens": 602
+        },
+        {
+          "taskId": "RETR_TASK_12",
+          "latencyMs": 72,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Ashwood",
+          "ttftMs": 59,
+          "completionTokens": 3,
+          "tokensPerSec": 153.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": null,
+          "extraction": "none",
+          "streamMarks": [
+            [
+              72,
+              2
+            ]
+          ],
+          "promptTokens": 604
+        }
+      ],
+      "runtime": {
+        "modelId": "smollm2-135m-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "llama"
+      },
+      "pedigree": null
+    }
+  ],
+  "verificationProof": {
+    "seedHash": "ec98bee10f569479d8485bce3dff56721ec3267a43655c99de3fe4f23694cce9",
+    "commitmentHash": null,
+    "revealedSeed": "pony_retrieval_20261129",
+    "revealedSalt": null,
+    "manifestHash": "4e6c627d224045b16c06a257f7e10dc055f66e4ee2b919dacca5a56d18bf460a",
+    "manifest": {
+      "scheme": "hr-manifest-v1",
+      "trackType": "retrieval",
+      "raceClass": "pony",
+      "provider": "lmstudio",
+      "endpoint": "http://Mac-mini.local:1234",
+      "grade": "standard",
+      "generatorVersion": 3,
+      "distance": "mile",
+      "fences": 12,
+      "raceConditions": {
+        "scoringVersion": 3,
+        "order": [
+          "clears",
+          "partial",
+          "tokens",
+          "seconds"
+        ],
+        "faultsPerKnock": 4,
+        "partial": "each clear counts 1; a knocked fence counts constraintsEarned/constraintsEarnable (rules a blank reply would fail) or testsPassed/testsTotal",
+        "tokensBasis": "completion tokens over every fence; a failed call or a missing count is charged the token cap",
+        "unraced": "a horse with no judged fences places behind every horse that ran",
+        "voidRule": "no horse clears a fence or earns partial credit: the race is void",
+        "formAffectsTime": false
+      },
+      "inference": {
+        "temperature": 0,
+        "maxTokens": 2048,
+        "timeoutMs": 300000
+      },
+      "codeVersion": "be0f031095669c5df19af272369c1f41fd724c5b-dirty-bff707cb35106e1a",
+      "field": [
+        {
+          "horseId": "gemma3_270m",
+          "name": "Gemma 3 270M",
+          "modelId": "gemma-3-270m-it-qat",
+          "format": "gguf",
+          "quantization": "Q4_0",
+          "arch": "gemma3"
+        },
+        {
+          "horseId": "llama32_1b",
+          "name": "Llama 3.2 1B",
+          "modelId": "llama-3.2-1b-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "llama"
+        },
+        {
+          "horseId": "qwen25_05b",
+          "name": "Qwen 2.5 0.5B",
+          "modelId": "qwen2.5-0.5b-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "qwen2"
+        },
+        {
+          "horseId": "qwen3_06b",
+          "name": "Qwen 3 0.6B",
+          "modelId": "qwen3-0.6b",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "qwen3"
+        },
+        {
+          "horseId": "smollm2_135m",
+          "name": "SmolLM2 135M",
+          "modelId": "smollm2-135m-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "llama"
+        },
+        {
+          "horseId": "smollm2_360m",
+          "name": "SmolLM2 360M",
+          "modelId": "smollm2-360m-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "llama"
+        }
+      ]
+    },
+    "reproducible": false,
+    "tasks": [
+      {
+        "id": "RETR_TASK_1",
+        "kind": "retrieval",
+        "prompt": "[RETR_TASK] Below is a dispatch ledger. Each line gives a town and its courier.\n\nElmwick: courier Linus\nKingston: courier Vera\nLangfield: courier Fergus\nElmmore: courier Jory\nThornford: courier Jasper\nKingsstead: courier Niamh\nAshmore: courier Dov\nCarham: courier Greer\nBelmere: courier Rhea\nBelton: courier Yara\nHartmore: courier Kestrel\nKingsmore: courier Wren\n\nQuestion: Who is the courier for Belton?\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "choice",
+          "expected": "Yara",
+          "candidates": [
+            "Linus",
+            "Vera",
+            "Fergus",
+            "Jory",
+            "Jasper",
+            "Niamh",
+            "Dov",
+            "Greer",
+            "Rhea",
+            "Yara",
+            "Kestrel",
+            "Wren"
+          ]
+        },
+        "simAnswer": "The ledger lists Belton with Yara.\nANSWER: Yara",
+        "simWrongAnswer": "ANSWER: Kestrel",
+        "weight": 1,
+        "generatorVersion": 3,
+        "rung": "easy"
+      },
+      {
+        "id": "RETR_TASK_2",
+        "kind": "retrieval",
+        "prompt": "[RETR_TASK] Below is a dispatch ledger. Each line gives a town and its courier.\n\nHartton: courier Finn\nCarmore: courier Yuri\nHartford: courier Hugo\nLangmere: courier Kestrel\nHartgate: courier Juno\nFenby: courier Hester\nCarstead: courier Rhea\nCarton: courier Zelda\nMorgate: courier Greer\nBelby: courier Wren\nKingston: courier Tobin\nFenmore: courier Zeke\n\nQuestion: Who is the courier for Hartgate?\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "choice",
+          "expected": "Juno",
+          "candidates": [
+            "Finn",
+            "Yuri",
+            "Hugo",
+            "Kestrel",
+            "Juno",
+            "Hester",
+            "Rhea",
+            "Zelda",
+            "Greer",
+            "Wren",
+            "Tobin",
+            "Zeke"
+          ]
+        },
+        "simAnswer": "The ledger lists Hartgate with Juno.\nANSWER: Juno",
+        "simWrongAnswer": "ANSWER: Hester",
+        "weight": 1,
+        "generatorVersion": 3,
+        "rung": "easy"
+      },
+      {
+        "id": "RETR_TASK_3",
+        "kind": "retrieval",
+        "prompt": "[RETR_TASK] Below is a dispatch ledger. Each line gives a town and its courier.\n\nGlenstead: courier Tobin\nDunby: courier Pia\nLangstead: courier Beatrix\nHartby: courier Nell\nKingsmere: courier Delphine\nCarham: courier Saul\nAshwick: courier Jory\nBelfield: courier Greer\nLangmore: courier Ada\nKingsgate: courier Mabel\nGlenfield: courier Ugo\nThorngate: courier Lark\n\nQuestion: Who is the courier for Ashwick?\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "choice",
+          "expected": "Jory",
+          "candidates": [
+            "Tobin",
+            "Pia",
+            "Beatrix",
+            "Nell",
+            "Delphine",
+            "Saul",
+            "Jory",
+            "Greer",
+            "Ada",
+            "Mabel",
+            "Ugo",
+            "Lark"
+          ]
+        },
+        "simAnswer": "The ledger lists Ashwick with Jory.\nANSWER: Jory",
+        "simWrongAnswer": "ANSWER: Greer",
+        "weight": 1,
+        "generatorVersion": 3,
+        "rung": "easy"
+      },
+      {
+        "id": "RETR_TASK_4",
+        "kind": "retrieval",
+        "prompt": "[RETR_TASK] Below is a dispatch ledger. Each line gives a town and its courier.\n\nKingston: courier Ulla\nGlenfield: courier Cosmo\nHartstead: courier Ugo\nKingsgate: courier Jory\nAshmore: courier Hollis\nThornby: courier Iris\nBelham: courier Beatrix\nFenby: courier Kit\nKingsstead: courier Willa\nDunford: courier Perrin\nCarham: courier Orrin\nLanggate: courier Marlow\n\nQuestion: Who is the courier for Glenfield?\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "choice",
+          "expected": "Cosmo",
+          "candidates": [
+            "Ulla",
+            "Cosmo",
+            "Ugo",
+            "Jory",
+            "Hollis",
+            "Iris",
+            "Beatrix",
+            "Kit",
+            "Willa",
+            "Perrin",
+            "Orrin",
+            "Marlow"
+          ]
+        },
+        "simAnswer": "The ledger lists Glenfield with Cosmo.\nANSWER: Cosmo",
+        "simWrongAnswer": "ANSWER: Ugo",
+        "weight": 1,
+        "generatorVersion": 3,
+        "rung": "easy"
+      },
+      {
+        "id": "RETR_TASK_5",
+        "kind": "retrieval",
+        "prompt": "[RETR_TASK] Below is a dispatch ledger. Each line gives a town and its courier.\n\nElmmore: courier Jory\nCarstead: courier Beatrix\nGlenford: courier Odile\nHartton: courier Ezra\nBelmore: courier Rhea\nLangford: courier Cleo\nFenham: courier Wren\nKingsmore: courier Imogen\nCarford: courier Milo\nKingston: courier Lark\nAshby: courier Elspeth\nThornmere: courier Vance\nHartwick: courier Anouk\nGlenmore: courier Orrin\nLangwick: courier Yara\nGlenby: courier Ulla\nMorham: courier Cosmo\nCargate: courier Kit\nGlenstead: courier Niamh\nHartford: courier Quill\nElmgate: courier Ada\nFengate: courier Greer\nFenford: courier Gwen\nMorgate: courier Iris\nFenstead: courier Hugo\nElmford: courier Galen\nHartmere: courier Hollis\nFenmere: courier Saul\nMorwick: courier Leif\nLanggate: courier Willa\n\nQuestion: Who is the courier for Kingsmore?\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "choice",
+          "expected": "Imogen",
+          "candidates": [
+            "Jory",
+            "Beatrix",
+            "Odile",
+            "Ezra",
+            "Rhea",
+            "Cleo",
+            "Wren",
+            "Imogen",
+            "Milo",
+            "Lark",
+            "Elspeth",
+            "Vance",
+            "Anouk",
+            "Orrin",
+            "Yara",
+            "Ulla",
+            "Cosmo",
+            "Kit",
+            "Niamh",
+            "Quill",
+            "Ada",
+            "Greer",
+            "Gwen",
+            "Iris",
+            "Hugo",
+            "Galen",
+            "Hollis",
+            "Saul",
+            "Leif",
+            "Willa"
+          ]
+        },
+        "simAnswer": "The ledger lists Kingsmore with Imogen.\nANSWER: Imogen",
+        "simWrongAnswer": "ANSWER: Milo",
+        "weight": 1,
+        "generatorVersion": 3,
+        "rung": "medium"
+      },
+      {
+        "id": "RETR_TASK_6",
+        "kind": "retrieval",
+        "prompt": "[RETR_TASK] Below is a dispatch ledger. Each line gives a town and its courier.\n\nBelton: courier Leif\nKingsham: courier Anouk\nCargate: courier Zeke\nLangstead: courier Barnaby\nFenwick: courier Tamsin\nMorton: courier Niamh\nMorfield: courier Imogen\nElmgate: courier Nico\nDunwick: courier Dashiell\nAshford: courier Ada\nKingston: courier Pia\nLangham: courier Ulla\nElmmore: courier Yara\nFengate: courier Flint\nAshgate: courier Bram\nKingsmere: courier Cosmo\nCarham: courier Kai\nCarmere: courier Quill\nThornford: courier Fergus\nMorgate: courier Iris\nBelwick: courier Juno\nGlenby: courier Jory\nAshham: courier Milo\nElmham: courier Wren\nBelgate: courier Ezra\nThornham: courier Esme\nThornstead: courier Otto\nDungate: courier Corin\nMorstead: courier Xavi\nKingsstead: courier Orrin\n\nQuestion: Who is the courier for Glenby?\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "choice",
+          "expected": "Jory",
+          "candidates": [
+            "Leif",
+            "Anouk",
+            "Zeke",
+            "Barnaby",
+            "Tamsin",
+            "Niamh",
+            "Imogen",
+            "Nico",
+            "Dashiell",
+            "Ada",
+            "Pia",
+            "Ulla",
+            "Yara",
+            "Flint",
+            "Bram",
+            "Cosmo",
+            "Kai",
+            "Quill",
+            "Fergus",
+            "Iris",
+            "Juno",
+            "Jory",
+            "Milo",
+            "Wren",
+            "Ezra",
+            "Esme",
+            "Otto",
+            "Corin",
+            "Xavi",
+            "Orrin"
+          ]
+        },
+        "simAnswer": "The ledger lists Glenby with Jory.\nANSWER: Jory",
+        "simWrongAnswer": "ANSWER: Milo",
+        "weight": 1,
+        "generatorVersion": 3,
+        "rung": "medium"
+      },
+      {
+        "id": "RETR_TASK_7",
+        "kind": "retrieval",
+        "prompt": "[RETR_TASK] Below is a dispatch ledger. Each line gives a town and its courier.\n\nGlenford: courier Imogen\nBelton: courier Odile\nGlenby: courier Zeke\nAshton: courier Marlow\nThornton: courier Rhea\nLanggate: courier Beatrix\nLangfield: courier Kit\nThornstead: courier Orrin\nCargate: courier Gwen\nAshham: courier Dov\nMorford: courier Cleo\nMorton: courier Bram\nLangstead: courier Juno\nCarton: courier Jory\nMorstead: courier Finn\nCarham: courier Jasper\nFenford: courier Pia\nLangford: courier Otto\nFenstead: courier Saul\nFengate: courier Hester\nBelstead: courier Vera\nHartgate: courier Hugo\nKingsmere: courier Wren\nElmgate: courier Yara\nThorngate: courier Kestrel\nDunfield: courier Sable\nKingsfield: courier Milo\nCarmere: courier Barnaby\nElmton: courier Cosmo\nThornby: courier Quill\n\nQuestion: Who is the courier for Belstead?\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "choice",
+          "expected": "Vera",
+          "candidates": [
+            "Imogen",
+            "Odile",
+            "Zeke",
+            "Marlow",
+            "Rhea",
+            "Beatrix",
+            "Kit",
+            "Orrin",
+            "Gwen",
+            "Dov",
+            "Cleo",
+            "Bram",
+            "Juno",
+            "Jory",
+            "Finn",
+            "Jasper",
+            "Pia",
+            "Otto",
+            "Saul",
+            "Hester",
+            "Vera",
+            "Hugo",
+            "Wren",
+            "Yara",
+            "Kestrel",
+            "Sable",
+            "Milo",
+            "Barnaby",
+            "Cosmo",
+            "Quill"
+          ]
+        },
+        "simAnswer": "The ledger lists Belstead with Vera.\nANSWER: Vera",
+        "simWrongAnswer": "ANSWER: Hugo",
+        "weight": 1,
+        "generatorVersion": 3,
+        "rung": "medium"
+      },
+      {
+        "id": "RETR_TASK_8",
+        "kind": "retrieval",
+        "prompt": "[RETR_TASK] Below is a dispatch ledger. Each line gives a town and its courier.\n\nFenfield: courier Ada\nLangstead: courier Galen\nHartford: courier Odile\nHartham: courier Zelda\nHartton: courier Jasper\nHartwick: courier Orrin\nAshby: courier Tamsin\nLangford: courier Dashiell\nHartgate: courier Willa\nDunfield: courier Hester\nAshham: courier Yuri\nLangton: courier Juno\nBelgate: courier Yara\nAshmere: courier Jory\nAshwick: courier Niamh\nDungate: courier Vera\nGlenford: courier Lark\nGlenfield: courier Ivo\nThornmere: courier Kai\nElmmere: courier Zeke\nElmton: courier Linus\nElmgate: courier Mabel\nKingsfield: courier Ugo\nGlenmore: courier Ezra\nCarton: courier Beatrix\nFenmore: courier Gwen\nLangham: courier Kit\nCarmore: courier Sable\nBelmere: courier Vance\nElmham: courier Hugo\n\nQuestion: Who is the courier for Hartham?\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "choice",
+          "expected": "Zelda",
+          "candidates": [
+            "Ada",
+            "Galen",
+            "Odile",
+            "Zelda",
+            "Jasper",
+            "Orrin",
+            "Tamsin",
+            "Dashiell",
+            "Willa",
+            "Hester",
+            "Yuri",
+            "Juno",
+            "Yara",
+            "Jory",
+            "Niamh",
+            "Vera",
+            "Lark",
+            "Ivo",
+            "Kai",
+            "Zeke",
+            "Linus",
+            "Mabel",
+            "Ugo",
+            "Ezra",
+            "Beatrix",
+            "Gwen",
+            "Kit",
+            "Sable",
+            "Vance",
+            "Hugo"
+          ]
+        },
+        "simAnswer": "The ledger lists Hartham with Zelda.\nANSWER: Zelda",
+        "simWrongAnswer": "ANSWER: Jasper",
+        "weight": 1,
+        "generatorVersion": 3,
+        "rung": "medium"
+      },
+      {
+        "id": "RETR_TASK_9",
+        "kind": "retrieval",
+        "prompt": "[RETR_TASK] Below is a dispatch ledger. Each line gives a town and its courier.\n\nDunstead: courier Cleo\nKingsby: courier Corin\nDungate: courier Jory\nKingston: courier Yuri\nHartton: courier Marlow\nCargate: courier Zelda\nHartmere: courier Zeke\nGlengate: courier Ulla\nElmstead: courier Ezra\nHartgate: courier Iris\nGlenham: courier Linus\nBelstead: courier Cosmo\nKingsmore: courier Rhea\nDunham: courier Beatrix\nMorgate: courier Hester\nThorngate: courier Vance\nHartwick: courier Flint\nMorford: courier Vera\nElmgate: courier Niamh\nElmham: courier Milo\nElmton: courier Finn\nLangstead: courier Elspeth\nKingsmere: courier Nell\nHartfield: courier Bram\nGlenstead: courier Quill\nFenby: courier Wren\nLangfield: courier Kit\nCarford: courier Galen\nBelmore: courier Hugo\nFenfield: courier Juno\nAshton: courier Anouk\nLangwick: courier Barnaby\nMorwick: courier Sable\nAshmere: courier Tamsin\nCarstead: courier Xavi\nFenford: courier Dashiell\nMormere: courier Odile\nThornford: courier Otto\nGlenwick: courier Hollis\nBelby: courier Yara\nGlenford: courier Saul\nAshby: courier Ada\nThornton: courier Dov\nHartstead: courier Ugo\nHartby: courier Leif\nCarfield: courier Willa\nCarham: courier Mabel\nDunwick: courier Pia\nCarmore: courier Tobin\nGlenfield: courier Orrin\nAshwick: courier Greer\nGlenmore: courier Delphine\nMorby: courier Perrin\nDunmore: courier Ivo\nDunby: courier Kai\nAshgate: courier Nico\nAshham: courier Fergus\nLangham: courier Rafe\nBelgate: courier Imogen\nCarton: courier Esme\n\nQuestion: Who is the courier for Hartgate?\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "choice",
+          "expected": "Iris",
+          "candidates": [
+            "Cleo",
+            "Corin",
+            "Jory",
+            "Yuri",
+            "Marlow",
+            "Zelda",
+            "Zeke",
+            "Ulla",
+            "Ezra",
+            "Iris",
+            "Linus",
+            "Cosmo",
+            "Rhea",
+            "Beatrix",
+            "Hester",
+            "Vance",
+            "Flint",
+            "Vera",
+            "Niamh",
+            "Milo",
+            "Finn",
+            "Elspeth",
+            "Nell",
+            "Bram",
+            "Quill",
+            "Wren",
+            "Kit",
+            "Galen",
+            "Hugo",
+            "Juno",
+            "Anouk",
+            "Barnaby",
+            "Sable",
+            "Tamsin",
+            "Xavi",
+            "Dashiell",
+            "Odile",
+            "Otto",
+            "Hollis",
+            "Yara",
+            "Saul",
+            "Ada",
+            "Dov",
+            "Ugo",
+            "Leif",
+            "Willa",
+            "Mabel",
+            "Pia",
+            "Tobin",
+            "Orrin",
+            "Greer",
+            "Delphine",
+            "Perrin",
+            "Ivo",
+            "Kai",
+            "Nico",
+            "Fergus",
+            "Rafe",
+            "Imogen",
+            "Esme"
+          ]
+        },
+        "simAnswer": "The ledger lists Hartgate with Iris.\nANSWER: Iris",
+        "simWrongAnswer": "ANSWER: Linus",
+        "weight": 1,
+        "generatorVersion": 3,
+        "rung": "hard"
+      },
+      {
+        "id": "RETR_TASK_10",
+        "kind": "retrieval",
+        "prompt": "[RETR_TASK] Below is a dispatch ledger. Each line gives a town and its courier.\n\nLangford: courier Tobin\nLangstead: courier Otto\nFenmere: courier Anouk\nKingsford: courier Jory\nFenby: courier Galen\nKingston: courier Kai\nCarwick: courier Zelda\nDunwick: courier Tamsin\nFenford: courier Flint\nCarmore: courier Saul\nFenwick: courier Ivo\nGlenstead: courier Yuri\nBelmere: courier Niamh\nAshmere: courier Hollis\nFenham: courier Linus\nThornton: courier Zeke\nElmgate: courier Gwen\nCarfield: courier Esme\nThornmere: courier Quill\nDunford: courier Kestrel\nThornwick: courier Pia\nHartmore: courier Rafe\nGlenton: courier Milo\nAshgate: courier Xavi\nElmfield: courier Wren\nGlenford: courier Corin\nGlenmore: courier Delphine\nHartby: courier Kit\nBelham: courier Elspeth\nHartfield: courier Orrin\nHartwick: courier Yara\nThornby: courier Ulla\nBelgate: courier Dov\nMorfield: courier Iris\nLangham: courier Vance\nLangwick: courier Juno\nMorstead: courier Odile\nFenstead: courier Beatrix\nCarton: courier Marlow\nCarmere: courier Imogen\nKingsgate: courier Finn\nBelstead: courier Hugo\nGlenfield: courier Ugo\nThornford: courier Nell\nLangton: courier Ada\nThorngate: courier Mabel\nDunmore: courier Vera\nThornmore: courier Barnaby\nDunmere: courier Willa\nBelton: courier Dashiell\nCarby: courier Greer\nElmham: courier Cleo\nBelfield: courier Cosmo\nMorford: courier Hester\nMormore: courier Sable\nThornham: courier Lark\nAshwick: courier Jasper\nGlenwick: courier Bram\nElmford: courier Ezra\nHartford: courier Nico\n\nQuestion: Who is the courier for Carton?\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "choice",
+          "expected": "Marlow",
+          "candidates": [
+            "Tobin",
+            "Otto",
+            "Anouk",
+            "Jory",
+            "Galen",
+            "Kai",
+            "Zelda",
+            "Tamsin",
+            "Flint",
+            "Saul",
+            "Ivo",
+            "Yuri",
+            "Niamh",
+            "Hollis",
+            "Linus",
+            "Zeke",
+            "Gwen",
+            "Esme",
+            "Quill",
+            "Kestrel",
+            "Pia",
+            "Rafe",
+            "Milo",
+            "Xavi",
+            "Wren",
+            "Corin",
+            "Delphine",
+            "Kit",
+            "Elspeth",
+            "Orrin",
+            "Yara",
+            "Ulla",
+            "Dov",
+            "Iris",
+            "Vance",
+            "Juno",
+            "Odile",
+            "Beatrix",
+            "Marlow",
+            "Imogen",
+            "Finn",
+            "Hugo",
+            "Ugo",
+            "Nell",
+            "Ada",
+            "Mabel",
+            "Vera",
+            "Barnaby",
+            "Willa",
+            "Dashiell",
+            "Greer",
+            "Cleo",
+            "Cosmo",
+            "Hester",
+            "Sable",
+            "Lark",
+            "Jasper",
+            "Bram",
+            "Ezra",
+            "Nico"
+          ]
+        },
+        "simAnswer": "The ledger lists Carton with Marlow.\nANSWER: Marlow",
+        "simWrongAnswer": "ANSWER: Imogen",
+        "weight": 1,
+        "generatorVersion": 3,
+        "rung": "hard"
+      },
+      {
+        "id": "RETR_TASK_11",
+        "kind": "retrieval",
+        "prompt": "[RETR_TASK] Below is a dispatch ledger. Each line gives a town and its courier.\n\nAshby: courier Hester\nKingston: courier Finn\nDunham: courier Yuri\nFenmere: courier Iris\nElmfield: courier Elspeth\nHartwick: courier Orrin\nAshton: courier Tobin\nHartmere: courier Linus\nAshmore: courier Esme\nElmford: courier Zeke\nThornwick: courier Bram\nThornstead: courier Cleo\nLangfield: courier Juno\nCarton: courier Otto\nKingsby: courier Ezra\nLangby: courier Gwen\nElmmere: courier Pia\nBelwick: courier Nell\nKingsfield: courier Milo\nFenby: courier Ivo\nGlenstead: courier Kit\nCarham: courier Xavi\nAshham: courier Ada\nLanggate: courier Vera\nThorngate: courier Zelda\nThornton: courier Yara\nFenwick: courier Perrin\nKingsford: courier Delphine\nThornford: courier Ulla\nThornham: courier Dashiell\nThornby: courier Rhea\nAshmere: courier Flint\nKingsmere: courier Dov\nDunfield: courier Anouk\nDunford: courier Niamh\nCarwick: courier Mabel\nKingsstead: courier Sable\nAshwick: courier Wren\nCarmere: courier Marlow\nLangmere: courier Cosmo\nLangmore: courier Hugo\nHartgate: courier Corin\nBelstead: courier Odile\nBelford: courier Ugo\nElmstead: courier Jory\nBelham: courier Beatrix\nFenstead: courier Galen\nFenfield: courier Quill\nMorby: courier Willa\nAshfield: courier Kai\nMorton: courier Tamsin\nDunwick: courier Lark\nElmgate: courier Jasper\nThornmere: courier Saul\nAshford: courier Imogen\nFenmore: courier Kestrel\nMorham: courier Rafe\nThornmore: courier Fergus\nCarfield: courier Hollis\nCarford: courier Barnaby\n\nQuestion: Who is the courier for Carwick?\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "choice",
+          "expected": "Mabel",
+          "candidates": [
+            "Hester",
+            "Finn",
+            "Yuri",
+            "Iris",
+            "Elspeth",
+            "Orrin",
+            "Tobin",
+            "Linus",
+            "Esme",
+            "Zeke",
+            "Bram",
+            "Cleo",
+            "Juno",
+            "Otto",
+            "Ezra",
+            "Gwen",
+            "Pia",
+            "Nell",
+            "Milo",
+            "Ivo",
+            "Kit",
+            "Xavi",
+            "Ada",
+            "Vera",
+            "Zelda",
+            "Yara",
+            "Perrin",
+            "Delphine",
+            "Ulla",
+            "Dashiell",
+            "Rhea",
+            "Flint",
+            "Dov",
+            "Anouk",
+            "Niamh",
+            "Mabel",
+            "Sable",
+            "Wren",
+            "Marlow",
+            "Cosmo",
+            "Hugo",
+            "Corin",
+            "Odile",
+            "Ugo",
+            "Jory",
+            "Beatrix",
+            "Galen",
+            "Quill",
+            "Willa",
+            "Kai",
+            "Tamsin",
+            "Lark",
+            "Jasper",
+            "Saul",
+            "Imogen",
+            "Kestrel",
+            "Rafe",
+            "Fergus",
+            "Hollis",
+            "Barnaby"
+          ]
+        },
+        "simAnswer": "The ledger lists Carwick with Mabel.\nANSWER: Mabel",
+        "simWrongAnswer": "ANSWER: Sable",
+        "weight": 1,
+        "generatorVersion": 3,
+        "rung": "hard"
+      },
+      {
+        "id": "RETR_TASK_12",
+        "kind": "retrieval",
+        "prompt": "[RETR_TASK] Below is a dispatch ledger. Each line gives a town and its courier.\n\nAshwick: courier Ada\nAshham: courier Leif\nFenford: courier Gwen\nKingsmere: courier Milo\nGlenmere: courier Wren\nHartton: courier Tobin\nKingsford: courier Esme\nHartstead: courier Zeke\nDunfield: courier Xavi\nMormore: courier Elspeth\nBelwick: courier Kit\nFenwick: courier Tamsin\nElmham: courier Vera\nDunwick: courier Vance\nElmwick: courier Beatrix\nMorstead: courier Dashiell\nCarmore: courier Willa\nBelgate: courier Lark\nGlenfield: courier Ulla\nAshmore: courier Mabel\nGlengate: courier Kai\nKingston: courier Hollis\nLangstead: courier Yara\nAshmere: courier Ugo\nMorgate: courier Iris\nBelby: courier Delphine\nLangfield: courier Otto\nHartmore: courier Greer\nAshgate: courier Kestrel\nMorford: courier Finn\nLangmere: courier Flint\nLangford: courier Bram\nDunham: courier Rafe\nDunmere: courier Rhea\nDunby: courier Orrin\nDunford: courier Fergus\nElmstead: courier Nell\nHartfield: courier Juno\nAshford: courier Cleo\nLangmore: courier Cosmo\nBelford: courier Saul\nGlenton: courier Dov\nCarwick: courier Zelda\nThornmore: courier Quill\nElmfield: courier Jory\nLangham: courier Ivo\nDunmore: courier Hester\nElmmore: courier Hugo\nFenby: courier Odile\nHartford: courier Niamh\nBelstead: courier Sable\nMorfield: courier Anouk\nLangwick: courier Nico\nBelmore: courier Linus\nElmby: courier Jasper\nBelham: courier Pia\nThornwick: courier Marlow\nThorngate: courier Imogen\nLanggate: courier Perrin\nHartwick: courier Ezra\n\nQuestion: Who is the courier for Ashmore?\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "choice",
+          "expected": "Mabel",
+          "candidates": [
+            "Ada",
+            "Leif",
+            "Gwen",
+            "Milo",
+            "Wren",
+            "Tobin",
+            "Esme",
+            "Zeke",
+            "Xavi",
+            "Elspeth",
+            "Kit",
+            "Tamsin",
+            "Vera",
+            "Vance",
+            "Beatrix",
+            "Dashiell",
+            "Willa",
+            "Lark",
+            "Ulla",
+            "Mabel",
+            "Kai",
+            "Hollis",
+            "Yara",
+            "Ugo",
+            "Iris",
+            "Delphine",
+            "Otto",
+            "Greer",
+            "Kestrel",
+            "Finn",
+            "Flint",
+            "Bram",
+            "Rafe",
+            "Rhea",
+            "Orrin",
+            "Fergus",
+            "Nell",
+            "Juno",
+            "Cleo",
+            "Cosmo",
+            "Saul",
+            "Dov",
+            "Zelda",
+            "Quill",
+            "Jory",
+            "Ivo",
+            "Hester",
+            "Hugo",
+            "Odile",
+            "Niamh",
+            "Sable",
+            "Anouk",
+            "Nico",
+            "Linus",
+            "Jasper",
+            "Pia",
+            "Marlow",
+            "Imogen",
+            "Perrin",
+            "Ezra"
+          ]
+        },
+        "simAnswer": "The ledger lists Ashmore with Mabel.\nANSWER: Mabel",
+        "simWrongAnswer": "ANSWER: Kai",
+        "weight": 1,
+        "generatorVersion": 3,
+        "rung": "hard"
+      }
+    ]
+  }
+}

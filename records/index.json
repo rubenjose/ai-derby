@@ -94,5 +94,61 @@
     "file": "records/centenary.json",
     "sha256": "2b96a049777073da367de59500bd5eca67459ac25728a7636a24662596446358",
     "bytes": 991516
+  },
+  {
+    "race": "pony_retrieval",
+    "title": "The Paperclip Stakes",
+    "date": "2026-11-27",
+    "file": "records/pony_retrieval.json",
+    "sha256": "f130e0f21639a046d2a04c2e1503dddf724a0e7ad699a82727a3cef7d9359cf8",
+    "bytes": 93246
+  },
+  {
+    "race": "pony_creative",
+    "title": "The Haiku Handicap",
+    "date": "2026-11-27",
+    "file": "records/pony_creative.json",
+    "sha256": "81f42a98b0424adbd622619ad82160ca370f0135bc7672d6d641d4322e31a5f7",
+    "bytes": 165269
+  },
+  {
+    "race": "pony_reasoning",
+    "title": "The Counting Cup",
+    "date": "2026-11-27",
+    "file": "records/pony_reasoning.json",
+    "sha256": "fe4e5f4127926a63b927d8042a6538405ba5151b470589d53334cd3fbcffac12",
+    "bytes": 143889
+  },
+  {
+    "race": "pony_json",
+    "title": "The Tiny Schema Chase",
+    "date": "2026-11-27",
+    "file": "records/pony_json.json",
+    "sha256": "01dff6b56cd5daf2e55806c9bb4ffeeb458a624ef124d6c4924fee8b06ef6e01",
+    "bytes": 178981
+  },
+  {
+    "race": "pony_reading",
+    "title": "The Footnote Stakes",
+    "date": "2026-11-27",
+    "file": "records/pony_reading.json",
+    "sha256": "7aa9a8f9940b3af44ecf05d2759002467b08175036f3d261cc945131e61d4b9a",
+    "bytes": 135338
+  },
+  {
+    "race": "pony_code",
+    "title": "The Bug Hunt Chase",
+    "date": "2026-11-27",
+    "file": "records/pony_code.json",
+    "sha256": "200103216f384e467fb1a7917df4f520b1267780d2a7b6555d9d9fac89dd9a3c",
+    "bytes": 120423
+  },
+  {
+    "race": "pony_codewrite",
+    "title": "The Sandbox Sprint",
+    "date": "2026-11-27",
+    "file": "records/pony_codewrite.json",
+    "sha256": "16a9f11ebacd53f5e927fa7d190fad13579f71829f09034c0d1f9a29e0f8b193",
+    "bytes": 305683
   }
 ]

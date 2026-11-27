@@ -1,0 +1,4137 @@
+{
+  "raceId": "race-5968fdd622df0ea8cb9f83c8d2619d15",
+  "seed": "pony_creative_20261130",
+  "trackType": "creative",
+  "grade": "standard",
+  "distance": "mile",
+  "fences": 12,
+  "raceClass": "pony",
+  "provider": "lmstudio",
+  "timestamp": "2026-11-27T09:29:44.109Z",
+  "raceConditions": {
+    "scoringVersion": 3,
+    "order": [
+      "clears",
+      "partial",
+      "tokens",
+      "seconds"
+    ],
+    "faultsPerKnock": 4,
+    "partial": "each clear counts 1; a knocked fence counts constraintsEarned/constraintsEarnable (rules a blank reply would fail) or testsPassed/testsTotal",
+    "tokensBasis": "completion tokens over every fence; a failed call or a missing count is charged the token cap",
+    "unraced": "a horse with no judged fences places behind every horse that ran",
+    "voidRule": "no horse clears a fence or earns partial credit: the race is void",
+    "formAffectsTime": false
+  },
+  "entrants": [
+    {
+      "position": 1,
+      "horseId": "llama32_1b",
+      "name": "Llama 3.2 1B",
+      "accuracy": 0.92,
+      "clears": 11,
+      "fences": 12,
+      "faults": 4,
+      "partial": 11.667,
+      "tokens": 127,
+      "avgLatencyMs": 131,
+      "judgeScore": 1042.401,
+      "finalTimeSeconds": 1.57,
+      "tasks": [
+        {
+          "taskId": "CREATIVE_TASK_1",
+          "latencyMs": 180,
+          "accuracy": 1,
+          "score": 66.667,
+          "output": "In freedom's meadow, it gallops wild and free!",
+          "ttftMs": 64,
+          "completionTokens": 14,
+          "tokensPerSec": 112.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "In freedom's meadow, it gallops wild and free!",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              180,
+              13
+            ]
+          ],
+          "promptTokens": 75
+        },
+        {
+          "taskId": "CREATIVE_TASK_2",
+          "latencyMs": 141,
+          "accuracy": 1,
+          "score": 85.106,
+          "output": "Copper hues dance upon the digital valley's copper?",
+          "ttftMs": 40,
+          "completionTokens": 12,
+          "tokensPerSec": 108.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Copper hues dance upon the digital valley's copper?",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              141,
+              11
+            ]
+          ],
+          "promptTokens": 74
+        },
+        {
+          "taskId": "CREATIVE_TASK_3",
+          "latencyMs": 146,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Frozen waves crash against icy steel, thunderous silence falls?",
+          "ttftMs": 39,
+          "completionTokens": 13,
+          "tokensPerSec": 112.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Frozen waves crash against icy steel, thunderous silence falls?",
+          "extraction": "text",
+          "constraintsMet": 3,
+          "constraintsTotal": 4,
+          "constraintsEarned": 2,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              146,
+              12
+            ]
+          ],
+          "promptTokens": 74
+        },
+        {
+          "taskId": "CREATIVE_TASK_4",
+          "latencyMs": 118,
+          "accuracy": 1,
+          "score": 101.695,
+          "output": "Frozen digits on a glacier's frozen face!",
+          "ttftMs": 39,
+          "completionTokens": 10,
+          "tokensPerSec": 113.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Frozen digits on a glacier's frozen face!",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              118,
+              9
+            ]
+          ],
+          "promptTokens": 77
+        },
+        {
+          "taskId": "CREATIVE_TASK_5",
+          "latencyMs": 130,
+          "accuracy": 1,
+          "score": 92.308,
+          "output": "As he counts, his harbor shines bright!",
+          "ttftMs": 40,
+          "completionTokens": 10,
+          "tokensPerSec": 100,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "As he counts, his harbor shines bright!",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              130,
+              9
+            ]
+          ],
+          "promptTokens": 76
+        },
+        {
+          "taskId": "CREATIVE_TASK_6",
+          "latencyMs": 156,
+          "accuracy": 1,
+          "score": 76.923,
+          "output": "As code awakens, a new ember rises?",
+          "ttftMs": 40,
+          "completionTokens": 11,
+          "tokensPerSec": 86.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "As code awakens, a new ember rises?",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              156,
+              10
+            ]
+          ],
+          "promptTokens": 75
+        },
+        {
+          "taskId": "CREATIVE_TASK_7",
+          "latencyMs": 125,
+          "accuracy": 1,
+          "score": 96,
+          "output": "Frozen wheels pierce icy glacier's frozen ?",
+          "ttftMs": 40,
+          "completionTokens": 10,
+          "tokensPerSec": 105.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Frozen wheels pierce icy glacier's frozen ?",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              125,
+              9
+            ]
+          ],
+          "promptTokens": 74
+        },
+        {
+          "taskId": "CREATIVE_TASK_8",
+          "latencyMs": 134,
+          "accuracy": 1,
+          "score": 89.552,
+          "output": "Silent pages whisper secrets, velvet shadows fall?",
+          "ttftMs": 41,
+          "completionTokens": 11,
+          "tokensPerSec": 107.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Silent pages whisper secrets, velvet shadows fall?",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              134,
+              10
+            ]
+          ],
+          "promptTokens": 76
+        },
+        {
+          "taskId": "CREATIVE_TASK_9",
+          "latencyMs": 103,
+          "accuracy": 1,
+          "score": 116.505,
+          "output": "Shadows dance upon the lantern?",
+          "ttftMs": 39,
+          "completionTokens": 8,
+          "tokensPerSec": 109.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Shadows dance upon the lantern?",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              103,
+              7
+            ]
+          ],
+          "promptTokens": 76
+        },
+        {
+          "taskId": "CREATIVE_TASK_10",
+          "latencyMs": 114,
+          "accuracy": 1,
+          "score": 105.263,
+          "output": "Moonlight whispers secrets to velvet darkness?",
+          "ttftMs": 41,
+          "completionTokens": 9,
+          "tokensPerSec": 109.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Moonlight whispers secrets to velvet darkness?",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              114,
+              8
+            ]
+          ],
+          "promptTokens": 75
+        },
+        {
+          "taskId": "CREATIVE_TASK_11",
+          "latencyMs": 121,
+          "accuracy": 1,
+          "score": 99.174,
+          "output": "Metallic steed breaks free from meadow!",
+          "ttftMs": 26,
+          "completionTokens": 11,
+          "tokensPerSec": 105.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Metallic steed breaks free from meadow!",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              121,
+              10
+            ]
+          ],
+          "promptTokens": 75
+        },
+        {
+          "taskId": "CREATIVE_TASK_12",
+          "latencyMs": 106,
+          "accuracy": 1,
+          "score": 113.208,
+          "output": "Code flows like an unseen compass?",
+          "ttftMs": 40,
+          "completionTokens": 8,
+          "tokensPerSec": 106.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Code flows like an unseen compass?",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              106,
+              7
+            ]
+          ],
+          "promptTokens": 72
+        }
+      ],
+      "runtime": {
+        "modelId": "llama-3.2-1b-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "llama"
+      },
+      "pedigree": {
+        "bloodline": "Llama",
+        "stable": "Meta AI",
+        "silks": {
+          "primary": "#0064e0",
+          "secondary": "#ffffff"
+        }
+      }
+    },
+    {
+      "position": 2,
+      "horseId": "qwen25_05b",
+      "name": "Qwen 2.5 0.5B",
+      "accuracy": 0.67,
+      "clears": 8,
+      "fences": 12,
+      "faults": 16,
+      "partial": 11.333,
+      "tokens": 129,
+      "avgLatencyMs": 89,
+      "judgeScore": 1155.319,
+      "finalTimeSeconds": 1.07,
+      "tasks": [
+        {
+          "taskId": "CREATIVE_TASK_1",
+          "latencyMs": 112,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The meadow's meadow, a mechanical horse escapes!",
+          "ttftMs": 30,
+          "completionTokens": 13,
+          "tokensPerSec": 146.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The meadow's meadow, a mechanical horse escapes!",
+          "extraction": "text",
+          "constraintsMet": 3,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              112,
+              12
+            ]
+          ],
+          "promptTokens": 95
+        },
+        {
+          "taskId": "CREATIVE_TASK_2",
+          "latencyMs": 83,
+          "accuracy": 1,
+          "score": 144.578,
+          "output": "Copper whispers fear, in digital valley?",
+          "ttftMs": 24,
+          "completionTokens": 10,
+          "tokensPerSec": 152.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Copper whispers fear, in digital valley?",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              83,
+              9
+            ]
+          ],
+          "promptTokens": 94
+        },
+        {
+          "taskId": "CREATIVE_TASK_3",
+          "latencyMs": 71,
+          "accuracy": 1,
+          "score": 169.014,
+          "output": "Thunder roars, ice whispers?",
+          "ttftMs": 25,
+          "completionTokens": 8,
+          "tokensPerSec": 152.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Thunder roars, ice whispers?",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              71,
+              7
+            ]
+          ],
+          "promptTokens": 94
+        },
+        {
+          "taskId": "CREATIVE_TASK_4",
+          "latencyMs": 82,
+          "accuracy": 1,
+          "score": 146.341,
+          "output": "Glaciers of time, silent sentinel!",
+          "ttftMs": 24,
+          "completionTokens": 10,
+          "tokensPerSec": 155.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Glaciers of time, silent sentinel!",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              82,
+              9
+            ]
+          ],
+          "promptTokens": 97
+        },
+        {
+          "taskId": "CREATIVE_TASK_5",
+          "latencyMs": 68,
+          "accuracy": 1,
+          "score": 176.471,
+          "output": "Harbor lights, count stars!",
+          "ttftMs": 24,
+          "completionTokens": 8,
+          "tokensPerSec": 159.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Harbor lights, count stars!",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              68,
+              7
+            ]
+          ],
+          "promptTokens": 96
+        },
+        {
+          "taskId": "CREATIVE_TASK_6",
+          "latencyMs": 85,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Ember learns the dawn, ember's light?",
+          "ttftMs": 23,
+          "completionTokens": 11,
+          "tokensPerSec": 161.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Ember learns the dawn, ember's light?",
+          "extraction": "text",
+          "constraintsMet": 3,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              85,
+              10
+            ]
+          ],
+          "promptTokens": 95
+        },
+        {
+          "taskId": "CREATIVE_TASK_7",
+          "latencyMs": 85,
+          "accuracy": 1,
+          "score": 141.176,
+          "output": "The glacier whispers to the sea, frozen silence?",
+          "ttftMs": 23,
+          "completionTokens": 11,
+          "tokensPerSec": 161.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The glacier whispers to the sea, frozen silence?",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              85,
+              10
+            ]
+          ],
+          "promptTokens": 94
+        },
+        {
+          "taskId": "CREATIVE_TASK_8",
+          "latencyMs": 67,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Velvet whispers softly, books?",
+          "ttftMs": 23,
+          "completionTokens": 8,
+          "tokensPerSec": 159.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Velvet whispers softly, books?",
+          "extraction": "text",
+          "constraintsMet": 3,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              67,
+              7
+            ]
+          ],
+          "promptTokens": 96
+        },
+        {
+          "taskId": "CREATIVE_TASK_9",
+          "latencyMs": 80,
+          "accuracy": 1,
+          "score": 150,
+          "output": "A lantern of light, lost in silence?",
+          "ttftMs": 22,
+          "completionTokens": 10,
+          "tokensPerSec": 155.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "A lantern of light, lost in silence?",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              79,
+              9
+            ]
+          ],
+          "promptTokens": 95
+        },
+        {
+          "taskId": "CREATIVE_TASK_10",
+          "latencyMs": 122,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The velvet keeper counts, '?'? The stars are seen, a silent sentinel.",
+          "ttftMs": 23,
+          "completionTokens": 17,
+          "tokensPerSec": 161.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The velvet keeper counts, '?'? The stars are seen, a silent sentinel.",
+          "extraction": "text",
+          "constraintsMet": 2,
+          "constraintsTotal": 4,
+          "constraintsEarned": 1,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              122,
+              16
+            ]
+          ],
+          "promptTokens": 94
+        },
+        {
+          "taskId": "CREATIVE_TASK_11",
+          "latencyMs": 109,
+          "accuracy": 1,
+          "score": 110.092,
+          "output": "The meadow's meadow, a meadow of dreams!",
+          "ttftMs": 23,
+          "completionTokens": 14,
+          "tokensPerSec": 151.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The meadow's meadow, a meadow of dreams!",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              109,
+              13
+            ]
+          ],
+          "promptTokens": 94
+        },
+        {
+          "taskId": "CREATIVE_TASK_12",
+          "latencyMs": 102,
+          "accuracy": 1,
+          "score": 117.647,
+          "output": "With compass in hand, coder races?",
+          "ttftMs": 24,
+          "completionTokens": 9,
+          "tokensPerSec": 102.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "With compass in hand, coder races?",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              102,
+              8
+            ]
+          ],
+          "promptTokens": 91
+        }
+      ],
+      "runtime": {
+        "modelId": "qwen2.5-0.5b-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "qwen2"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 3,
+      "horseId": "qwen3_06b",
+      "name": "Qwen 3 0.6B",
+      "accuracy": 0.67,
+      "clears": 8,
+      "fences": 12,
+      "faults": 16,
+      "partial": 9.333,
+      "tokens": 6929,
+      "avgLatencyMs": 4478,
+      "judgeScore": 57.368,
+      "finalTimeSeconds": 53.74,
+      "tasks": [
+        {
+          "taskId": "CREATIVE_TASK_1",
+          "latencyMs": 1848,
+          "accuracy": 1,
+          "score": 6.494,
+          "output": "A mechanical beast escapes its bounds in the meadow, where freedom flourishes!",
+          "ttftMs": 66,
+          "completionTokens": 251,
+          "tokensPerSec": 140.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's tackle this creative task. The user wants a poetic line about a mechanical horse escaping its bounds, using \"meadow\" and not mentioning \"horse\". Also, it needs to be at most 14 words and end with a period.\n\nFirst, I need to make sure the word \"meadow\" is included. Maybe start by describing the mechanical horse in the meadow. Since it's escaping, perhaps mention movement or freedom. Avoid using \"horse\", so instead of \"mechanical horse\", maybe something like \"mechanical beast\". \n\nWait, the user said not to use \"horse\", so I can't use that word. Let me think again. Maybe \"mechanical beast\" is okay. Now, how to describe escaping? Words like \"free\", \"escape\", \"bound\". Also, need to end with a period. Let's try: \"A mechanical beast escapes its bounds in the meadow, where freedom flourishes.\" That's 14 words and includes \"meadow\". Does it meet all rules? Yes. Ends with a period. No mention of \"horse\". Perfect.\n",
+          "extracted": "A mechanical beast escapes its bounds in the meadow, where freedom flourishes!",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              305,
+              32
+            ],
+            [
+              533,
+              64
+            ],
+            [
+              753,
+              96
+            ],
+            [
+              972,
+              128
+            ],
+            [
+              1198,
+              160
+            ],
+            [
+              1433,
+              192
+            ],
+            [
+              1665,
+              224
+            ],
+            [
+              1848,
+              246
+            ]
+          ],
+          "promptTokens": 74
+        },
+        {
+          "taskId": "CREATIVE_TASK_2",
+          "latencyMs": 2883,
+          "accuracy": 0,
+          "score": 0,
+          "output": "A coppery valley hums beneath digital chaos, where thunder's echoes linger?",
+          "ttftMs": 48,
+          "completionTokens": 399,
+          "tokensPerSec": 140.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's tackle this creative task. The user wants a poetic line about a storm in a digital valley, but with specific rules. First, I need to use \"copper\" and avoid \"storm\". Also, it has to be at most 14 words and end with \"?\".\n\nHmm, the key elements here are a digital valley and a storm. But since we can't use \"storm\", maybe rephrase that. The digital valley could be something like a coppery landscape or a digital forest. Let me think of synonyms for storm. Maybe \"copper\" as in coppery, but how to connect it to the valley?\n\nWait, the line needs to end with \"?\". So after the line, there's a question mark. Let me try combining these elements. Maybe something like \"A coppery valley hums beneath digital chaos, where thunder meets the sky.\" But that uses \"storm\" and ends with a period. Oh right, need to avoid \"storm\".\n\nAlternative approach: Use \"copper\" as in coppery or coppery terrain. Maybe \"Coppery fields pulse through digital valleys, where thunder's echoes linger.\" That uses \"copper\" but doesn't mention storm. Ends with a question mark? Wait, the line ends with a period. So maybe adjust to end with \"?\". Let me check: \"A coppery valley hums beneath digital chaos, where thunder meets the sky?\" No, that ends with a period. To make it end with a question mark, perhaps \"Coppery fields pulse through digital valleys, where thunder's echoes linger?\". That uses \"copper\" and avoids \"storm\", ends with \"?\", and is 14 words. Let me count: \"Coppery fields pulse through digital valleys, where thunder's echoes linger?\" Yes, that's 13 words. Perfect.\n",
+          "extracted": "A coppery valley hums beneath digital chaos, where thunder's echoes linger?",
+          "extraction": "text",
+          "constraintsMet": 3,
+          "constraintsTotal": 4,
+          "constraintsEarned": 2,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              276,
+              32
+            ],
+            [
+              511,
+              64
+            ],
+            [
+              733,
+              96
+            ],
+            [
+              954,
+              128
+            ],
+            [
+              1177,
+              160
+            ],
+            [
+              1410,
+              192
+            ],
+            [
+              1642,
+              224
+            ],
+            [
+              1874,
+              256
+            ],
+            [
+              2106,
+              288
+            ],
+            [
+              2340,
+              320
+            ],
+            [
+              2568,
+              352
+            ],
+            [
+              2805,
+              384
+            ],
+            [
+              2883,
+              394
+            ]
+          ],
+          "promptTokens": 73
+        },
+        {
+          "taskId": "CREATIVE_TASK_3",
+          "latencyMs": 5208,
+          "accuracy": 1,
+          "score": 2.304,
+          "output": "Thunder rumbles over the frozen sea as thunder?",
+          "ttftMs": 48,
+          "completionTokens": 716,
+          "tokensPerSec": 138.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's tackle this creative task. The user wants a poetic line about a train crossing a frozen sea, using \"thunder\" and not mentioning \"train\". Also, it needs to be at most 14 words and end with \"?\".\n\nFirst, I need to make sure the word \"thunder\" is included. Maybe something like \"Thunder rumbles through the frozen sea...\" but then I have to avoid \"train\". Wait, the line must not use \"train\", so that's a problem. Oh right, the user said \"must not use the word 'train'\". So I can't include \"train\".\n\nSo maybe start with \"Thunder\" and something else. Let me think of words related to a train crossing. Maybe \"thunder rumbles through the frozen sea as...\" but that's 12 words. Wait, let me count: \"Thunder rumbles through the frozen sea as thunder...\". That's 14 words. Ends with \"?\", so it would be \"Thunder rumbles through the frozen sea as thunder?\". But does that work?\n\nWait, does \"rumbles\" and \"thunder\" both use \"thunder\"? Yes. The line is about a train crossing, but since we can't have \"train\", maybe adjust. Let me try again. Maybe \"Thunder crashes over the frozen sea...\" but then it's 12 words. Ends with \"?\". So that works. But does \"crashes\" and \"thunder\" both use \"thunder\"? Yes. The line is about a train crossing, but since we can't have \"train\", maybe adjust to something else.\n\nAlternatively, \"Thunders crash through the frozen sea...\" but then it's 12 words. Ends with \"?\". That works. Let me check: \"Thunders crash through the frozen sea as thunder?\". Yes, that uses \"thunder\" once and ends with a question mark. The line is about a train crossing, but since we can't use \"train\", maybe this is acceptable. Alternatively, \"Thunder rumbles over the frozen sea...\" which is 12 words. Ends with \"?\". That's better.\n\nWait, does \"rumbles\" and \"thunder\" both include \"thunder\"? Yes. So that line would be okay. Let me count: \"Thunders crash through the frozen sea as thunder?\" – no, wait, that ends with a question mark. Wait, original thought was \"Thunder rumbles through the frozen sea as thunder?\". But maybe I should check again.\n\nAlternatively, \"Thunder crashes over the frozen sea...\" which is 12 words. Ends with \"?\". That works. So the line would be \"Thunder crashes over the frozen sea as thunder?\" – but does that use \"thunder\" twice? Yes. The word \"crashes\" and \"thunder\" both include \"thunder\". So it's okay.\n\nAlternatively, maybe \"Thunders rumble through the frozen sea...\" which is 12 words. Ends with \"?\". That works. Let me check again: \"Thunder rumbles through the frozen sea as thunder?\" – yes, that ends with a question mark and uses \"thunder\" twice. The line is about a train crossing, but since we can't use \"train\", this line is acceptable.\n\nI think that's it. So the final answer would be \"Thunders rumble over the frozen sea as thunder?\".\n",
+          "extracted": "Thunder rumbles over the frozen sea as thunder?",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              271,
+              32
+            ],
+            [
+              503,
+              64
+            ],
+            [
+              738,
+              96
+            ],
+            [
+              974,
+              128
+            ],
+            [
+              1206,
+              160
+            ],
+            [
+              1440,
+              192
+            ],
+            [
+              1660,
+              224
+            ],
+            [
+              1880,
+              256
+            ],
+            [
+              2108,
+              288
+            ],
+            [
+              2345,
+              320
+            ],
+            [
+              2579,
+              352
+            ],
+            [
+              2814,
+              384
+            ],
+            [
+              3047,
+              416
+            ],
+            [
+              3284,
+              448
+            ],
+            [
+              3510,
+              480
+            ],
+            [
+              3732,
+              512
+            ],
+            [
+              3955,
+              544
+            ],
+            [
+              4189,
+              576
+            ],
+            [
+              4421,
+              608
+            ],
+            [
+              4656,
+              640
+            ],
+            [
+              4891,
+              672
+            ],
+            [
+              5147,
+              704
+            ],
+            [
+              5208,
+              711
+            ]
+          ],
+          "promptTokens": 73
+        },
+        {
+          "taskId": "CREATIVE_TASK_4",
+          "latencyMs": 1702,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The last analogue clock's hands trace the glacier's breath.",
+          "ttftMs": 58,
+          "completionTokens": 232,
+          "tokensPerSec": 140.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's tackle this creative task. The user wants a poetic line about the last analogue clock in a server farm. The key points are using \"glacier,\" not \"clock,\" and ending with a period.\n\nFirst, I need to make sure I use \"glacier\" correctly. Maybe something related to the environment of the server farm. Analog clocks usually have hands that move, so perhaps the glacier is moving or frozen? \n\nWait, the word \"analogue\" is important here. So maybe the clock's movement is linked to a glacier. The line needs to be short and under 14 words. Let me think... Maybe something like \"The last analogue clock's hands trace the glacier's breath.\" That uses \"glacier,\" mentions the analog clock, and ends with a period. Does that fit all rules? Yes: no \"clock,\" uses \"glacier,\" ends with !. \n\nCheck word count: \"The last analogue clock's hands trace the glacier's breath.\" That's 14 words. Perfect! I think that works.\n",
+          "extracted": "The last analogue clock's hands trace the glacier's breath.",
+          "extraction": "text",
+          "constraintsMet": 2,
+          "constraintsTotal": 4,
+          "constraintsEarned": 2,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              276,
+              32
+            ],
+            [
+              499,
+              64
+            ],
+            [
+              726,
+              96
+            ],
+            [
+              962,
+              128
+            ],
+            [
+              1194,
+              160
+            ],
+            [
+              1427,
+              192
+            ],
+            [
+              1672,
+              224
+            ],
+            [
+              1702,
+              227
+            ]
+          ],
+          "promptTokens": 76
+        },
+        {
+          "taskId": "CREATIVE_TASK_5",
+          "latencyMs": 16577,
+          "accuracy": 0,
+          "score": 0,
+          "output": "",
+          "ttftMs": 49,
+          "completionTokens": 2048,
+          "tokensPerSec": 123.9,
+          "finishReason": "length",
+          "truncated": true,
+          "reasoning": "Okay, let's tackle this creative task. The user wants a poetic line about a lighthouse keeper counting satellites, but there are some rules to follow.\n\nFirst, the word \"harbor\" needs to be used. So maybe start with something related to the harbor. Then avoid using \"lighthouse\" and \"satellites\". Wait, the task says it must end with a period, not an exclamation mark. Oh right, the last line has to end with \"!\".\n\nSo let me think of a way to combine these elements. Maybe something like \"The harbor keeper counts satellites in the night sky.\" But that uses \"lighthouse\" and ends with a period. Hmm. Need to avoid those words. How about \"Harbor keeper watches satellites count...\" No, still has lighthouse. What if I use \"satellites\" instead of counting? Wait, the task says \"counting satellites\". So maybe \"The harbor keeper counts satellites in the night sky.\" But again, that includes \"lighthouse\".\n\nWait, perhaps rephrase. Maybe \"Harbor keeper counts satellites as they rise.\" That uses \"harbor\", but still has \"lighthouse\" and \"satellites\". Not allowed. How about \"Satellites count in the harbor's light.\" No, that's using \"light\" instead of \"lighthouse\". Also not correct.\n\nWait, maybe use \"counting\" instead of \"counts\". So \"The harbor keeper counts satellites as they rise.\" But still has \"lighthouse\". Hmm. Maybe \"Harbor keeper watches satellites count in the night sky.\" That uses \"harbor\", but again includes \"lighthouse\".\n\nWait, perhaps I need to find a way without those words. Let me think of another angle. The lighthouse is mentioned, but the task says not to use it. So maybe focus on the harbor and the activity. Maybe something like \"The harbor keeper counts satellites in the night sky.\" But that's using \"lighthouse\". Oh, right! The user said \"must not use the word 'lighthouse'\". So I can't include that.\n\nWait, but the original line is about a lighthouse keeper counting satellites. So maybe the answer should be something like \"The harbor keeper counts satellites in the night sky.\" But since \"lighthouse\" is forbidden, perhaps adjust. Maybe \"Harbor keeper watches satellites count...\" No, still has \"lighthouse\". \n\nAlternatively, maybe use \"satellites\" instead of \"counting\". Wait, but the task says \"counting satellites\". So that's allowed. Let me check again: must end with a period and use \"harbor\", not \"lighthouse\".\n\nWait, perhaps \"The harbor keeper counts satellites as they rise.\" That uses \"counts\" and ends with a period. But does it include \"lighthouse\"? No. The original line is about counting satellites, so maybe that's acceptable. Let me check the rules again:\n\n- Use \"harbor\": yes.\n\n- Not use \"lighthouse\": correct here.\n\n- At most 10 words: let's count: \"The harbor keeper counts satellites as they rise.\" That's 9 words. Ends with a period. So that works. But does it end with an exclamation mark? No, ends with a period. The user said the line must end with \"!\", so maybe I need to adjust.\n\nWait, the original instruction says: \"must end with '!'\". Oh! So the final word has to be an exclamation mark. Let me check again:\n\nOriginal line: \"The harbor keeper counts satellites as they rise.\" Ends with a period. Not enough. Need to add an exclamation. Maybe \"The harbor keeper counts satellites as they rise!\" That's 10 words, ends with an exclamation. But does that use \"lighthouse\"? No. It uses \"harbor\", and the activity is counting satellites. So maybe that works.\n\nBut let me check if there are any other constraints. The line must be at most 10 words. Let's count: \"The harbor keeper counts satellites as they rise!\" That's 9 words, ends with a period. Wait, no, it's 10 words? Let me count:\n\n\"The harbor keeper counts satellites as they rise!\"\n\nThat's 10 words. Ends with a period. But the user said to end with an exclamation mark. So maybe that's not correct.\n\nWait, perhaps \"The harbor keeper counts satellites in the night sky!\" That's 9 words, ends with a period. Still no exclamation. Hmm. Maybe I need to adjust again. Let me think of another way. What if it's \"Harbor keeper watches satellites count...\" No, that includes \"lighthouse\". \n\nAlternatively, maybe \"The harbor keeper counts satellites as they rise!\" which is 10 words and ends with an exclamation. But does that use \"lighthouse\"? No. So perhaps that's acceptable.\n\nBut the user might have intended to end with a period. Let me check again. The original task says: \"must end with '!'\". Oh! So the line must end with an exclamation mark. Therefore, the correct line would be something like \"The harbor keeper counts satellites as they rise!\" which ends with an exclamation.\n\nBut let me confirm once more:\n\n- Uses \"harbor\": yes.\n\n- No \"lighthouse\" or \"lighthouse\".\n\n- Ends with a period? Wait, no! The user said to end with \"!\", so the line must end with that. So if I write \"The harbor keeper counts satellites as they rise!\" it ends with a period. That's not correct. Oh, right! The exclamation mark is at the end. So maybe \"The harbor keeper counts satellites as they rise!\" ends with a period. But the user wants it to end with an exclamation. Therefore, perhaps I need to add an exclamation.\n\nWait, but how? Let me think again. Maybe the line is \"The harbor keeper counts satellites in the night sky!\" which ends with a period. No, that's still not correct. \n\nAlternatively, maybe \"Harbor keeper watches satellites count...\" but that includes \"lighthouse\". \n\nI'm getting stuck here. Let me try to find another approach. Since the user wants the line to end with an exclamation mark and use \"harbor\", perhaps something like \"The harbor keeper counts satellites in the night sky!\" which ends with a period, but maybe I need to adjust it to include the exclamation. Wait, no! The line must end with \"!\", so if I write \"The harbor keeper counts satellites in the night sky!\" that's 9 words and ends with a period. That doesn't meet the requirement. \n\nWait, perhaps the correct answer is \"Harbor keeper watches satellites count...\" but that includes \"lighthouse\". No. Alternatively, maybe \"Satellites count in the harbor's light.\" But again, uses \"light\" instead of \"lighthouse\".\n\nI think I need to make sure that the line ends with an exclamation mark and meets all other requirements. Let me try once more:\n\n\"The harbor keeper counts satellites as they rise!\" Ends with a period. Not correct. So maybe \"The harbor keeper counts satellites in the night sky!\" which is 9 words, but still ends with a period. \n\nWait, perhaps I made a mistake here. The user said to end with an exclamation mark. Therefore, the line must end with that. Let me think of another way. Maybe \"Harbor keeper watches satellites count...\" No, includes \"lighthouse\". \n\nAlternatively, maybe use \"satellites\" instead of counting? But the task says \"counting satellites\". So that's allowed. \n\nWait, perhaps \"The harbor keeper counts satellites in the night sky!\" ends with a period. Not correct. Maybe I need to add an exclamation at the end. Let me check: if it's written as \"The harbor keeper counts satellites in the night sky!\", then it ends with a period. But the user wants it to end with an exclamation. Therefore, perhaps there is no way around that unless I change something else.\n\nWait, maybe the line is \"Harbor keeper watches satellites count...\" but that includes \"lighthouse\". \n\nI'm really confused here. Let me check once more:\n\nThe task requires:\n\n- Use \"harbor\".\n\n- Not use \"lighthouse\".\n\n- At most 10 words.\n\n- Ends with \"!\".\n\nSo, possible lines:\n\n\"Harbor keeper counts satellites in the night sky.\" (uses \"lighthouse\", so invalid).\n\n\"Satellites count in the harbor's light.\" (uses \"light\", not \"lighthouse\").\n\n\"Harbor keeper watches satellites as they rise.\" (includes \"lighthouse\".\n\nWait, maybe \"The harbor keeper counts satellites in the night sky!\" ends with a period. But user wants exclamation. So perhaps there is no correct line? Or maybe I'm missing something.\n\nAlternatively, maybe use \"satellites\" instead of counting. Let me try: \"Satellites count in the harbor's light.\" That uses \"light\", not \"lighthouse\". Ends with a period. Not enough.\n\nWait, but if I write \"The harbor keeper counts satellites as they rise!\" that ends with a period. But user wants exclamation. So perhaps there is no correct line? Or maybe I made a mistake in the rules?\n\nWait, let me check again:\n\n- Must end with \"!\".\n\nSo the final word must be an exclamation mark. Therefore, any line ending with a period is invalid. \n\nTherefore, the correct answer would have to end with an exclamation. So perhaps \"The harbor keeper counts satellites as they rise!\" ends with a period. But that's not correct. \n\nWait, maybe I need to use \"satellites\" instead of counting? Let me try: \"Satellites count in the harbor.\" That uses \"count\", but ends with a period. Not enough.\n\nAlternatively, \"The harbor keeper counts satellites as",
+          "extracted": "",
+          "extraction": "text",
+          "constraintsMet": 1,
+          "constraintsTotal": 4,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              279,
+              32
+            ],
+            [
+              515,
+              64
+            ],
+            [
+              751,
+              96
+            ],
+            [
+              989,
+              128
+            ],
+            [
+              1222,
+              160
+            ],
+            [
+              1456,
+              192
+            ],
+            [
+              1689,
+              224
+            ],
+            [
+              1923,
+              256
+            ],
+            [
+              2155,
+              288
+            ],
+            [
+              2375,
+              320
+            ],
+            [
+              2597,
+              352
+            ],
+            [
+              2822,
+              384
+            ],
+            [
+              3055,
+              416
+            ],
+            [
+              3289,
+              448
+            ],
+            [
+              3529,
+              480
+            ],
+            [
+              3764,
+              512
+            ],
+            [
+              4000,
+              544
+            ],
+            [
+              4226,
+              576
+            ],
+            [
+              4452,
+              608
+            ],
+            [
+              4680,
+              640
+            ],
+            [
+              4914,
+              672
+            ],
+            [
+              5151,
+              704
+            ],
+            [
+              5386,
+              736
+            ],
+            [
+              5621,
+              768
+            ],
+            [
+              5857,
+              800
+            ],
+            [
+              6093,
+              832
+            ],
+            [
+              6347,
+              864
+            ],
+            [
+              6605,
+              896
+            ],
+            [
+              6873,
+              928
+            ],
+            [
+              7140,
+              960
+            ],
+            [
+              7407,
+              992
+            ],
+            [
+              7674,
+              1024
+            ],
+            [
+              7933,
+              1056
+            ],
+            [
+              8186,
+              1088
+            ],
+            [
+              8439,
+              1120
+            ],
+            [
+              8705,
+              1152
+            ],
+            [
+              8972,
+              1184
+            ],
+            [
+              9240,
+              1216
+            ],
+            [
+              9507,
+              1248
+            ],
+            [
+              9772,
+              1280
+            ],
+            [
+              10027,
+              1312
+            ],
+            [
+              10283,
+              1344
+            ],
+            [
+              10556,
+              1376
+            ],
+            [
+              10823,
+              1408
+            ],
+            [
+              11090,
+              1440
+            ],
+            [
+              11359,
+              1472
+            ],
+            [
+              11626,
+              1504
+            ],
+            [
+              11882,
+              1536
+            ],
+            [
+              12141,
+              1568
+            ],
+            [
+              12407,
+              1600
+            ],
+            [
+              12675,
+              1632
+            ],
+            [
+              12946,
+              1664
+            ],
+            [
+              13216,
+              1696
+            ],
+            [
+              13493,
+              1728
+            ],
+            [
+              13777,
+              1760
+            ],
+            [
+              14057,
+              1792
+            ],
+            [
+              14353,
+              1824
+            ],
+            [
+              14652,
+              1856
+            ],
+            [
+              14976,
+              1888
+            ],
+            [
+              15301,
+              1920
+            ],
+            [
+              15617,
+              1952
+            ],
+            [
+              16006,
+              1984
+            ],
+            [
+              16299,
+              2016
+            ],
+            [
+              16577,
+              2046
+            ]
+          ],
+          "promptTokens": 75
+        },
+        {
+          "taskId": "CREATIVE_TASK_6",
+          "latencyMs": 1610,
+          "accuracy": 1,
+          "score": 7.453,
+          "output": "AI learns ember light?",
+          "ttftMs": 70,
+          "completionTokens": 217,
+          "tokensPerSec": 140.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's tackle this creative task. The user wants a poetic line about an AI learning dawn, but with specific rules. First, I need to make sure \"ember\" is used and not \"dawn\". Also, it has to be at most 10 words and end with \"?\".\n\nHmm, the challenge here is to incorporate \"ember\" without using \"dawn\". Dawn isn't allowed, so maybe use something else related to dawn. But how? Maybe \"light\" or \"sun\"? Wait, but the user said not to use \"dawn\", so perhaps \"sunrise\" instead? Let me think.\n\nThe line needs to be poetic and concise. Let's try: \"AI learns ember light.\" That uses \"ember\" and doesn't mention dawn. It's 7 words. Ends with a question mark. That fits all the rules. Let me check again: no \"dawn\", correct use of \"ember\", 10 words maximum, ends with \"?\". Yep, that works.\n",
+          "extracted": "AI learns ember light?",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              299,
+              32
+            ],
+            [
+              538,
+              64
+            ],
+            [
+              768,
+              96
+            ],
+            [
+              991,
+              128
+            ],
+            [
+              1214,
+              160
+            ],
+            [
+              1442,
+              192
+            ],
+            [
+              1610,
+              212
+            ]
+          ],
+          "promptTokens": 74
+        },
+        {
+          "taskId": "CREATIVE_TASK_7",
+          "latencyMs": 1479,
+          "accuracy": 1,
+          "score": 8.114,
+          "output": "A glacier glides through the frozen sea?",
+          "ttftMs": 48,
+          "completionTokens": 203,
+          "tokensPerSec": 141.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's tackle this creative task. The user wants a poetic line about a train crossing a frozen sea, but there are some rules to follow. First, I need to use the word \"glacier\". Oh right, and it can't be too long—max 10 words. Also, it must end with a question mark.\n\nSo, starting with \"A glacier...\" that's good. Then, how to connect it to a train? Maybe something like \"a glacier glides through the frozen sea.\" But wait, that's only 9 words. Ends with a period instead of a question mark. Need to adjust. What if I add another word? Let me think. \"A glacier glides through the frozen sea?\" That's 10 words and ends with a question mark. Perfect! Let me check: uses \"glacier\", no train, ends with \"?\". Yep, that fits all the rules.\n",
+          "extracted": "A glacier glides through the frozen sea?",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              277,
+              32
+            ],
+            [
+              510,
+              64
+            ],
+            [
+              742,
+              96
+            ],
+            [
+              971,
+              128
+            ],
+            [
+              1194,
+              160
+            ],
+            [
+              1431,
+              192
+            ],
+            [
+              1479,
+              198
+            ]
+          ],
+          "promptTokens": 73
+        },
+        {
+          "taskId": "CREATIVE_TASK_8",
+          "latencyMs": 1459,
+          "accuracy": 1,
+          "score": 8.225,
+          "output": "Velvet pages whisper words fade into silence?",
+          "ttftMs": 47,
+          "completionTokens": 194,
+          "tokensPerSec": 136.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's tackle this creative task. The user wants a poetic line about a library where books forget their words. The rules are specific: use \"velvet\", not \"book\", at most 10 words, and end with \"?\". \n\nFirst, I need to incorporate \"velvet\" without using the word \"book\". Maybe something related to books but not directly. Words like \"pages\" or \"words\" come to mind. The library part is important too.\n\nSo, maybe start with \"Velvet pages whisper...\" that uses \"velvet\" and mentions pages. Then add something about words forgetting their meaning. \"Words fade into silence.\" That ends with a question mark. Let me check the word count: \"Velvet pages whisper words fade into silence?\" That's 10 words. Perfect. No mention of \"book\". Yep, that fits all the requirements.\n",
+          "extracted": "Velvet pages whisper words fade into silence?",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              281,
+              32
+            ],
+            [
+              524,
+              64
+            ],
+            [
+              758,
+              96
+            ],
+            [
+              992,
+              128
+            ],
+            [
+              1226,
+              160
+            ],
+            [
+              1459,
+              189
+            ]
+          ],
+          "promptTokens": 75
+        },
+        {
+          "taskId": "CREATIVE_TASK_9",
+          "latencyMs": 1371,
+          "accuracy": 1,
+          "score": 8.753,
+          "output": "The lantern's whispers fade?",
+          "ttftMs": 44,
+          "completionTokens": 188,
+          "tokensPerSec": 140.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's tackle this creative task. The user wants a poetic line about a library where books forget their words. The rules are specific: use \"lantern\", not \"book\", at most 7 words, and end with \"?\". \n\nFirst, I need to incorporate the word \"lantern\" without using \"book\". Maybe start with something related to light or illumination. Then, create a scenario where books aren't remembering their words. Words like \"whispers\" come to mind because they evoke forgotten content.\n\nSo, combining these elements: \"The lantern's whispers fade.\" That uses \"lantern\" and doesn't mention \"book\". It ends with \"?\", which fits the requirement. Let me check the word count: \"The lantern's whispers fade?\" – that's 7 words. Perfect! No other forbidden words. Ends with a question mark as required.\n",
+          "extracted": "The lantern's whispers fade?",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              261,
+              32
+            ],
+            [
+              484,
+              64
+            ],
+            [
+              716,
+              96
+            ],
+            [
+              947,
+              128
+            ],
+            [
+              1180,
+              160
+            ],
+            [
+              1371,
+              183
+            ]
+          ],
+          "promptTokens": 74
+        },
+        {
+          "taskId": "CREATIVE_TASK_10",
+          "latencyMs": 2017,
+          "accuracy": 1,
+          "score": 5.949,
+          "output": "Velvet satellites count, velvet?",
+          "ttftMs": 49,
+          "completionTokens": 276,
+          "tokensPerSec": 139.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's tackle this creative task. The user wants a poetic line about a lighthouse keeper counting satellites. But there are some rules to follow.\n\nFirst, the word \"velvet\" has to be used. So I need to incorporate that. The main subject is the lighthouse keeper. The action is counting satellites. Also, it can't mention \"lighthouse\" or \"lighthouse\". Wait, but the user said not to use \"lighthouse\", so maybe avoid that word entirely.\n\nThe line must end with a question mark. So I need to make sure the last part is a question. Let me think of a way to combine all these elements without violating any rules. Maybe something like \"Velvet satellites count, velvet night...\" but then ends with a period instead of a question. Hmm.\n\nWait, maybe start with \"Velvet\" and include the action. Like \"Velvet satellites count, velvet night\". But that's 10 words. The maximum allowed is at most seven. So I need to shorten it. Let me try again. \"Velvet satellites count, velvet?\" That works. Ends with a question mark. Uses \"velvet\" once and mentions the action. Also, doesn't mention lighthouse or lighthouse keeper. Yes! That fits all the rules.\n",
+          "extracted": "Velvet satellites count, velvet?",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              278,
+              32
+            ],
+            [
+              511,
+              64
+            ],
+            [
+              734,
+              96
+            ],
+            [
+              956,
+              128
+            ],
+            [
+              1181,
+              160
+            ],
+            [
+              1416,
+              192
+            ],
+            [
+              1650,
+              224
+            ],
+            [
+              1886,
+              256
+            ],
+            [
+              2017,
+              271
+            ]
+          ],
+          "promptTokens": 73
+        },
+        {
+          "taskId": "CREATIVE_TASK_11",
+          "latencyMs": 16396,
+          "accuracy": 0,
+          "score": 0,
+          "output": "",
+          "ttftMs": 49,
+          "completionTokens": 2048,
+          "tokensPerSec": 125.2,
+          "finishReason": "length",
+          "truncated": true,
+          "reasoning": "Okay, let's tackle this creative task. The user wants a poetic line about a mechanical horse escaping its bounds, using \"meadow\" and not mentioning \"horse\". Also, it needs to be at most 7 words and end with a period.\n\nFirst, I need to make sure the word \"meadow\" is included. Maybe start with something related to the meadow. The mechanical horse is escaping, so perhaps describe its movement or freedom in the meadow. Words like \"whirled\" or \"glided\" come to mind. But I have to avoid using \"horse\". So instead of \"horse\", maybe use \"mechanical\" or \"mechanical horse\".\n\nWait, the user said not to use \"horse\". So I can't include that word. Let me think again. Maybe something like \"the mechanical horse glided through the meadow's grass.\" But that uses \"horse\" and ends with a period. That's off. Need to avoid that.\n\nWhat if I say \"mechanical horse escaped the meadow's bounds!\" but that includes \"horse\". No good. How about \"the mechanical horse, in the meadow's embrace, glided away!\" Still has \"horse\".\n\nHmm. Maybe rephrase: \"The mechanical horse, through the meadow's grass, escaped its limits.\" That uses \"mechanical\" and \"meadow\", but still includes \"horse\". Not allowed.\n\nWait, maybe use \"mechanical\" instead of \"horse\". So \"the mechanical horse glided through the meadow!\" But that's only 7 words. Ends with a period. Does it meet all criteria? Let me check:\n\n- Uses \"meadow\": yes.\n- No mention of \"horse\": correct.\n- At most 7 words: yes, \"the mechanical horse glided through the meadow!\" is 8 words. Oh wait, that's 8. Need to make sure it's exactly 7.\n\nSo maybe \"The mechanical horse escaped the meadow!\" That's 6 words. Ends with a period. But does it include \"horse\"? Yes. No good.\n\nWait, perhaps \"the mechanical horse glided through the meadow's grass.\" That's 8 words again. Not helpful.\n\nAlternative approach: Use \"mechanical\" instead of \"horse\". So \"The mechanical horse escaped the meadow!\" but that's still 6 words and includes \"horse\".\n\nAlternatively, maybe use \"mechanical\" as a noun. Like \"the mechanical horse glided through the meadow.\" That's 7 words. Ends with a period. But again, uses \"horse\". Not allowed.\n\nWait, perhaps the line is \"The mechanical horse escaped the meadow!\" but that includes \"horse\". So no good. How about \"The mechanical horse, in the meadow's embrace, glided away!\" That's 8 words. Still too long.\n\nHmm, maybe I need to use a different word for \"mechanical\" instead of \"horse\". Let me think. Maybe \"the mechanical horse escaped the meadow.\" But that's 7 words and includes \"horse\".\n\nWait, perhaps the line is \"The mechanical horse escaped the meadow!\" but since it uses \"horse\", I need to avoid that. So maybe use a different word for \"mechanical\". Like \"the mechanical\" as in \"mechanical\" instead of \"horse\". But how?\n\nAlternatively, maybe the answer is \"The mechanical horse glided through the meadow's grass.\" That's 8 words again. Not helpful.\n\nWait, perhaps the user allows using \"mechanical\" and not \"horse\"? Let me check the rules again. The rules say: must use the word \"meadow\", must not use \"horse\", must be at most 7 words, end with a period. So maybe \"The mechanical horse escaped the meadow!\" is acceptable if we remove \"horse\". But that's only possible if we can replace \"horse\" with something else.\n\nWait, but how? The user said to write one short poetic line. Maybe the answer is \"The mechanical horse glided through the meadow.\" That uses \"mechanical\" and \"horse\", which is allowed as long as it doesn't mention \"horse\". But that's 7 words. Ends with a period. Wait, no: \"The mechanical horse glided through the meadow.\" That's 8 words. Oh right.\n\nWait, maybe \"The mechanical horse escaped the meadow!\" but since it includes \"horse\", I can't do that. So perhaps there's no way around using \"horse\" unless we change the word. But how?\n\nAlternatively, maybe use a different structure. Like \"The mechanical horse glided through the meadow.\" That's 7 words and uses \"mechanical\" and \"horse\". But since it includes \"horse\", that's not allowed.\n\nWait, perhaps the answer is \"The mechanical horse escaped the meadow!\" but with a period at the end. Even though it includes \"horse\". But maybe the user allows it? Or maybe there's another way.\n\nAlternatively, maybe use \"mechanical\" instead of \"horse\". So \"the mechanical horse escaped the meadow.\" That's 7 words and uses \"mechanical\", but still mentions \"horse\".\n\nI'm stuck. Maybe I need to check if there's a possible line that meets all criteria. Let me think again.\n\nThe user wants a line about a mechanical horse escaping its bounds, using \"meadow\", not mentioning \"horse\", at most 7 words, ends with a period.\n\nPossible lines:\n\n1. The mechanical horse escaped the meadow! (includes \"horse\")\n2. The mechanical horse glided through the meadow's grass. (8 words)\n3. The mechanical horse escaped the meadow. (7 words but includes \"horse\")\n\nWait, maybe the answer is \"The mechanical horse escaped the meadow!\" even though it uses \"horse\". But that's not allowed.\n\nAlternatively, perhaps there's a way to avoid using \"horse\" by changing the word. Maybe \"mechanical\" instead of \"horse\", but how?\n\nWait, maybe the line is \"The mechanical horse glided through the meadow.\" That's 7 words and uses \"mechanical\" and \"horse\". But since it includes \"horse\", that's not allowed.\n\nI think I'm missing something. Let me check again. The user said to write one short poetic line, so maybe there's a way. Perhaps using \"mechanical\" instead of \"horse\".\n\nWait, the original instruction says: must use the word \"meadow\". So maybe \"The mechanical horse escaped the meadow!\" but since it includes \"horse\", that's not allowed.\n\nAlternatively, perhaps the answer is \"The mechanical horse glided through the meadow.\" Even though it uses \"horse\". But that's 7 words. Let me count: \"The mechanical horse glided through the meadow.\" That's 8 words. Oh no, that's too long.\n\nWait, maybe \"The mechanical horse escaped the meadow!\" is acceptable if we remove \"horse\" and use another word. But how?\n\nAlternatively, perhaps the answer is \"The mechanical horse escaped the meadow!\" but with a period at the end. Even though it includes \"horse\". Maybe the user allows that? Or maybe there's a mistake in my thinking.\n\nWait, perhaps I made a mistake. Let me check again:\n\n- Must use \"meadow\": yes.\n- Must not use \"horse\": correct.\n- At most 7 words: let's count:\n   - The mechanical horse escaped the meadow! → 8 words (including period).\n   - The mechanical horse glided through the meadow. → 8 words again.\n\nNo, that's too long. So maybe there's no way around it? Or perhaps I'm overcomplicating.\n\nWait, maybe \"The mechanical horse escaped the meadow!\" is acceptable if we remove \"horse\" and use another word. But how?\n\nAlternatively, maybe the answer is \"The mechanical horse escaped the meadow.\" That's 7 words and uses \"mechanical\", but still mentions \"horse\".\n\nI think I need to proceed with that line even though it includes \"horse\". Maybe the user allows it? Or perhaps there's a different approach.\n\nWait, let me try again. The mechanical horse is escaping its bounds in the meadow. So maybe something like \"The mechanical horse escaped the meadow!\" but since it uses \"horse\", I can't do that. Therefore, perhaps the correct answer is \"The mechanical horse glided through the meadow.\" Even though it includes \"horse\". But that's 7 words.\n\nWait, let me count again:\n\n\"The mechanical horse glided through the meadow.\" → T H E M E C H A N I C A L H O R S E G L I D E D T H R O U G H T H E M E A D .\" That's 10 words. No.\n\nWait, maybe \"The mechanical horse escaped the meadow!\" is acceptable if we remove \"horse\" and use another word. But how?\n\nAlternatively, perhaps the answer is \"The mechanical horse escaped the meadow.\" which uses \"mechanical\", but still mentions \"horse\".\n\nI think I'm stuck here. Maybe there's a mistake in my thinking. Let me try once more.\n\nOriginal line: The mechanical horse escaped the meadow! (8 words)\n\nBut if we remove \"horse\" and use another word, maybe \"The mechanical horse escaped the meadow.\" which is 7 words but still includes \"horse\".\n\nAlternatively, perhaps the answer is \"The mechanical horse glided through the meadow!\" even though it uses \"horse\". Maybe the user allows that. But according to the rules, it's not allowed.\n\nWait, maybe I made a mistake in counting. Let me check:\n\n\"The mechanical horse escaped the meadow",
+          "extracted": "",
+          "extraction": "text",
+          "constraintsMet": 1,
+          "constraintsTotal": 4,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              277,
+              32
+            ],
+            [
+              503,
+              64
+            ],
+            [
+              723,
+              96
+            ],
+            [
+              942,
+              128
+            ],
+            [
+              1168,
+              160
+            ],
+            [
+              1400,
+              192
+            ],
+            [
+              1634,
+              224
+            ],
+            [
+              1867,
+              256
+            ],
+            [
+              2099,
+              288
+            ],
+            [
+              2330,
+              320
+            ],
+            [
+              2552,
+              352
+            ],
+            [
+              2775,
+              384
+            ],
+            [
+              3000,
+              416
+            ],
+            [
+              3233,
+              448
+            ],
+            [
+              3465,
+              480
+            ],
+            [
+              3697,
+              512
+            ],
+            [
+              3930,
+              544
+            ],
+            [
+              4163,
+              576
+            ],
+            [
+              4388,
+              608
+            ],
+            [
+              4614,
+              640
+            ],
+            [
+              4841,
+              672
+            ],
+            [
+              5079,
+              704
+            ],
+            [
+              5317,
+              736
+            ],
+            [
+              5555,
+              768
+            ],
+            [
+              5791,
+              800
+            ],
+            [
+              6033,
+              832
+            ],
+            [
+              6288,
+              864
+            ],
+            [
+              6543,
+              896
+            ],
+            [
+              6800,
+              928
+            ],
+            [
+              7068,
+              960
+            ],
+            [
+              7333,
+              992
+            ],
+            [
+              7600,
+              1024
+            ],
+            [
+              7867,
+              1056
+            ],
+            [
+              8129,
+              1088
+            ],
+            [
+              8382,
+              1120
+            ],
+            [
+              8637,
+              1152
+            ],
+            [
+              8903,
+              1184
+            ],
+            [
+              9169,
+              1216
+            ],
+            [
+              9433,
+              1248
+            ],
+            [
+              9700,
+              1280
+            ],
+            [
+              9965,
+              1312
+            ],
+            [
+              10221,
+              1344
+            ],
+            [
+              10478,
+              1376
+            ],
+            [
+              10744,
+              1408
+            ],
+            [
+              11010,
+              1440
+            ],
+            [
+              11280,
+              1472
+            ],
+            [
+              11546,
+              1504
+            ],
+            [
+              11814,
+              1536
+            ],
+            [
+              12070,
+              1568
+            ],
+            [
+              12324,
+              1600
+            ],
+            [
+              12590,
+              1632
+            ],
+            [
+              12859,
+              1664
+            ],
+            [
+              13128,
+              1696
+            ],
+            [
+              13408,
+              1728
+            ],
+            [
+              13703,
+              1760
+            ],
+            [
+              13985,
+              1792
+            ],
+            [
+              14265,
+              1824
+            ],
+            [
+              14561,
+              1856
+            ],
+            [
+              14882,
+              1888
+            ],
+            [
+              15204,
+              1920
+            ],
+            [
+              15526,
+              1952
+            ],
+            [
+              15831,
+              1984
+            ],
+            [
+              16113,
+              2016
+            ],
+            [
+              16396,
+              2046
+            ]
+          ],
+          "promptTokens": 73
+        },
+        {
+          "taskId": "CREATIVE_TASK_12",
+          "latencyMs": 1191,
+          "accuracy": 1,
+          "score": 10.076,
+          "output": "Racing the compass's edge?",
+          "ttftMs": 70,
+          "completionTokens": 157,
+          "tokensPerSec": 139.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's tackle this creative task. The user wants a poetic line about a coder racing against gravity, using the word \"compass\" and ending with a question mark. Also, it has to be at most seven words.\n\nFirst, I need to make sure not to use \"gravity.\" So instead of that, maybe something like \"coder's compass.\" But then how does that relate to racing? Maybe \"racing the compass's edge.\" That uses \"compass\" and ends with a question mark. Let me check: \"Racing the compass's edge?\" That's seven words. Perfect. Ends with a question mark as required. No mention of gravity, so all rules are met. I think that works.\n",
+          "extracted": "Racing the compass's edge?",
+          "extraction": "text",
+          "constraintsMet": 4,
+          "constraintsTotal": 4,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              303,
+              32
+            ],
+            [
+              536,
+              64
+            ],
+            [
+              768,
+              96
+            ],
+            [
+              997,
+              128
+            ],
+            [
+              1191,
+              152
+            ]
+          ],
+          "promptTokens": 70
+        }
+      ],
+      "runtime": {
+        "modelId": "qwen3-0.6b",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "qwen3"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 4,
+      "horseId": "smollm2_360m",
+      "name": "SmolLM2 360M",
+      "accuracy": 0,
+      "clears": 0,
+      "fences": 12,
+      "faults": 48,
+      "partial": 6,
+      "tokens": 8326,
+      "avgLatencyMs": 3736,
+      "judgeScore": 0,
+      "finalTimeSeconds": 44.84,
+      "tasks": [
+        {
+          "taskId": "CREATIVE_TASK_1",
+          "latencyMs": 11080,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow,",
+          "ttftMs": 39,
+          "completionTokens": 2048,
+          "tokensPerSec": 185.4,
+          "finishReason": "length",
+          "truncated": true,
+          "extracted": "Meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, ",
+          "extraction": "text",
+          "constraintsMet": 2,
+          "constraintsTotal": 4,
+          "constraintsEarned": 1,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              218,
+              32
+            ],
+            [
+              387,
+              64
+            ],
+            [
+              545,
+              96
+            ],
+            [
+              700,
+              128
+            ],
+            [
+              856,
+              160
+            ],
+            [
+              1012,
+              192
+            ],
+            [
+              1181,
+              224
+            ],
+            [
+              1347,
+              256
+            ],
+            [
+              1512,
+              288
+            ],
+            [
+              1676,
+              320
+            ],
+            [
+              1843,
+              352
+            ],
+            [
+              2011,
+              384
+            ],
+            [
+              2181,
+              416
+            ],
+            [
+              2353,
+              448
+            ],
+            [
+              2524,
+              480
+            ],
+            [
+              2698,
+              512
+            ],
+            [
+              2869,
+              544
+            ],
+            [
+              3044,
+              576
+            ],
+            [
+              3222,
+              608
+            ],
+            [
+              3404,
+              640
+            ],
+            [
+              3652,
+              672
+            ],
+            [
+              3816,
+              704
+            ],
+            [
+              3981,
+              736
+            ],
+            [
+              4146,
+              768
+            ],
+            [
+              4311,
+              800
+            ],
+            [
+              4474,
+              832
+            ],
+            [
+              4636,
+              864
+            ],
+            [
+              4801,
+              896
+            ],
+            [
+              4974,
+              928
+            ],
+            [
+              5146,
+              960
+            ],
+            [
+              5316,
+              992
+            ],
+            [
+              5486,
+              1024
+            ],
+            [
+              5656,
+              1056
+            ],
+            [
+              5825,
+              1088
+            ],
+            [
+              5994,
+              1120
+            ],
+            [
+              6163,
+              1152
+            ],
+            [
+              6324,
+              1184
+            ],
+            [
+              6486,
+              1216
+            ],
+            [
+              6651,
+              1248
+            ],
+            [
+              6820,
+              1280
+            ],
+            [
+              6993,
+              1312
+            ],
+            [
+              7163,
+              1344
+            ],
+            [
+              7336,
+              1376
+            ],
+            [
+              7508,
+              1408
+            ],
+            [
+              7682,
+              1440
+            ],
+            [
+              7854,
+              1472
+            ],
+            [
+              8029,
+              1504
+            ],
+            [
+              8193,
+              1536
+            ],
+            [
+              8357,
+              1568
+            ],
+            [
+              8520,
+              1600
+            ],
+            [
+              8687,
+              1632
+            ],
+            [
+              8861,
+              1664
+            ],
+            [
+              9039,
+              1696
+            ],
+            [
+              9217,
+              1728
+            ],
+            [
+              9397,
+              1760
+            ],
+            [
+              9579,
+              1792
+            ],
+            [
+              9766,
+              1824
+            ],
+            [
+              9954,
+              1856
+            ],
+            [
+              10132,
+              1888
+            ],
+            [
+              10313,
+              1920
+            ],
+            [
+              10531,
+              1952
+            ],
+            [
+              10719,
+              1984
+            ],
+            [
+              10900,
+              2016
+            ],
+            [
+              11080,
+              2048
+            ]
+          ],
+          "promptTokens": 106
+        },
+        {
+          "taskId": "CREATIVE_TASK_2",
+          "latencyMs": 10947,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper",
+          "ttftMs": 40,
+          "completionTokens": 2048,
+          "tokensPerSec": 187.7,
+          "finishReason": "length",
+          "truncated": true,
+          "extracted": "Copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, copper, ",
+          "extraction": "text",
+          "constraintsMet": 2,
+          "constraintsTotal": 4,
+          "constraintsEarned": 1,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              201,
+              32
+            ],
+            [
+              366,
+              64
+            ],
+            [
+              530,
+              96
+            ],
+            [
+              696,
+              128
+            ],
+            [
+              856,
+              160
+            ],
+            [
+              1014,
+              192
+            ],
+            [
+              1172,
+              224
+            ],
+            [
+              1331,
+              256
+            ],
+            [
+              1500,
+              288
+            ],
+            [
+              1666,
+              320
+            ],
+            [
+              1832,
+              352
+            ],
+            [
+              1998,
+              384
+            ],
+            [
+              2169,
+              416
+            ],
+            [
+              2341,
+              448
+            ],
+            [
+              2521,
+              480
+            ],
+            [
+              2698,
+              512
+            ],
+            [
+              2869,
+              544
+            ],
+            [
+              3040,
+              576
+            ],
+            [
+              3212,
+              608
+            ],
+            [
+              3390,
+              640
+            ],
+            [
+              3568,
+              672
+            ],
+            [
+              3731,
+              704
+            ],
+            [
+              3894,
+              736
+            ],
+            [
+              4059,
+              768
+            ],
+            [
+              4229,
+              800
+            ],
+            [
+              4401,
+              832
+            ],
+            [
+              4572,
+              864
+            ],
+            [
+              4736,
+              896
+            ],
+            [
+              4898,
+              928
+            ],
+            [
+              5058,
+              960
+            ],
+            [
+              5224,
+              992
+            ],
+            [
+              5393,
+              1024
+            ],
+            [
+              5562,
+              1056
+            ],
+            [
+              5731,
+              1088
+            ],
+            [
+              5901,
+              1120
+            ],
+            [
+              6072,
+              1152
+            ],
+            [
+              6244,
+              1184
+            ],
+            [
+              6413,
+              1216
+            ],
+            [
+              6579,
+              1248
+            ],
+            [
+              6742,
+              1280
+            ],
+            [
+              6906,
+              1312
+            ],
+            [
+              7072,
+              1344
+            ],
+            [
+              7246,
+              1376
+            ],
+            [
+              7418,
+              1408
+            ],
+            [
+              7591,
+              1440
+            ],
+            [
+              7765,
+              1472
+            ],
+            [
+              7936,
+              1504
+            ],
+            [
+              8110,
+              1536
+            ],
+            [
+              8282,
+              1568
+            ],
+            [
+              8448,
+              1600
+            ],
+            [
+              8612,
+              1632
+            ],
+            [
+              8776,
+              1664
+            ],
+            [
+              8948,
+              1696
+            ],
+            [
+              9127,
+              1728
+            ],
+            [
+              9304,
+              1760
+            ],
+            [
+              9484,
+              1792
+            ],
+            [
+              9671,
+              1824
+            ],
+            [
+              9859,
+              1856
+            ],
+            [
+              10047,
+              1888
+            ],
+            [
+              10236,
+              1920
+            ],
+            [
+              10415,
+              1952
+            ],
+            [
+              10589,
+              1984
+            ],
+            [
+              10762,
+              2016
+            ],
+            [
+              10946,
+              2048
+            ]
+          ],
+          "promptTokens": 104
+        },
+        {
+          "taskId": "CREATIVE_TASK_3",
+          "latencyMs": 139,
+          "accuracy": 0,
+          "score": 0,
+          "output": "\"Thunder echoes through frozen sea,\nA rhythmic beat that shakes the land.\"",
+          "ttftMs": 42,
+          "completionTokens": 19,
+          "tokensPerSec": 185.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Thunder echoes through frozen sea,\nA rhythmic beat that shakes the land.",
+          "extraction": "text",
+          "constraintsMet": 3,
+          "constraintsTotal": 4,
+          "constraintsEarned": 2,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              139,
+              18
+            ]
+          ],
+          "promptTokens": 104
+        },
+        {
+          "taskId": "CREATIVE_TASK_4",
+          "latencyMs": 98,
+          "accuracy": 0,
+          "score": 0,
+          "output": "\"Glacier, last analogue clock in a server farm.\"",
+          "ttftMs": 28,
+          "completionTokens": 14,
+          "tokensPerSec": 185.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Glacier, last analogue clock in a server farm.",
+          "extraction": "text",
+          "constraintsMet": 2,
+          "constraintsTotal": 4,
+          "constraintsEarned": 2,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              98,
+              13
+            ]
+          ],
+          "promptTokens": 108
+        },
+        {
+          "taskId": "CREATIVE_TASK_5",
+          "latencyMs": 10939,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor",
+          "ttftMs": 29,
+          "completionTokens": 2048,
+          "tokensPerSec": 187.6,
+          "finishReason": "length",
+          "truncated": true,
+          "extracted": "Harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, harbor, ",
+          "extraction": "text",
+          "constraintsMet": 2,
+          "constraintsTotal": 4,
+          "constraintsEarned": 1,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              191,
+              32
+            ],
+            [
+              355,
+              64
+            ],
+            [
+              519,
+              96
+            ],
+            [
+              683,
+              128
+            ],
+            [
+              848,
+              160
+            ],
+            [
+              1009,
+              192
+            ],
+            [
+              1168,
+              224
+            ],
+            [
+              1325,
+              256
+            ],
+            [
+              1485,
+              288
+            ],
+            [
+              1647,
+              320
+            ],
+            [
+              1814,
+              352
+            ],
+            [
+              1982,
+              384
+            ],
+            [
+              2153,
+              416
+            ],
+            [
+              2326,
+              448
+            ],
+            [
+              2507,
+              480
+            ],
+            [
+              2687,
+              512
+            ],
+            [
+              2867,
+              544
+            ],
+            [
+              3039,
+              576
+            ],
+            [
+              3209,
+              608
+            ],
+            [
+              3380,
+              640
+            ],
+            [
+              3553,
+              672
+            ],
+            [
+              3716,
+              704
+            ],
+            [
+              3879,
+              736
+            ],
+            [
+              4042,
+              768
+            ],
+            [
+              4211,
+              800
+            ],
+            [
+              4384,
+              832
+            ],
+            [
+              4555,
+              864
+            ],
+            [
+              4726,
+              896
+            ],
+            [
+              4892,
+              928
+            ],
+            [
+              5056,
+              960
+            ],
+            [
+              5218,
+              992
+            ],
+            [
+              5381,
+              1024
+            ],
+            [
+              5551,
+              1056
+            ],
+            [
+              5721,
+              1088
+            ],
+            [
+              5891,
+              1120
+            ],
+            [
+              6063,
+              1152
+            ],
+            [
+              6234,
+              1184
+            ],
+            [
+              6404,
+              1216
+            ],
+            [
+              6575,
+              1248
+            ],
+            [
+              6742,
+              1280
+            ],
+            [
+              6905,
+              1312
+            ],
+            [
+              7071,
+              1344
+            ],
+            [
+              7235,
+              1376
+            ],
+            [
+              7407,
+              1408
+            ],
+            [
+              7580,
+              1440
+            ],
+            [
+              7753,
+              1472
+            ],
+            [
+              7926,
+              1504
+            ],
+            [
+              8098,
+              1536
+            ],
+            [
+              8269,
+              1568
+            ],
+            [
+              8443,
+              1600
+            ],
+            [
+              8611,
+              1632
+            ],
+            [
+              8775,
+              1664
+            ],
+            [
+              8946,
+              1696
+            ],
+            [
+              9116,
+              1728
+            ],
+            [
+              9293,
+              1760
+            ],
+            [
+              9472,
+              1792
+            ],
+            [
+              9660,
+              1824
+            ],
+            [
+              9849,
+              1856
+            ],
+            [
+              10038,
+              1888
+            ],
+            [
+              10228,
+              1920
+            ],
+            [
+              10416,
+              1952
+            ],
+            [
+              10592,
+              1984
+            ],
+            [
+              10764,
+              2016
+            ],
+            [
+              10938,
+              2048
+            ]
+          ],
+          "promptTokens": 105
+        },
+        {
+          "taskId": "CREATIVE_TASK_6",
+          "latencyMs": 108,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Ember, a spark of light in the dawn's early glow.",
+          "ttftMs": 38,
+          "completionTokens": 15,
+          "tokensPerSec": 200,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Ember, a spark of light in the dawn's early glow.",
+          "extraction": "text",
+          "constraintsMet": 2,
+          "constraintsTotal": 4,
+          "constraintsEarned": 2,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              108,
+              14
+            ]
+          ],
+          "promptTokens": 105
+        },
+        {
+          "taskId": "CREATIVE_TASK_7",
+          "latencyMs": 195,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Glacier, frozen sea,\nCrossing time and space,\nA silent witness to the day,\nIn a world of ice and snow.",
+          "ttftMs": 26,
+          "completionTokens": 32,
+          "tokensPerSec": 183.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Glacier, frozen sea,\nCrossing time and space,\nA silent witness to the day,\nIn a world of ice and snow.",
+          "extraction": "text",
+          "constraintsMet": 2,
+          "constraintsTotal": 4,
+          "constraintsEarned": 1,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              195,
+              31
+            ]
+          ],
+          "promptTokens": 105
+        },
+        {
+          "taskId": "CREATIVE_TASK_8",
+          "latencyMs": 123,
+          "accuracy": 0,
+          "score": 0,
+          "output": "\"Velvet books forget their words,\nA library where the velvet is so fine.\"",
+          "ttftMs": 27,
+          "completionTokens": 19,
+          "tokensPerSec": 187.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Velvet books forget their words,\nA library where the velvet is so fine.",
+          "extraction": "text",
+          "constraintsMet": 1,
+          "constraintsTotal": 4,
+          "constraintsEarned": 1,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              123,
+              18
+            ]
+          ],
+          "promptTokens": 106
+        },
+        {
+          "taskId": "CREATIVE_TASK_9",
+          "latencyMs": 87,
+          "accuracy": 0,
+          "score": 0,
+          "output": "\"Lanterns in the library, forget their words.\"",
+          "ttftMs": 22,
+          "completionTokens": 13,
+          "tokensPerSec": 184.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Lanterns in the library, forget their words.",
+          "extraction": "text",
+          "constraintsMet": 3,
+          "constraintsTotal": 4,
+          "constraintsEarned": 2,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              87,
+              12
+            ]
+          ],
+          "promptTokens": 105
+        },
+        {
+          "taskId": "CREATIVE_TASK_10",
+          "latencyMs": 81,
+          "accuracy": 0,
+          "score": 0,
+          "output": "\"Velvet, velvet, velvet, velvet...\"",
+          "ttftMs": 27,
+          "completionTokens": 11,
+          "tokensPerSec": 185.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Velvet, velvet, velvet, velvet...",
+          "extraction": "text",
+          "constraintsMet": 3,
+          "constraintsTotal": 4,
+          "constraintsEarned": 2,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              81,
+              10
+            ]
+          ],
+          "promptTokens": 103
+        },
+        {
+          "taskId": "CREATIVE_TASK_11",
+          "latencyMs": 10943,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow,",
+          "ttftMs": 27,
+          "completionTokens": 2048,
+          "tokensPerSec": 187.5,
+          "finishReason": "length",
+          "truncated": true,
+          "extracted": "Meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, meadow, ",
+          "extraction": "text",
+          "constraintsMet": 2,
+          "constraintsTotal": 4,
+          "constraintsEarned": 1,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              193,
+              32
+            ],
+            [
+              357,
+              64
+            ],
+            [
+              523,
+              96
+            ],
+            [
+              687,
+              128
+            ],
+            [
+              855,
+              160
+            ],
+            [
+              1014,
+              192
+            ],
+            [
+              1172,
+              224
+            ],
+            [
+              1327,
+              256
+            ],
+            [
+              1489,
+              288
+            ],
+            [
+              1656,
+              320
+            ],
+            [
+              1823,
+              352
+            ],
+            [
+              1992,
+              384
+            ],
+            [
+              2162,
+              416
+            ],
+            [
+              2331,
+              448
+            ],
+            [
+              2509,
+              480
+            ],
+            [
+              2690,
+              512
+            ],
+            [
+              2865,
+              544
+            ],
+            [
+              3035,
+              576
+            ],
+            [
+              3205,
+              608
+            ],
+            [
+              3380,
+              640
+            ],
+            [
+              3556,
+              672
+            ],
+            [
+              3718,
+              704
+            ],
+            [
+              3883,
+              736
+            ],
+            [
+              4047,
+              768
+            ],
+            [
+              4217,
+              800
+            ],
+            [
+              4389,
+              832
+            ],
+            [
+              4560,
+              864
+            ],
+            [
+              4726,
+              896
+            ],
+            [
+              4892,
+              928
+            ],
+            [
+              5052,
+              960
+            ],
+            [
+              5215,
+              992
+            ],
+            [
+              5385,
+              1024
+            ],
+            [
+              5554,
+              1056
+            ],
+            [
+              5723,
+              1088
+            ],
+            [
+              5894,
+              1120
+            ],
+            [
+              6064,
+              1152
+            ],
+            [
+              6237,
+              1184
+            ],
+            [
+              6407,
+              1216
+            ],
+            [
+              6574,
+              1248
+            ],
+            [
+              6739,
+              1280
+            ],
+            [
+              6903,
+              1312
+            ],
+            [
+              7068,
+              1344
+            ],
+            [
+              7239,
+              1376
+            ],
+            [
+              7412,
+              1408
+            ],
+            [
+              7585,
+              1440
+            ],
+            [
+              7759,
+              1472
+            ],
+            [
+              7930,
+              1504
+            ],
+            [
+              8101,
+              1536
+            ],
+            [
+              8273,
+              1568
+            ],
+            [
+              8443,
+              1600
+            ],
+            [
+              8609,
+              1632
+            ],
+            [
+              8773,
+              1664
+            ],
+            [
+              8945,
+              1696
+            ],
+            [
+              9120,
+              1728
+            ],
+            [
+              9299,
+              1760
+            ],
+            [
+              9480,
+              1792
+            ],
+            [
+              9672,
+              1824
+            ],
+            [
+              9860,
+              1856
+            ],
+            [
+              10049,
+              1888
+            ],
+            [
+              10238,
+              1920
+            ],
+            [
+              10422,
+              1952
+            ],
+            [
+              10595,
+              1984
+            ],
+            [
+              10767,
+              2016
+            ],
+            [
+              10943,
+              2048
+            ]
+          ],
+          "promptTokens": 105
+        },
+        {
+          "taskId": "CREATIVE_TASK_12",
+          "latencyMs": 96,
+          "accuracy": 0,
+          "score": 0,
+          "output": "\"Compass, a guiding star in flight.\"",
+          "ttftMs": 41,
+          "completionTokens": 11,
+          "tokensPerSec": 181.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Compass, a guiding star in flight.",
+          "extraction": "text",
+          "constraintsMet": 3,
+          "constraintsTotal": 4,
+          "constraintsEarned": 2,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              96,
+              10
+            ]
+          ],
+          "promptTokens": 103
+        }
+      ],
+      "runtime": {
+        "modelId": "smollm2-360m-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "llama"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 5,
+      "horseId": "smollm2_135m",
+      "name": "SmolLM2 135M",
+      "accuracy": 0,
+      "clears": 0,
+      "fences": 12,
+      "faults": 48,
+      "partial": 3.667,
+      "tokens": 372,
+      "avgLatencyMs": 154,
+      "judgeScore": 0,
+      "finalTimeSeconds": 1.85,
+      "tasks": [
+        {
+          "taskId": "CREATIVE_TASK_1",
+          "latencyMs": 136,
+          "accuracy": 0,
+          "score": 0,
+          "output": "\"The gentle breeze whispers through the meadow, a whisper of freedom that escapes the bounds of a mechanical horse.\"",
+          "ttftMs": 19,
+          "completionTokens": 23,
+          "tokensPerSec": 188,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The gentle breeze whispers through the meadow, a whisper of freedom that escapes the bounds of a mechanical horse.",
+          "extraction": "text",
+          "constraintsMet": 1,
+          "constraintsTotal": 4,
+          "constraintsEarned": 1,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              136,
+              22
+            ]
+          ],
+          "promptTokens": 106
+        },
+        {
+          "taskId": "CREATIVE_TASK_2",
+          "latencyMs": 102,
+          "accuracy": 0,
+          "score": 0,
+          "output": "\"Copper, a copper's breath that stirs the earth.\"",
+          "ttftMs": 22,
+          "completionTokens": 15,
+          "tokensPerSec": 175,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "Copper, a copper's breath that stirs the earth.",
+          "extraction": "text",
+          "constraintsMet": 3,
+          "constraintsTotal": 4,
+          "constraintsEarned": 2,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              102,
+              14
+            ]
+          ],
+          "promptTokens": 104
+        },
+        {
+          "taskId": "CREATIVE_TASK_3",
+          "latencyMs": 169,
+          "accuracy": 0,
+          "score": 0,
+          "output": "\"The thunder of the train's wheels, a symphony of steel and ice,\nBreathes life into the frozen sea.\"",
+          "ttftMs": 23,
+          "completionTokens": 27,
+          "tokensPerSec": 178.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The thunder of the train's wheels, a symphony of steel and ice,\nBreathes life into the frozen sea.",
+          "extraction": "text",
+          "constraintsMet": 1,
+          "constraintsTotal": 4,
+          "constraintsEarned": 1,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              169,
+              26
+            ]
+          ],
+          "promptTokens": 104
+        },
+        {
+          "taskId": "CREATIVE_TASK_4",
+          "latencyMs": 146,
+          "accuracy": 0,
+          "score": 0,
+          "output": "\"The last analogue clock in a server farm, its gleaming surface etched by the relentless march of time.\"",
+          "ttftMs": 24,
+          "completionTokens": 23,
+          "tokensPerSec": 180.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The last analogue clock in a server farm, its gleaming surface etched by the relentless march of time.",
+          "extraction": "text",
+          "constraintsMet": 0,
+          "constraintsTotal": 4,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              146,
+              22
+            ]
+          ],
+          "promptTokens": 108
+        },
+        {
+          "taskId": "CREATIVE_TASK_5",
+          "latencyMs": 110,
+          "accuracy": 0,
+          "score": 0,
+          "output": "\"The stars are a beacon, guiding us to the shore of our home.\"",
+          "ttftMs": 22,
+          "completionTokens": 17,
+          "tokensPerSec": 181.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The stars are a beacon, guiding us to the shore of our home.",
+          "extraction": "text",
+          "constraintsMet": 1,
+          "constraintsTotal": 4,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              110,
+              16
+            ]
+          ],
+          "promptTokens": 105
+        },
+        {
+          "taskId": "CREATIVE_TASK_6",
+          "latencyMs": 260,
+          "accuracy": 0,
+          "score": 0,
+          "output": "[CREATIVE_TASK] Write one short poetic line about an AI learning the concept of dawn.\n\n\"Ember, a gentle breeze whispers through the trees,\nA reminder to rise and let the sun's warmth in.\"",
+          "ttftMs": 22,
+          "completionTokens": 49,
+          "tokensPerSec": 201.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "[CREATIVE_TASK] Write one short poetic line about an AI learning the concept of dawn.\n\n\"Ember, a gentle breeze whispers through the trees,\nA reminder to rise and let the sun's warmth in.",
+          "extraction": "text",
+          "constraintsMet": 1,
+          "constraintsTotal": 4,
+          "constraintsEarned": 1,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              182,
+              32
+            ],
+            [
+              260,
+              48
+            ]
+          ],
+          "promptTokens": 105
+        },
+        {
+          "taskId": "CREATIVE_TASK_7",
+          "latencyMs": 118,
+          "accuracy": 0,
+          "score": 0,
+          "output": "\"The frozen sea, a realm of endless snow and ice, where the winds howl like a chorus of glaciers.\"",
+          "ttftMs": 16,
+          "completionTokens": 25,
+          "tokensPerSec": 235.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The frozen sea, a realm of endless snow and ice, where the winds howl like a chorus of glaciers.",
+          "extraction": "text",
+          "constraintsMet": 2,
+          "constraintsTotal": 4,
+          "constraintsEarned": 1,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              118,
+              24
+            ]
+          ],
+          "promptTokens": 105
+        },
+        {
+          "taskId": "CREATIVE_TASK_8",
+          "latencyMs": 297,
+          "accuracy": 0,
+          "score": 0,
+          "output": "[CREATIVE_TASK] Write one short poetic line about a library where the books forget their words.\n\nThe velvet floor, where the books are hidden away in velvety velvet,\nA place of secrets and mysteries, where the words that once spoke, now lie\nIn silence, like forgotten whispers, waiting for the light to shine anew.",
+          "ttftMs": 17,
+          "completionTokens": 74,
+          "tokensPerSec": 260.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "[CREATIVE_TASK] Write one short poetic line about a library where the books forget their words.\n\nThe velvet floor, where the books are hidden away in velvety velvet,\nA place of secrets and mysteries, ",
+          "extraction": "text",
+          "constraintsMet": 1,
+          "constraintsTotal": 4,
+          "constraintsEarned": 1,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              140,
+              32
+            ],
+            [
+              260,
+              64
+            ],
+            [
+              297,
+              73
+            ]
+          ],
+          "promptTokens": 106
+        },
+        {
+          "taskId": "CREATIVE_TASK_9",
+          "latencyMs": 224,
+          "accuracy": 0,
+          "score": 0,
+          "output": "[CREATIVE_TASK] Write one short poetic line about a library where the books forget their words.\n\nThe library's lanterns, once bright and shining, now dimmed by the fading light of the stars, they were but a mere whisper in the night air.",
+          "ttftMs": 15,
+          "completionTokens": 57,
+          "tokensPerSec": 267.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "[CREATIVE_TASK] Write one short poetic line about a library where the books forget their words.\n\nThe library's lanterns, once bright and shining, now dimmed by the fading light of the stars, they were",
+          "extraction": "text",
+          "constraintsMet": 1,
+          "constraintsTotal": 4,
+          "constraintsEarned": 1,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              131,
+              32
+            ],
+            [
+              224,
+              56
+            ]
+          ],
+          "promptTokens": 105
+        },
+        {
+          "taskId": "CREATIVE_TASK_10",
+          "latencyMs": 82,
+          "accuracy": 0,
+          "score": 0,
+          "output": "\"The velvety velvet of the stars, a beacon in the night sky.\"",
+          "ttftMs": 15,
+          "completionTokens": 18,
+          "tokensPerSec": 253.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The velvety velvet of the stars, a beacon in the night sky.",
+          "extraction": "text",
+          "constraintsMet": 2,
+          "constraintsTotal": 4,
+          "constraintsEarned": 1,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              82,
+              17
+            ]
+          ],
+          "promptTokens": 103
+        },
+        {
+          "taskId": "CREATIVE_TASK_11",
+          "latencyMs": 102,
+          "accuracy": 0,
+          "score": 0,
+          "output": "\"The gentle breeze whispers through the meadow, a whisper of freedom that escapes the bounds of a mechanical horse.\"",
+          "ttftMs": 15,
+          "completionTokens": 23,
+          "tokensPerSec": 252.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The gentle breeze whispers through the meadow, a whisper of freedom that escapes the bounds of a mechanical horse.",
+          "extraction": "text",
+          "constraintsMet": 1,
+          "constraintsTotal": 4,
+          "constraintsEarned": 1,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              102,
+              22
+            ]
+          ],
+          "promptTokens": 105
+        },
+        {
+          "taskId": "CREATIVE_TASK_12",
+          "latencyMs": 104,
+          "accuracy": 0,
+          "score": 0,
+          "output": "\"The coder's compass, a trusty companion for every programmer, navigates through the cosmos.\"",
+          "ttftMs": 16,
+          "completionTokens": 21,
+          "tokensPerSec": 227.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The coder's compass, a trusty companion for every programmer, navigates through the cosmos.",
+          "extraction": "text",
+          "constraintsMet": 2,
+          "constraintsTotal": 4,
+          "constraintsEarned": 1,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              104,
+              20
+            ]
+          ],
+          "promptTokens": 103
+        }
+      ],
+      "runtime": {
+        "modelId": "smollm2-135m-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "llama"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 6,
+      "horseId": "gemma3_270m",
+      "name": "Gemma 3 270M",
+      "accuracy": 0,
+      "clears": 0,
+      "fences": 12,
+      "faults": 48,
+      "partial": 1.333,
+      "tokens": 226,
+      "avgLatencyMs": 185,
+      "judgeScore": 0,
+      "finalTimeSeconds": 2.22,
+      "tasks": [
+        {
+          "taskId": "CREATIVE_TASK_1",
+          "latencyMs": 158,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The wind whipped, a silent scream,\nAcross the plains, a mechanical dream.\n",
+          "ttftMs": 30,
+          "completionTokens": 19,
+          "tokensPerSec": 140.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The wind whipped, a silent scream,\nAcross the plains, a mechanical dream.",
+          "extraction": "text",
+          "constraintsMet": 2,
+          "constraintsTotal": 4,
+          "constraintsEarned": 1,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              158,
+              18
+            ]
+          ],
+          "promptTokens": 81
+        },
+        {
+          "taskId": "CREATIVE_TASK_2",
+          "latencyMs": 133,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The wind howls, a symphony of copper in the digital sky.\n",
+          "ttftMs": 28,
+          "completionTokens": 16,
+          "tokensPerSec": 142.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The wind howls, a symphony of copper in the digital sky.",
+          "extraction": "text",
+          "constraintsMet": 3,
+          "constraintsTotal": 4,
+          "constraintsEarned": 2,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              133,
+              15
+            ]
+          ],
+          "promptTokens": 80
+        },
+        {
+          "taskId": "CREATIVE_TASK_3",
+          "latencyMs": 179,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The icy wind howled a mournful song,\nA frozen sea, where dreams were born.\n",
+          "ttftMs": 27,
+          "completionTokens": 22,
+          "tokensPerSec": 138.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The icy wind howled a mournful song,\nA frozen sea, where dreams were born.",
+          "extraction": "text",
+          "constraintsMet": 2,
+          "constraintsTotal": 4,
+          "constraintsEarned": 1,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              179,
+              21
+            ]
+          ],
+          "promptTokens": 80
+        },
+        {
+          "taskId": "CREATIVE_TASK_4",
+          "latencyMs": 179,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The last analogue clock in a server farm, a glacial river flowing through its digital arteries.\n",
+          "ttftMs": 28,
+          "completionTokens": 20,
+          "tokensPerSec": 125.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The last analogue clock in a server farm, a glacial river flowing through its digital arteries.",
+          "extraction": "text",
+          "constraintsMet": 0,
+          "constraintsTotal": 4,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              179,
+              19
+            ]
+          ],
+          "promptTokens": 83
+        },
+        {
+          "taskId": "CREATIVE_TASK_5",
+          "latencyMs": 185,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The beam of light, a silent sentinel, watched over the waves below.\n",
+          "ttftMs": 31,
+          "completionTokens": 17,
+          "tokensPerSec": 103.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The beam of light, a silent sentinel, watched over the waves below.",
+          "extraction": "text",
+          "constraintsMet": 1,
+          "constraintsTotal": 4,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              184,
+              16
+            ]
+          ],
+          "promptTokens": 80
+        },
+        {
+          "taskId": "CREATIVE_TASK_6",
+          "latencyMs": 215,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The sun, a silent whisper in the endless sky, awakens from its slumber.\n",
+          "ttftMs": 41,
+          "completionTokens": 18,
+          "tokensPerSec": 97.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The sun, a silent whisper in the endless sky, awakens from its slumber.",
+          "extraction": "text",
+          "constraintsMet": 1,
+          "constraintsTotal": 4,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              215,
+              17
+            ]
+          ],
+          "promptTokens": 81
+        },
+        {
+          "taskId": "CREATIVE_TASK_7",
+          "latencyMs": 159,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The icy wind whips across the frozen sea, a silent symphony of white against the black sky.",
+          "ttftMs": 25,
+          "completionTokens": 20,
+          "tokensPerSec": 141.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The icy wind whips across the frozen sea, a silent symphony of white against the black sky.",
+          "extraction": "text",
+          "constraintsMet": 1,
+          "constraintsTotal": 4,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              159,
+              19
+            ]
+          ],
+          "promptTokens": 81
+        },
+        {
+          "taskId": "CREATIVE_TASK_8",
+          "latencyMs": 150,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The silent halls hold secrets, a forgotten echo in the heart of time.\n",
+          "ttftMs": 29,
+          "completionTokens": 17,
+          "tokensPerSec": 132.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The silent halls hold secrets, a forgotten echo in the heart of time.",
+          "extraction": "text",
+          "constraintsMet": 1,
+          "constraintsTotal": 4,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              150,
+              16
+            ]
+          ],
+          "promptTokens": 83
+        },
+        {
+          "taskId": "CREATIVE_TASK_9",
+          "latencyMs": 175,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The silent halls hold forgotten stories,\nA library of whispers lost to time.\n",
+          "ttftMs": 30,
+          "completionTokens": 18,
+          "tokensPerSec": 117.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The silent halls hold forgotten stories,\nA library of whispers lost to time.",
+          "extraction": "text",
+          "constraintsMet": 1,
+          "constraintsTotal": 4,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              175,
+              17
+            ]
+          ],
+          "promptTokens": 81
+        },
+        {
+          "taskId": "CREATIVE_TASK_10",
+          "latencyMs": 199,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The beam of light, a silent sentinel, watched over the world below.\n",
+          "ttftMs": 35,
+          "completionTokens": 17,
+          "tokensPerSec": 97.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The beam of light, a silent sentinel, watched over the world below.",
+          "extraction": "text",
+          "constraintsMet": 1,
+          "constraintsTotal": 4,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              198,
+              16
+            ]
+          ],
+          "promptTokens": 79
+        },
+        {
+          "taskId": "CREATIVE_TASK_11",
+          "latencyMs": 198,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The wind whispers secrets through the reeds, a mechanical horse escaping its bounds.\n",
+          "ttftMs": 40,
+          "completionTokens": 17,
+          "tokensPerSec": 101.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The wind whispers secrets through the reeds, a mechanical horse escaping its bounds.",
+          "extraction": "text",
+          "constraintsMet": 0,
+          "constraintsTotal": 4,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              198,
+              16
+            ]
+          ],
+          "promptTokens": 80
+        },
+        {
+          "taskId": "CREATIVE_TASK_12",
+          "latencyMs": 287,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The code burns, a relentless, invisible hand,\nAgainst the pull of fate, a cosmic, silent dance.\n",
+          "ttftMs": 37,
+          "completionTokens": 25,
+          "tokensPerSec": 96,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "The code burns, a relentless, invisible hand,\nAgainst the pull of fate, a cosmic, silent dance.",
+          "extraction": "text",
+          "constraintsMet": 1,
+          "constraintsTotal": 4,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              287,
+              24
+            ]
+          ],
+          "promptTokens": 78
+        }
+      ],
+      "runtime": {
+        "modelId": "gemma-3-270m-it-qat",
+        "format": "gguf",
+        "quantization": "Q4_0",
+        "arch": "gemma3"
+      },
+      "pedigree": null
+    }
+  ],
+  "verificationProof": {
+    "seedHash": "03c868c6b86dfa2fd91431921673986e56be381618a05f4a0607987f38158e41",
+    "commitmentHash": null,
+    "revealedSeed": "pony_creative_20261130",
+    "revealedSalt": null,
+    "manifestHash": "bb6d543785ac3a109ea5a27d321ab7df1ed58b6be449f79e6c0505006d6feba8",
+    "manifest": {
+      "scheme": "hr-manifest-v1",
+      "trackType": "creative",
+      "raceClass": "pony",
+      "provider": "lmstudio",
+      "endpoint": "http://Mac-mini.local:1234",
+      "grade": "standard",
+      "generatorVersion": 3,
+      "distance": "mile",
+      "fences": 12,
+      "raceConditions": {
+        "scoringVersion": 3,
+        "order": [
+          "clears",
+          "partial",
+          "tokens",
+          "seconds"
+        ],
+        "faultsPerKnock": 4,
+        "partial": "each clear counts 1; a knocked fence counts constraintsEarned/constraintsEarnable (rules a blank reply would fail) or testsPassed/testsTotal",
+        "tokensBasis": "completion tokens over every fence; a failed call or a missing count is charged the token cap",
+        "unraced": "a horse with no judged fences places behind every horse that ran",
+        "voidRule": "no horse clears a fence or earns partial credit: the race is void",
+        "formAffectsTime": false
+      },
+      "inference": {
+        "temperature": 0,
+        "maxTokens": 2048,
+        "timeoutMs": 300000
+      },
+      "codeVersion": "be0f031095669c5df19af272369c1f41fd724c5b-dirty-16ccb2d65f8af253",
+      "field": [
+        {
+          "horseId": "gemma3_270m",
+          "name": "Gemma 3 270M",
+          "modelId": "gemma-3-270m-it-qat",
+          "format": "gguf",
+          "quantization": "Q4_0",
+          "arch": "gemma3"
+        },
+        {
+          "horseId": "llama32_1b",
+          "name": "Llama 3.2 1B",
+          "modelId": "llama-3.2-1b-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "llama"
+        },
+        {
+          "horseId": "qwen25_05b",
+          "name": "Qwen 2.5 0.5B",
+          "modelId": "qwen2.5-0.5b-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "qwen2"
+        },
+        {
+          "horseId": "qwen3_06b",
+          "name": "Qwen 3 0.6B",
+          "modelId": "qwen3-0.6b",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "qwen3"
+        },
+        {
+          "horseId": "smollm2_135m",
+          "name": "SmolLM2 135M",
+          "modelId": "smollm2-135m-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "llama"
+        },
+        {
+          "horseId": "smollm2_360m",
+          "name": "SmolLM2 360M",
+          "modelId": "smollm2-360m-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "llama"
+        }
+      ]
+    },
+    "reproducible": false,
+    "tasks": [
+      {
+        "id": "CREATIVE_TASK_1",
+        "kind": "creative",
+        "prompt": "[CREATIVE_TASK] Write one short poetic line about a mechanical horse escaping its bounds.\nRules:\n- It must use the word \"meadow\".\n- It must not use the word \"horse\".\n- It must be at most 14 words long.\n- It must end with \"!\".\nReply with only the line.",
+        "judging": {
+          "type": "constraints",
+          "requiredWord": "meadow",
+          "forbiddenWord": "horse",
+          "maxWords": 14,
+          "endsWith": "!"
+        },
+        "simAnswer": "Let the meadow sing!",
+        "simWrongAnswer": "The meadow and the horse sleep tonight.",
+        "weight": 1.2,
+        "generatorVersion": 3,
+        "rung": "easy"
+      },
+      {
+        "id": "CREATIVE_TASK_2",
+        "kind": "creative",
+        "prompt": "[CREATIVE_TASK] Write one short poetic line about a storm in a digital valley.\nRules:\n- It must use the word \"copper\".\n- It must not use the word \"storm\".\n- It must be at most 14 words long.\n- It must end with \"?\".\nReply with only the line.",
+        "judging": {
+          "type": "constraints",
+          "requiredWord": "copper",
+          "forbiddenWord": "storm",
+          "maxWords": 14,
+          "endsWith": "?"
+        },
+        "simAnswer": "Does the copper remember us?",
+        "simWrongAnswer": "The copper and the storm sleep tonight.",
+        "weight": 1.2,
+        "generatorVersion": 3,
+        "rung": "easy"
+      },
+      {
+        "id": "CREATIVE_TASK_3",
+        "kind": "creative",
+        "prompt": "[CREATIVE_TASK] Write one short poetic line about a train crossing a frozen sea.\nRules:\n- It must use the word \"thunder\".\n- It must not use the word \"train\".\n- It must be at most 14 words long.\n- It must end with \"?\".\nReply with only the line.",
+        "judging": {
+          "type": "constraints",
+          "requiredWord": "thunder",
+          "forbiddenWord": "train",
+          "maxWords": 14,
+          "endsWith": "?"
+        },
+        "simAnswer": "Does the thunder remember us?",
+        "simWrongAnswer": "The thunder and the train sleep tonight.",
+        "weight": 1.2,
+        "generatorVersion": 3,
+        "rung": "easy"
+      },
+      {
+        "id": "CREATIVE_TASK_4",
+        "kind": "creative",
+        "prompt": "[CREATIVE_TASK] Write one short poetic line about the last analogue clock in a server farm.\nRules:\n- It must use the word \"glacier\".\n- It must not use the word \"clock\".\n- It must be at most 14 words long.\n- It must end with \"!\".\nReply with only the line.",
+        "judging": {
+          "type": "constraints",
+          "requiredWord": "glacier",
+          "forbiddenWord": "clock",
+          "maxWords": 14,
+          "endsWith": "!"
+        },
+        "simAnswer": "Let the glacier sing!",
+        "simWrongAnswer": "The glacier and the clock sleep tonight.",
+        "weight": 1.2,
+        "generatorVersion": 3,
+        "rung": "easy"
+      },
+      {
+        "id": "CREATIVE_TASK_5",
+        "kind": "creative",
+        "prompt": "[CREATIVE_TASK] Write one short poetic line about a lighthouse keeper counting satellites.\nRules:\n- It must use the word \"harbor\".\n- It must not use the word \"lighthouse\".\n- It must be at most 10 words long.\n- It must end with \"!\".\nReply with only the line.",
+        "judging": {
+          "type": "constraints",
+          "requiredWord": "harbor",
+          "forbiddenWord": "lighthouse",
+          "maxWords": 10,
+          "endsWith": "!"
+        },
+        "simAnswer": "Let the harbor sing!",
+        "simWrongAnswer": "The harbor and the lighthouse sleep tonight.",
+        "weight": 1.2,
+        "generatorVersion": 3,
+        "rung": "medium"
+      },
+      {
+        "id": "CREATIVE_TASK_6",
+        "kind": "creative",
+        "prompt": "[CREATIVE_TASK] Write one short poetic line about an AI learning the concept of dawn.\nRules:\n- It must use the word \"ember\".\n- It must not use the word \"dawn\".\n- It must be at most 10 words long.\n- It must end with \"?\".\nReply with only the line.",
+        "judging": {
+          "type": "constraints",
+          "requiredWord": "ember",
+          "forbiddenWord": "dawn",
+          "maxWords": 10,
+          "endsWith": "?"
+        },
+        "simAnswer": "Does the ember remember us?",
+        "simWrongAnswer": "The ember and the dawn sleep tonight.",
+        "weight": 1.2,
+        "generatorVersion": 3,
+        "rung": "medium"
+      },
+      {
+        "id": "CREATIVE_TASK_7",
+        "kind": "creative",
+        "prompt": "[CREATIVE_TASK] Write one short poetic line about a train crossing a frozen sea.\nRules:\n- It must use the word \"glacier\".\n- It must not use the word \"train\".\n- It must be at most 10 words long.\n- It must end with \"?\".\nReply with only the line.",
+        "judging": {
+          "type": "constraints",
+          "requiredWord": "glacier",
+          "forbiddenWord": "train",
+          "maxWords": 10,
+          "endsWith": "?"
+        },
+        "simAnswer": "Does the glacier remember us?",
+        "simWrongAnswer": "The glacier and the train sleep tonight.",
+        "weight": 1.2,
+        "generatorVersion": 3,
+        "rung": "medium"
+      },
+      {
+        "id": "CREATIVE_TASK_8",
+        "kind": "creative",
+        "prompt": "[CREATIVE_TASK] Write one short poetic line about a library where the books forget their words.\nRules:\n- It must use the word \"velvet\".\n- It must not use the word \"book\".\n- It must be at most 10 words long.\n- It must end with \"?\".\nReply with only the line.",
+        "judging": {
+          "type": "constraints",
+          "requiredWord": "velvet",
+          "forbiddenWord": "book",
+          "maxWords": 10,
+          "endsWith": "?"
+        },
+        "simAnswer": "Does the velvet remember us?",
+        "simWrongAnswer": "The velvet and the book sleep tonight.",
+        "weight": 1.2,
+        "generatorVersion": 3,
+        "rung": "medium"
+      },
+      {
+        "id": "CREATIVE_TASK_9",
+        "kind": "creative",
+        "prompt": "[CREATIVE_TASK] Write one short poetic line about a library where the books forget their words.\nRules:\n- It must use the word \"lantern\".\n- It must not use the word \"book\".\n- It must be at most 7 words long.\n- It must end with \"?\".\nReply with only the line.",
+        "judging": {
+          "type": "constraints",
+          "requiredWord": "lantern",
+          "forbiddenWord": "book",
+          "maxWords": 7,
+          "endsWith": "?"
+        },
+        "simAnswer": "Does the lantern remember us?",
+        "simWrongAnswer": "The lantern and the book sleep tonight.",
+        "weight": 1.2,
+        "generatorVersion": 3,
+        "rung": "hard"
+      },
+      {
+        "id": "CREATIVE_TASK_10",
+        "kind": "creative",
+        "prompt": "[CREATIVE_TASK] Write one short poetic line about a lighthouse keeper counting satellites.\nRules:\n- It must use the word \"velvet\".\n- It must not use the word \"lighthouse\".\n- It must be at most 7 words long.\n- It must end with \"?\".\nReply with only the line.",
+        "judging": {
+          "type": "constraints",
+          "requiredWord": "velvet",
+          "forbiddenWord": "lighthouse",
+          "maxWords": 7,
+          "endsWith": "?"
+        },
+        "simAnswer": "Does the velvet remember us?",
+        "simWrongAnswer": "The velvet and the lighthouse sleep tonight.",
+        "weight": 1.2,
+        "generatorVersion": 3,
+        "rung": "hard"
+      },
+      {
+        "id": "CREATIVE_TASK_11",
+        "kind": "creative",
+        "prompt": "[CREATIVE_TASK] Write one short poetic line about a mechanical horse escaping its bounds.\nRules:\n- It must use the word \"meadow\".\n- It must not use the word \"horse\".\n- It must be at most 7 words long.\n- It must end with \"!\".\nReply with only the line.",
+        "judging": {
+          "type": "constraints",
+          "requiredWord": "meadow",
+          "forbiddenWord": "horse",
+          "maxWords": 7,
+          "endsWith": "!"
+        },
+        "simAnswer": "Let the meadow sing!",
+        "simWrongAnswer": "The meadow and the horse sleep tonight.",
+        "weight": 1.2,
+        "generatorVersion": 3,
+        "rung": "hard"
+      },
+      {
+        "id": "CREATIVE_TASK_12",
+        "kind": "creative",
+        "prompt": "[CREATIVE_TASK] Write one short poetic line about a coder racing against gravity.\nRules:\n- It must use the word \"compass\".\n- It must not use the word \"gravity\".\n- It must be at most 7 words long.\n- It must end with \"?\".\nReply with only the line.",
+        "judging": {
+          "type": "constraints",
+          "requiredWord": "compass",
+          "forbiddenWord": "gravity",
+          "maxWords": 7,
+          "endsWith": "?"
+        },
+        "simAnswer": "Does the compass remember us?",
+        "simWrongAnswer": "The compass and the gravity sleep tonight.",
+        "weight": 1.2,
+        "generatorVersion": 3,
+        "rung": "hard"
+      }
+    ]
+  }
+}

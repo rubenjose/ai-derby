@@ -1,0 +1,3913 @@
+{
+  "raceId": "race-a4dc2e609626e55d30a23b6cc8c953a1",
+  "seed": "pony_reasoning_20261201",
+  "trackType": "reasoning",
+  "grade": "standard",
+  "distance": "mile",
+  "fences": 12,
+  "raceClass": "pony",
+  "provider": "lmstudio",
+  "timestamp": "2026-11-27T09:32:03.423Z",
+  "raceConditions": {
+    "scoringVersion": 3,
+    "order": [
+      "clears",
+      "partial",
+      "tokens",
+      "seconds"
+    ],
+    "faultsPerKnock": 4,
+    "partial": "each clear counts 1; a knocked fence counts constraintsEarned/constraintsEarnable (rules a blank reply would fail) or testsPassed/testsTotal",
+    "tokensBasis": "completion tokens over every fence; a failed call or a missing count is charged the token cap",
+    "unraced": "a horse with no judged fences places behind every horse that ran",
+    "voidRule": "no horse clears a fence or earns partial credit: the race is void",
+    "formAffectsTime": false
+  },
+  "entrants": [
+    {
+      "position": 1,
+      "horseId": "qwen3_06b",
+      "name": "Qwen 3 0.6B",
+      "accuracy": 0.83,
+      "clears": 10,
+      "fences": 12,
+      "faults": 8,
+      "partial": 10,
+      "tokens": 9694,
+      "avgLatencyMs": 6169,
+      "judgeScore": 46.329,
+      "finalTimeSeconds": 74.02,
+      "tasks": [
+        {
+          "taskId": "LOGIC_TASK_1",
+          "latencyMs": 7015,
+          "accuracy": 1,
+          "score": 2.138,
+          "output": "ANSWER: <answer>57</answer>",
+          "ttftMs": 57,
+          "completionTokens": 952,
+          "tokensPerSec": 136.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. The problem is to compute 45 plus 14 first and then subtract 2. Hmm, so I need to do two operations here. First, add 45 and 14. Then, take that result and subtract 2 from it.\n\nLet me start with the addition part. Adding 45 and 14... Well, 40 plus 14 is 54, right? Because 40 + 10 is 50, then add another 4 to get 54. So that gives me 54. Now, I need to subtract 2 from this result. So 54 minus 2... That should be 52. Let me check again to make sure I didn't make a mistake.\n\nWait, adding 45 and 14: 45 + 10 is 55, then add the remaining 4, which makes 59? Wait, hold on! Wait, no, that's not right. Because 45 plus 14... Let me do it step by step. 45 + 14. Breaking it down: 45 + 10 is 55, then add the remaining 4 more, so 55 + 4 = 59? Wait, but earlier I thought it was 54. Oh no! There's a mistake here. So where did I go wrong before?\n\nOh right! When I first thought of adding 40 and 14, that gives me 54. But actually, 45 is 40 + 5, so adding 40 and 14 would be 54, but then adding the remaining 5? Wait, no. Let me think again. If I have 45 plus 14, maybe it's easier to add 10 and 14 first, which is 24, and then add 35 (since 45 - 10 = 35). So 24 + 35 equals 59. Wait, so that contradicts my previous calculation. Which one is correct?\n\nWait, maybe I confused the numbers. Let me do it numerically. 45 plus 14: 45 + 14. Adding the units place first: 5 + 4 = 9. Then the tens place: 4 + 1 = 5. So total is 59. Oh! I must have made a mistake earlier when I thought it was 54. That's where the confusion came from. So the correct result of adding 45 and 14 is 59, not 54.\n\nSo then subtracting 2 from that gives me 59 - 2 = 57. Wait, so now I'm confused because earlier steps had conflicting results. Let me verify once more. 45 + 14: yes, 40 + 14 is 54, plus 5 (from 45) makes 59. So that's correct.\n\nSo the first step was adding 45 and 14 to get 59, then subtracting 2 gives 57. Therefore, the final answer should be 57.\n\nBut let me check once more with another method. Let's add 45 + 14:\n\nStarting from the rightmost digit: 5 (tens place) and 4 (units). So 5 + 4 = 9. Then moving to the next digit, which is 4 (tens place) plus 1 (from 14)? Wait no, actually, when adding numbers, you align them properly.\n\nWait, maybe I should write it vertically:\n\n   45\n+ 14\n----\nLet's add the units: 5 + 4 = 9. Then the tens: 4 + 1 = 5. So total is 59. Yes, that's correct. Therefore, adding gives 59.\n\nSubtracting 2 from 59: 59 - 2 = 57. So the final answer should be 57.\n\nI think I made a mistake earlier when I thought of adding 40 and 14 as 54, but actually, it's 45 + 14 which is 59. Therefore, subtracting 2 gives 57.\n",
+          "extracted": "57",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              295,
+              32
+            ],
+            [
+              530,
+              64
+            ],
+            [
+              763,
+              96
+            ],
+            [
+              996,
+              128
+            ],
+            [
+              1224,
+              160
+            ],
+            [
+              1442,
+              192
+            ],
+            [
+              1664,
+              224
+            ],
+            [
+              1893,
+              256
+            ],
+            [
+              2124,
+              288
+            ],
+            [
+              2356,
+              320
+            ],
+            [
+              2589,
+              352
+            ],
+            [
+              2823,
+              384
+            ],
+            [
+              3056,
+              416
+            ],
+            [
+              3280,
+              448
+            ],
+            [
+              3504,
+              480
+            ],
+            [
+              3736,
+              512
+            ],
+            [
+              3971,
+              544
+            ],
+            [
+              4204,
+              576
+            ],
+            [
+              4436,
+              608
+            ],
+            [
+              4668,
+              640
+            ],
+            [
+              4905,
+              672
+            ],
+            [
+              5130,
+              704
+            ],
+            [
+              5357,
+              736
+            ],
+            [
+              5586,
+              768
+            ],
+            [
+              5823,
+              800
+            ],
+            [
+              6062,
+              832
+            ],
+            [
+              6309,
+              864
+            ],
+            [
+              6574,
+              896
+            ],
+            [
+              6840,
+              928
+            ],
+            [
+              7015,
+              947
+            ]
+          ],
+          "promptTokens": 45
+        },
+        {
+          "taskId": "LOGIC_TASK_2",
+          "latencyMs": 2893,
+          "accuracy": 1,
+          "score": 5.185,
+          "output": "ANSWER: <answer>206</answer>",
+          "ttftMs": 56,
+          "completionTokens": 398,
+          "tokensPerSec": 139.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. I need to multiply 4 by 48 and then add 14. Hmm, first step is multiplying those two numbers. Let me do that part first. So 4 times 48... Wait, how do you calculate that? Maybe break it down. 4 times 40 is 160, and 4 times 8 is 32. Then add them together: 160 + 32 equals... let me check again. Yeah, 160 plus 32 is 192. So the first part is 192.\n\nNow, after that, I need to add 14 to 192. Let's see, adding 14 to 192. Well, 192 + 10 would be 202, and then adding another 4 makes it 206. So the total should be 206.\n\nWait, let me verify once more to make sure I didn't make any mistakes. Multiplying 4 by 48: 4*48. Alternatively, 4*48 can also be thought of as (4*10) + (4*30) = 40 + 120 = 160? Wait, no, that's not right. Wait, 48 is 40 + 8, so 4*40 is 160 and 4*8 is 32, adding them gives 192. Yes, same result as before. Then adding 14 to 192: 192 + 14 = 206. Yeah, that seems correct.\n\nI think that's all. So the final answer should be 206.\n",
+          "extracted": "206",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              277,
+              32
+            ],
+            [
+              515,
+              64
+            ],
+            [
+              745,
+              96
+            ],
+            [
+              977,
+              128
+            ],
+            [
+              1208,
+              160
+            ],
+            [
+              1440,
+              192
+            ],
+            [
+              1674,
+              224
+            ],
+            [
+              1899,
+              256
+            ],
+            [
+              2120,
+              288
+            ],
+            [
+              2344,
+              320
+            ],
+            [
+              2575,
+              352
+            ],
+            [
+              2820,
+              384
+            ],
+            [
+              2893,
+              393
+            ]
+          ],
+          "promptTokens": 45
+        },
+        {
+          "taskId": "LOGIC_TASK_3",
+          "latencyMs": 2101,
+          "accuracy": 1,
+          "score": 7.139,
+          "output": "ANSWER: <answer>35</answer>",
+          "ttftMs": 48,
+          "completionTokens": 289,
+          "tokensPerSec": 140.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. The problem is to calculate 13 plus 20 plus 2. Hmm, first I need to add these numbers step by step. Let me start with the first two numbers: 13 and 20. Adding them together... 13 + 20. Well, 10 plus 20 is 30, and then adding the remaining 3 gives me 33. So that's 33.\n\nNow, I have to add this result (which is 33) with the last number, which is 2. So 33 + 2. Adding 2 to 33... That should be straightforward. 30 plus 2 is 32, and then adding the remaining 3 makes it 35. Wait, let me check again. 13 + 20 is indeed 33, and 33 + 2 is 35. So the final answer should be 35.\n\nLet me make sure I didn't mix up any numbers. The original problem is 13 + 20 + 2. Yes, all three numbers are added together. No parentheses or anything else that would change the order of operations. So adding them in sequence is correct. I think that's it.\n",
+          "extracted": "35",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              277,
+              32
+            ],
+            [
+              509,
+              64
+            ],
+            [
+              740,
+              96
+            ],
+            [
+              961,
+              128
+            ],
+            [
+              1182,
+              160
+            ],
+            [
+              1407,
+              192
+            ],
+            [
+              1640,
+              224
+            ],
+            [
+              1872,
+              256
+            ],
+            [
+              2101,
+              284
+            ]
+          ],
+          "promptTokens": 44
+        },
+        {
+          "taskId": "LOGIC_TASK_4",
+          "latencyMs": 1656,
+          "accuracy": 1,
+          "score": 9.058,
+          "output": "ANSWER: 73",
+          "ttftMs": 42,
+          "completionTokens": 229,
+          "tokensPerSec": 141.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. The problem is to calculate 59 plus 9 plus 5. Hmm, first I need to add these numbers step by step. Let me start with the first two numbers: 59 and 9. Adding them together... 59 + 9. Well, 50 plus 9 is 59, so that's straightforward. Then adding the remaining number, which is 5. So now I have 59 + 9 = 68, and then add 5 to get 73? Wait, let me check again. Maybe there's a different way to do it.\n\nAlternatively, maybe breaking down the numbers. Let's see: 59 plus 9 is like 60 plus 9 minus 1, which would be 69 - 1 = 68. Then adding 5 more gives 73. Yeah, that seems right. So the final answer should be 73. I don't think I made any mistakes here. All steps check out.\n",
+          "extracted": "73",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              273,
+              32
+            ],
+            [
+              505,
+              64
+            ],
+            [
+              727,
+              96
+            ],
+            [
+              946,
+              128
+            ],
+            [
+              1169,
+              160
+            ],
+            [
+              1400,
+              192
+            ],
+            [
+              1648,
+              224
+            ]
+          ],
+          "promptTokens": 43
+        },
+        {
+          "taskId": "LOGIC_TASK_5",
+          "latencyMs": 3758,
+          "accuracy": 1,
+          "score": 3.991,
+          "output": "ANSWER: <answer>179</answer>",
+          "ttftMs": 46,
+          "completionTokens": 521,
+          "tokensPerSec": 140.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. The problem says to start with 22, add 14 first, then multiply the result by 5, and finally subtract 1. Hmm, I need to do this step by step. Let me break it down.\n\nFirst, the starting number is 22. So that's straightforward. Now, the next step is adding 14 to that. Let me calculate that. 22 plus 14... let's see, 20 + 14 is 34, and then add the remaining 2, so total is 36. Wait, no, hold on. Wait, 22 plus 14. 22 + 10 is 32, plus another 4 makes 36. Yeah, that's right.\n\nSo after adding 14 to 22, we get 36. Now the next step is multiplying this result by 5. So 36 multiplied by 5. Let me do that. 30 times 5 is 150, and 6 times 5 is 30, so total is 180. Okay, so now we have 180.\n\nNow the final step is to subtract 1 from this result. So 180 minus 1 equals 179. Let me check again to make sure I didn't make any mistakes. Starting with 22, adding 14 gives 36. Multiplying by 5: 36*5. Let's do it another way. 36 divided by 5 is 7.2, but that might not help. Alternatively, 30*5=150 and 6*5=30, so total 180. Then subtract 1 gives 179. Yeah, seems correct.\n\nWait, just to confirm once more: starting number 22 + 14 = 36. Multiply by 5: 36*5. Let me do it in parts. 36*5 is (30+6)*5 = 30*5 + 6*5 = 150 + 30 = 180. Then subtract 1: 180 - 1 = 179. Yep, that's right. So the final answer should be 179.\n",
+          "extracted": "179",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              276,
+              32
+            ],
+            [
+              510,
+              64
+            ],
+            [
+              742,
+              96
+            ],
+            [
+              965,
+              128
+            ],
+            [
+              1187,
+              160
+            ],
+            [
+              1410,
+              192
+            ],
+            [
+              1642,
+              224
+            ],
+            [
+              1871,
+              256
+            ],
+            [
+              2103,
+              288
+            ],
+            [
+              2336,
+              320
+            ],
+            [
+              2571,
+              352
+            ],
+            [
+              2796,
+              384
+            ],
+            [
+              3018,
+              416
+            ],
+            [
+              3240,
+              448
+            ],
+            [
+              3473,
+              480
+            ],
+            [
+              3721,
+              512
+            ],
+            [
+              3758,
+              516
+            ]
+          ],
+          "promptTokens": 55
+        },
+        {
+          "taskId": "LOGIC_TASK_6",
+          "latencyMs": 3447,
+          "accuracy": 1,
+          "score": 4.352,
+          "output": "ANSWER: <answer>111</answer>",
+          "ttftMs": 51,
+          "completionTokens": 476,
+          "tokensPerSec": 139.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. I need to solve this problem step by step. The question says start with 29, add 2, multiply the result by 4, then subtract 13. Hmm, let me break it down.\n\nFirst, the starting number is 29. So that's straightforward. Next, I have to add 2 to that. Let me write that out: 29 + 2. What does that equal? Well, 29 plus 2 is 31. Okay, so now the number is 31.\n\nNow, the next step is to multiply this result by 4. So I need to take 31 and multiply it by 4. Let me calculate that. 30 times 4 is 120, and then adding 1 times 4 gives another 4, so total is 124. So after multiplying by 4, the result is 124.\n\nNow, the final step is to subtract 13 from this product. So I need to take 124 and subtract 13. Let me do that. 124 minus 10 is 114, then minus another 3 more would be 111. Wait, let me check again. 124 - 13. Breaking it down: 124 - 10 = 114, then subtract 3 more: 114 - 3 = 111. Yeah, that seems right.\n\nSo putting it all together, the final answer should be 111. Let me just verify once more to make sure I didn't make any mistakes in the steps.\n\nStarting with 29:\n\nAdd 2: 29 + 2 = 31 ✔️\n\nMultiply by 4: 31 * 4. Let's do 30*4=120, plus 1*4=4, total 124 ✔️\n\nSubtract 13: 124 - 13. Yes, that's 111. All steps check out.\n\nTherefore, the answer is 111.\n",
+          "extracted": "111",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              284,
+              32
+            ],
+            [
+              517,
+              64
+            ],
+            [
+              748,
+              96
+            ],
+            [
+              971,
+              128
+            ],
+            [
+              1191,
+              160
+            ],
+            [
+              1411,
+              192
+            ],
+            [
+              1642,
+              224
+            ],
+            [
+              1874,
+              256
+            ],
+            [
+              2108,
+              288
+            ],
+            [
+              2340,
+              320
+            ],
+            [
+              2575,
+              352
+            ],
+            [
+              2808,
+              384
+            ],
+            [
+              3031,
+              416
+            ],
+            [
+              3255,
+              448
+            ],
+            [
+              3447,
+              471
+            ]
+          ],
+          "promptTokens": 55
+        },
+        {
+          "taskId": "LOGIC_TASK_7",
+          "latencyMs": 3213,
+          "accuracy": 1,
+          "score": 4.669,
+          "output": "ANSWER: <answer>43</answer>",
+          "ttftMs": 49,
+          "completionTokens": 443,
+          "tokensPerSec": 139.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. I need to solve this problem step by step. The question says start with 11, add 13, multiply the result by 3, and then subtract 29. Alright, let me break it down.\n\nFirst, the starting number is 11. So that's straightforward. Now, the next step is to add 13 to this number. Let me write that out: 11 + 13. Hmm, adding 11 and 13... Well, 10 plus 13 is 23, and then adding another 1 makes it 24. So after adding 13, the result should be 24.\n\nWait, let me check again to make sure I didn't mix up anything. Starting at 11, add 13: 11 + 13 is indeed 24. Okay, that seems right.\n\nNext step is to multiply this result by 3. So now we have 24 multiplied by 3. Let me calculate that. 20 times 3 is 60, and 4 times 3 is 12, so adding those together gives 72. So after multiplying by 3, the number becomes 72.\n\nNow, the final step is to subtract 29 from this result. So we need to take 72 and subtract 29. Let me do that subtraction. 70 minus 29 is 41, and then adding 2 gives 43? Wait, no. Wait, 72 - 29... Let's break it down. 72 minus 20 is 52, then subtract another 9, which would be 43. Yes, that seems correct.\n\nSo putting it all together: starting with 11, adding 13 gives 24, multiplying by 3 gives 72, and subtracting 29 gives 43. Therefore, the final answer should be 43.\n",
+          "extracted": "43",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              279,
+              32
+            ],
+            [
+              511,
+              64
+            ],
+            [
+              739,
+              96
+            ],
+            [
+              968,
+              128
+            ],
+            [
+              1198,
+              160
+            ],
+            [
+              1421,
+              192
+            ],
+            [
+              1643,
+              224
+            ],
+            [
+              1873,
+              256
+            ],
+            [
+              2106,
+              288
+            ],
+            [
+              2339,
+              320
+            ],
+            [
+              2573,
+              352
+            ],
+            [
+              2805,
+              384
+            ],
+            [
+              3038,
+              416
+            ],
+            [
+              3213,
+              438
+            ]
+          ],
+          "promptTokens": 56
+        },
+        {
+          "taskId": "LOGIC_TASK_8",
+          "latencyMs": 2889,
+          "accuracy": 1,
+          "score": 5.192,
+          "output": "ANSWER: <answer>84</answer>",
+          "ttftMs": 50,
+          "completionTokens": 397,
+          "tokensPerSec": 139.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. I need to solve this problem step by step. The question says start with 17, add 16, multiply the result by 3, and then subtract 15. Hmm, let me break it down.\n\nFirst, the starting number is 17. So that's straightforward. Next, I have to add 16 to this number. Let me do that first. Adding 16 to 17... 17 plus 16 equals... well, 17 + 10 is 27, and then adding another 6 makes it 33. So after the addition, I have 33.\n\nNow, the next step is to multiply this result by 3. So 33 multiplied by 3. Let me calculate that. 30 times 3 is 90, and 3 times 3 is 9, so adding those together gives 99. So now I have 99 as the result after multiplying by 3.\n\nThe final step is to subtract 15 from this product. So 99 minus 15. Let me do that subtraction. 99 - 10 is 89, and then subtract another 5 more, which would be 84. Therefore, the final answer should be 84.\n\nWait, let me double-check each step to make sure I didn't make any mistakes. Starting with 17 + 16 = 33. Then 33 * 3 is indeed 99. Subtracting 15 from 99 gives 84. Yep, that seems right. No steps seem off here. All the operations are straightforward and follow the order of operations: addition first, multiplication next, then subtraction. So I think the answer is correct.\n",
+          "extracted": "84",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              279,
+              32
+            ],
+            [
+              516,
+              64
+            ],
+            [
+              746,
+              96
+            ],
+            [
+              978,
+              128
+            ],
+            [
+              1210,
+              160
+            ],
+            [
+              1442,
+              192
+            ],
+            [
+              1674,
+              224
+            ],
+            [
+              1899,
+              256
+            ],
+            [
+              2122,
+              288
+            ],
+            [
+              2343,
+              320
+            ],
+            [
+              2574,
+              352
+            ],
+            [
+              2822,
+              384
+            ],
+            [
+              2889,
+              392
+            ]
+          ],
+          "promptTokens": 56
+        },
+        {
+          "taskId": "LOGIC_TASK_9",
+          "latencyMs": 8991,
+          "accuracy": 1,
+          "score": 1.668,
+          "output": "The train starts with 24 passengers. At the first stop:\n\n- 7 passengers get off.\n- 14 passengers get on.\n\nSo after the first stop, the number of passengers is $ 24 - 7 + 14 = 31 $.\n\nAt the second stop, the number of passengers doubles:  \n$ 31 \\times 2 = 62 $.\n\nThe train has 7 cars, but this information is not required for calculating the current number of passengers.\n\n**ANSWER: <answer>62</answer>**",
+          "ttftMs": 56,
+          "completionTokens": 1190,
+          "tokensPerSec": 133.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. There's a train that starts with 24 passengers. Then at the first stop, 7 get off and 14 get on. So after the first stop, how many people are there? Let me think.\n\nOriginal number of passengers: 24. At first stop, 7 leave. That means 24 minus 7 is 17. Then they add 14, so 17 plus 14 equals... wait, no, hold on. Wait, when they say \"at the first stop 7 get off and 14 get on,\" does that mean both are happening at the same time? So starting with 24, subtract 7 (they leave), then add 14 (they come in). So total after first stop would be 24 - 7 + 14. Let me calculate that: 24 minus 7 is 17, plus 14 is 31? Wait, no, hold on. If you subtract 7 and then add 14, it's the same as adding 14 first and then subtracting 7? Which would be 24 + 14 - 7 = 31. Yeah, so after first stop, there are 31 passengers.\n\nThen at the second stop, the number of passengers doubles. So if there are 31 passengers now, doubling that would make it 62. Then the train has 7 cars. Wait, but does the question mention anything about the number of cars? The problem says \"the train has 7 cars.\" But maybe I need to check if the doubling is done on the total number of passengers or something else?\n\nWait, let me re-read the problem: \"At the first stop 7 get off and 14 get on. At the second stop the number of passengers doubles. The train has 7 cars. How many passengers are on the train now?\"\n\nSo after the first stop, there are 31 passengers. Then at the second stop, the number of passengers doubles. So doubling 31 would be 62. Therefore, the total number of passengers is 62? But then why does the problem mention that the train has 7 cars? Maybe that's just extra information?\n\nWait, maybe I misread. Let me check again. The original question says \"the train has 7 cars.\" So perhaps when they say \"the number of passengers doubles,\" do they mean something else? Like, maybe doubling the number of seats or something? But no, usually when someone says a number doubles, it refers to the total number of people.\n\nAlternatively, maybe there's confusion between getting off and getting on. Let me verify step by step:\n\nStart: 24 passengers\n\nFirst stop: 7 get off (so subtract 7), 14 get on (add 14). So after first stop: 24 - 7 + 14 = 31.\n\nSecond stop: number of passengers doubles. So if there are 31, doubling that would be 62. Therefore, total passengers now is 62. The train has 7 cars, but maybe the question is just asking for the current number of passengers? Unless there's something else I'm missing here.\n\nWait, but maybe when they say \"the number of passengers doubles,\" does it mean that each passenger gets off or something? But no, doubling would refer to the total. So unless there's a trick where after getting on and off, the number is doubled in some other way... Hmm. Let me think again.\n\nAlternatively, perhaps I made an error in calculating first stop. Let me check:\n\nOriginal passengers: 24\n\nFirst stop: 7 get off (so 24 - 7 = 17), then 14 get on (so 17 + 14 = 31). Yes, that's correct.\n\nThen doubling the number of passengers at second stop. So 31 * 2 = 62. Therefore, answer is 62. The cars are mentioned as a distractor? Maybe to test if I know when to double or something else?\n\nAlternatively, maybe there was a miscalculation here. Let me check once more:\n\nStart: 24\n\nAfter first stop: 24 -7 +14 = 31.\n\nThen doubling that gives 62. Yes. So answer is 62. Therefore, the train now has 62 passengers. The cars are mentioned as part of the problem but maybe irrelevant here. Unless there's a different interpretation where after getting on and off, the number is doubled in some other way... But I don't see how.\n\nAlternatively, perhaps when they say \"the number of passengers doubles,\" does it mean that each passenger gets to double? Like, if you have 24 people, then doubling would be 48. But no, that doesn't make sense. The standard interpretation is doubling the total number of passengers.\n\nTherefore, I think the answer is 62. So ANSWER: <answer>62</answer>\n",
+          "extracted": "62",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              280,
+              32
+            ],
+            [
+              514,
+              64
+            ],
+            [
+              746,
+              96
+            ],
+            [
+              969,
+              128
+            ],
+            [
+              1193,
+              160
+            ],
+            [
+              1423,
+              192
+            ],
+            [
+              1655,
+              224
+            ],
+            [
+              1889,
+              256
+            ],
+            [
+              2122,
+              288
+            ],
+            [
+              2353,
+              320
+            ],
+            [
+              2586,
+              352
+            ],
+            [
+              2813,
+              384
+            ],
+            [
+              3034,
+              416
+            ],
+            [
+              3257,
+              448
+            ],
+            [
+              3495,
+              480
+            ],
+            [
+              3731,
+              512
+            ],
+            [
+              3965,
+              544
+            ],
+            [
+              4200,
+              576
+            ],
+            [
+              4436,
+              608
+            ],
+            [
+              4667,
+              640
+            ],
+            [
+              4891,
+              672
+            ],
+            [
+              5116,
+              704
+            ],
+            [
+              5351,
+              736
+            ],
+            [
+              5588,
+              768
+            ],
+            [
+              5826,
+              800
+            ],
+            [
+              6072,
+              832
+            ],
+            [
+              6340,
+              864
+            ],
+            [
+              6602,
+              896
+            ],
+            [
+              6860,
+              928
+            ],
+            [
+              7120,
+              960
+            ],
+            [
+              7387,
+              992
+            ],
+            [
+              7657,
+              1024
+            ],
+            [
+              7923,
+              1056
+            ],
+            [
+              8214,
+              1088
+            ],
+            [
+              8475,
+              1120
+            ],
+            [
+              8727,
+              1152
+            ],
+            [
+              8981,
+              1184
+            ]
+          ],
+          "promptTokens": 81
+        },
+        {
+          "taskId": "LOGIC_TASK_10",
+          "latencyMs": 16463,
+          "accuracy": 0,
+          "score": 0,
+          "output": "",
+          "ttftMs": 64,
+          "completionTokens": 2048,
+          "tokensPerSec": 124.8,
+          "finishReason": "length",
+          "truncated": true,
+          "reasoning": "Okay, let's see. So the problem is about Mara and her apples. Let me try to break it down step by step.\n\nFirst, there's a crate that holds 13 apples. Then Mara fills 7 crates. Hmm, so if each crate has 13 apples, then filling 7 crates would mean multiplying 13 by 7? Wait, but does \"fills\" mean she adds apples to the existing crates or just creates new ones? The wording says \"fills 7 crates,\" which probably means adding apples to those existing ones. So maybe each crate originally has 13 apples, and then Mara adds more?\n\nBut hold on, the problem says \"Mara fills 7 crates.\" Maybe she starts with some number of apples in the crates and then adds 15? Wait, but the initial information is that there's a crate holding 13 apples. So maybe Mara first has some apples in the crates, then fills them up?\n\nWait, let me read again: \"A crate holds 13 apples. Mara fills 7 crates, then gives away 15 apples.\" So perhaps initially, each crate has 13 apples? Then she fills 7 more crates? But if there's already a crate with 13 apples, maybe she adds more to those?\n\nBut the problem says \"fills 7 crates,\" so maybe she starts with some number of apples in the crates and then adds 15? Wait, but how does that connect to the initial information?\n\nWait, perhaps I need to parse this carefully. Let me try again.\n\nOriginal statement: A crate holds 13 apples. Mara fills 7 crates, then gives away 15 apples. Her orchard has 88 trees. How many apples does Mara have now?\n\nSo maybe initially, there are some apples in the crates? But the problem says \"A crate holds 13 apples.\" So perhaps each crate is a separate container with 13 apples? Then Mara fills 7 of them. So if she starts with one crate (which has 13 apples), then fills another 6 more, making total 7 crates? Wait, but the problem says \"fills 7 crates,\" so maybe she adds 15 apples to each of those 7?\n\nBut then after that, she gives away 15 apples. So let me think.\n\nLet me try to model this step by step.\n\nFirst, there's a crate with 13 apples. Let's assume that initially, Mara has some number of apples in the crates? Or maybe not? Wait, perhaps the problem is structured so that after filling 7 crates and giving away 15 apples, how many apples does she have?\n\nBut maybe we need to consider that when she fills 7 crates, she adds apples to them. But initially, each crate has 13 apples? So if there are multiple crates, but the problem says \"fills 7 crates,\" so perhaps she starts with one crate (which is filled) and then adds more?\n\nWait, maybe I need to think of it as Mara first has some number of apples in her own inventory. Then she fills 7 crates, meaning adding apples to those crates? But how does that relate to the initial information?\n\nAlternatively, maybe \"fills 7 crates\" means that each crate is filled with 13 apples, so total apples would be 7*13? But then gives away 15 apples. So total apples would be 7*13 - 15.\n\nBut let me check again. The problem says: \"A crate holds 13 apples.\" Mara fills 7 crates. Then gives away 15 apples. Her orchard has 88 trees. How many apples does Mara have now?\n\nWait, maybe the key here is that when she fills 7 crates, she adds apples to them? But initially, each crate has 13 apples? So if there are multiple crates, but how many are there?\n\nBut the problem doesn't specify how many crates Mara originally had. Wait, but it says \"fills 7 crates.\" Maybe she starts with one crate (which is filled) and then adds more? Or maybe all crates are initially empty except for those that have been filled?\n\nWait, this is confusing. Let me try to think of it as:\n\nOriginal information: A crate holds 13 apples. So perhaps there's a total number of crates in the orchard? But the problem says \"Her orchard has 88 trees.\" Maybe the orchard has 88 trees, but how does that relate to apples?\n\nWait, maybe Mara is filling up crates with apples, and then giving away some apples. The initial crate has 13 apples. Then she fills 7 more crates (so adding apples to them), then gives away 15 apples.\n\nBut if there are multiple crates, perhaps the total number of apples in the orchard is related? But maybe not. Let me try to model it step by step.\n\nLet me assume that Mara starts with some apples. Then she fills 7 crates, meaning adding apples to those. Then gives away 15 apples. The problem says \"how many apples does Mara have now?\" So perhaps we need to find the total apples she has after these operations.\n\nBut where do the initial apples come from? If there's a crate with 13 apples, maybe that's part of the orchard? Or is it separate?\n\nWait, maybe the problem is structured so that when Mara fills 7 crates, she adds apples to them. But initially, each crate has 13 apples? So if there are multiple crates, but how many?\n\nAlternatively, perhaps \"fills 7 crates\" means that she starts with one crate (which has 13 apples) and then adds more? Or maybe all the crates have 13 apples initially, so filling them up would mean adding more?\n\nWait, this is getting too ambiguous. Let me check again.\n\nOriginal statement: A crate holds 13 apples. Mara fills 7 crates, then gives away 15 apples. Her orchard has 88 trees. How many apples does Mara have now?\n\nPerhaps the key here is that \"fills 7 crates\" refers to adding apples to those crates. So if each of those 7 crates originally had 13 apples, but maybe she adds more? Or perhaps she starts with one crate and fills it up?\n\nAlternatively, maybe there's a total number of apples in the orchard, which is 88 trees... Wait, no, trees are different from apples. The orchard has 88 trees, so maybe that's unrelated to apples.\n\nWait, but how does this connect? Maybe Mara is using apples to fill crates and then giving them away?\n\nAlternatively, perhaps \"fills 7 crates\" means that she adds 15 apples to each of the 7 crates? Then gives away 15 apples. So total apples would be initial apples in the crates plus added ones minus given ones.\n\nBut where do the initial apples come from? If there's a crate with 13 apples, maybe Mara starts with that and then adds more?\n\nWait, this is confusing. Let me try to think of it as:\n\n- Initially, each crate has 13 apples. So if there are multiple crates, but how many?\n\nBut the problem says \"fills 7 crates,\" so perhaps she fills up those 7 crates. If initially, each crate had 13 apples, then filling them would mean adding more? Or maybe not?\n\nAlternatively, maybe Mara starts with some number of apples in her inventory and then adds to the crates. But since there's a crate that holds 13 apples, perhaps she has that as part of her own apples.\n\nWait, this is too vague. Let me try to think of it as:\n\nTotal apples in the orchard: 88 trees? No, trees are different. Maybe the orchard has 88 trees, and Mara's apples are separate?\n\nBut how does that relate? The problem says \"Her orchard has 88 trees.\" So maybe the orchard is where the apples come from? Or perhaps not.\n\nAlternatively, maybe Mara starts with some number of apples in her own inventory. Then she fills 7 crates (which presumably have apples), and then gives away 15 apples. The initial crate has 13 apples. Maybe she uses those apples to fill the crates?\n\nWait, if there's a crate that holds 13 apples, maybe Mara starts with that crate and adds more? Or perhaps all crates are initially empty except for those filled by her.\n\nAlternatively, maybe \"fills 7 crates\" means that each of the 7 crates has 13 apples. So total apples in the orchard would be 7*13 = 91? But then gives away 15 apples, so remaining apples would be 91 - 15 = 76?\n\nBut then where does the initial crate come into play? If there's a crate with 13 apples, maybe that's part of the orchard? Or is it separate?\n\nWait, perhaps the problem is structured such that Mara starts with some number of apples in her own inventory. Then she fills 7 crates (which presumably have apples), and then gives away 15 apples.\n\nBut since there's a crate holding 13 apples, maybe that's part of the orchard? Or maybe not?\n\nAlternatively, perhaps \"fills 7 crates\" means that each of those 7 crates has 13 apples. So total apples in the crates would be 91. Then gives away 15 apples, so remaining is 76.\n\nBut then where does the initial crate come from? If there's a crate with 13 apples, maybe Mara starts with that and adds more?\n\nWait, this is too ambiguous. Maybe I need to make an assumption here.\n\nLet me",
+          "extracted": null,
+          "extraction": "truncated",
+          "streamMarks": [
+            [
+              291,
+              32
+            ],
+            [
+              527,
+              64
+            ],
+            [
+              760,
+              96
+            ],
+            [
+              993,
+              128
+            ],
+            [
+              1226,
+              160
+            ],
+            [
+              1453,
+              192
+            ],
+            [
+              1673,
+              224
+            ],
+            [
+              1896,
+              256
+            ],
+            [
+              2128,
+              288
+            ],
+            [
+              2360,
+              320
+            ],
+            [
+              2593,
+              352
+            ],
+            [
+              2826,
+              384
+            ],
+            [
+              3062,
+              416
+            ],
+            [
+              3292,
+              448
+            ],
+            [
+              3514,
+              480
+            ],
+            [
+              3737,
+              512
+            ],
+            [
+              3971,
+              544
+            ],
+            [
+              4206,
+              576
+            ],
+            [
+              4439,
+              608
+            ],
+            [
+              4676,
+              640
+            ],
+            [
+              4912,
+              672
+            ],
+            [
+              5145,
+              704
+            ],
+            [
+              5370,
+              736
+            ],
+            [
+              5593,
+              768
+            ],
+            [
+              5827,
+              800
+            ],
+            [
+              6068,
+              832
+            ],
+            [
+              6333,
+              864
+            ],
+            [
+              6599,
+              896
+            ],
+            [
+              6866,
+              928
+            ],
+            [
+              7126,
+              960
+            ],
+            [
+              7380,
+              992
+            ],
+            [
+              7636,
+              1024
+            ],
+            [
+              7900,
+              1056
+            ],
+            [
+              8166,
+              1088
+            ],
+            [
+              8432,
+              1120
+            ],
+            [
+              8699,
+              1152
+            ],
+            [
+              8962,
+              1184
+            ],
+            [
+              9220,
+              1216
+            ],
+            [
+              9476,
+              1248
+            ],
+            [
+              9744,
+              1280
+            ],
+            [
+              10012,
+              1312
+            ],
+            [
+              10280,
+              1344
+            ],
+            [
+              10549,
+              1376
+            ],
+            [
+              10813,
+              1408
+            ],
+            [
+              11068,
+              1440
+            ],
+            [
+              11327,
+              1472
+            ],
+            [
+              11595,
+              1504
+            ],
+            [
+              11865,
+              1536
+            ],
+            [
+              12134,
+              1568
+            ],
+            [
+              12401,
+              1600
+            ],
+            [
+              12669,
+              1632
+            ],
+            [
+              12927,
+              1664
+            ],
+            [
+              13183,
+              1696
+            ],
+            [
+              13454,
+              1728
+            ],
+            [
+              13746,
+              1760
+            ],
+            [
+              14039,
+              1792
+            ],
+            [
+              14333,
+              1824
+            ],
+            [
+              14627,
+              1856
+            ],
+            [
+              14936,
+              1888
+            ],
+            [
+              15254,
+              1920
+            ],
+            [
+              15579,
+              1952
+            ],
+            [
+              15895,
+              1984
+            ],
+            [
+              16188,
+              2016
+            ],
+            [
+              16463,
+              2046
+            ]
+          ],
+          "promptTokens": 70
+        },
+        {
+          "taskId": "LOGIC_TASK_11",
+          "latencyMs": 5108,
+          "accuracy": 1,
+          "score": 2.937,
+          "output": "To determine how many apples Mara has now, we follow these steps:\n\n1. Each crate contains **13 apples**.\n2. Mara fills **9 crates**, which means she adds $ 13 \\times 9 = 117 $ apples to the orchard.\n3. She then gives away **2 apples** from those 117.\n\nSo, the final number of apples is:\n\n$$\n117 - 2 = 115\n$$\n\nANSWER: <answer>115</answer>",
+          "ttftMs": 68,
+          "completionTokens": 703,
+          "tokensPerSec": 139.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. So the problem is about Mara and her apples. Let me try to break it down step by step.\n\nFirst, there's a crate that holds 13 apples. Then Mara fills 9 crates. Hmm, so if each crate has 13 apples, then filling them up would mean multiplying the number of crates by the apples per crate? Wait, but does \"fills\" mean she adds apples to each crate or just fills them completely? The wording says \"fills 9 crates,\" which probably means that she adds apples to each of those 9 crates. So if each crate has 13 apples, then for 9 crates, it would be 9 times 13.\n\nThen, after filling the crates, Mara gives away 2 apples. So now we need to calculate how many apples she has at the end. Let me write this out:\n\nStart with the initial number of apples in the crate: 13 per crate. She fills 9 crates, so total apples would be 13 * 9.\n\nThen she gives away 2 apples. Therefore, the final number of apples is (13 * 9) - 2.\n\nLet me compute that. First, 13 times 9... Well, 10*9=90, and 3*9=27, so total is 90+27=117. Then subtracting 2 gives 115 apples. So Mara now has 115 apples.\n\nWait, let me check again to make sure I didn't make a mistake. Starting with 13 per crate, 9 crates would be 13*9. Let me do it another way: 10*9=90 and 3*9=27, so yes, 90+27=117. Then subtracting 2 gives 115. That seems right.\n\nIs there any chance I misread the problem? The original statement says \"fills 9 crates,\" which I interpreted as adding apples to each of those crates. But maybe \"fills\" could mean something else, like filling them up completely with apples? Like if she had some apples already and then added more? Wait, but the problem doesn't mention anything about Mara having any initial apples before filling the crates. It just says a crate holds 13 apples. So I think my interpretation is correct.\n\nSo the answer should be 115. Let me confirm once more:\n\nCrate apples: 13 per crate. Number of crates filled: 9. Total apples in crates: 13*9=117. Then she gives away 2, so total now is 117-2=115.\n\nYes, that seems correct. I don't see any errors here.\n",
+          "extracted": "115",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              283,
+              32
+            ],
+            [
+              506,
+              64
+            ],
+            [
+              737,
+              96
+            ],
+            [
+              972,
+              128
+            ],
+            [
+              1204,
+              160
+            ],
+            [
+              1436,
+              192
+            ],
+            [
+              1669,
+              224
+            ],
+            [
+              1901,
+              256
+            ],
+            [
+              2123,
+              288
+            ],
+            [
+              2344,
+              320
+            ],
+            [
+              2567,
+              352
+            ],
+            [
+              2799,
+              384
+            ],
+            [
+              3030,
+              416
+            ],
+            [
+              3268,
+              448
+            ],
+            [
+              3501,
+              480
+            ],
+            [
+              3737,
+              512
+            ],
+            [
+              3965,
+              544
+            ],
+            [
+              4188,
+              576
+            ],
+            [
+              4434,
+              608
+            ],
+            [
+              4671,
+              640
+            ],
+            [
+              4907,
+              672
+            ],
+            [
+              5108,
+              698
+            ]
+          ],
+          "promptTokens": 69
+        },
+        {
+          "taskId": "LOGIC_TASK_12",
+          "latencyMs": 16489,
+          "accuracy": 0,
+          "score": 0,
+          "output": "",
+          "ttftMs": 85,
+          "completionTokens": 2048,
+          "tokensPerSec": 124.8,
+          "finishReason": "length",
+          "truncated": true,
+          "reasoning": "Okay, let's see. So the problem is about Mara and her apples. Let me try to break it down step by step.\n\nFirst, there's a crate that holds 8 apples. Then Mara fills 7 crates. Hmm, so if each crate has 8 apples, then filling them up would mean she adds more apples? Wait, but does \"fills\" mean adding or just putting them in? The wording is a bit ambiguous here. Let me read it again: \"Mara fills 7 crates\". So maybe she starts with some number of apples and then adds to each crate? Or perhaps she has a certain amount already and then gives away?\n\nWait, the problem says that Mara fills 7 crates. But initially, there's a crate holding 8 apples. Maybe Mara had some apples before filling the crates? Let me check again.\n\nThe original problem states: \"A crate holds 8 apples. Mara fills 7 crates, then gives away 12 apples.\" So maybe Mara starts with some number of apples, fills up 7 crates (which would be adding apples to each), and then gives away 12 apples? But the question is asking how many apples does Mara have now?\n\nWait, but if she filled 7 crates, which originally had 8 apples each, then maybe she added more apples to those crates. Let me think.\n\nLet me try to model this. Suppose initially, there are some apples in the crate. Wait, no, the first sentence says \"A crate holds 8 apples.\" So maybe Mara starts with a certain number of apples and fills up 7 crates? Or does she have 8 apples in each crate?\n\nWait, perhaps I need to clarify. Let me parse the problem again:\n\n\"A crate holds 8 apples. Mara fills 7 crates, then gives away 12 apples. Her orchard has 57 trees. How many apples does Mara have now?\"\n\nSo first, there's a crate with 8 apples. Then Mara fills 7 crates. So maybe she starts by having some apples in the crates? Or perhaps she adds apples to each of the 7 crates?\n\nBut if \"fills\" means adding apples, then starting from zero or some initial amount? Wait, but the problem doesn't mention any initial apples before filling. Maybe we need to assume that Mara had 8 apples initially in each crate? But there's only one crate mentioned here. Wait, no, the first sentence says \"A crate holds 8 apples.\" So maybe Mara has a single crate with 8 apples, and then fills another 7 crates?\n\nWait, this is confusing. Let me try to think again.\n\nOriginal problem:\n\n\"A crate holds 8 apples. Mara fills 7 crates, then gives away 12 apples. Her orchard has 57 trees. How many apples does Mara have now?\"\n\nSo first, there's a crate with 8 apples. Then Mara \"fills\" 7 crates. So maybe she starts by having some apples in the crates? Or perhaps she adds apples to each of the 7 crates?\n\nBut if there is only one crate mentioned initially, then maybe Mara has 8 apples in that single crate and fills another 6 or 7? Wait, but the problem says \"fills 7 crates\". So maybe she starts with some number of apples, then adds 12 apples to each of the 7 crates? But how many apples does she have initially?\n\nWait, perhaps we need to assume that Mara has a certain amount of apples and fills up the crates. Let me think.\n\nAlternatively, maybe \"fills\" means that she gives away 8 apples per crate? No, because she says \"gives away 12 apples\". Wait, no, the problem says \"Mara fills 7 crates, then gives away 12 apples.\" So first, she fills up the crates (adding apples), and then gives away 12 apples. But how many apples does she have initially?\n\nWait, maybe we need to consider that when she fills the crates, she is adding apples to them. Let me think of it as:\n\nOriginal crate: 8 apples.\n\nThen Mara fills 7 crates. So if each crate originally had 8 apples, then filling them would mean adding more? But there's only one crate mentioned here. Wait, maybe Mara has multiple crates?\n\nWait, the problem says \"fills 7 crates\". Maybe she starts with some number of apples and adds to each of the 7 crates. Let me try to think of it as:\n\nLet’s assume that initially, Mara had some apples in her hands, then filled up 7 crates (which would be adding apples to them). Then gave away 12 apples.\n\nBut we need more information. Wait, maybe there's a missing part here? Or perhaps the problem is designed so that when she fills 7 crates, she uses all the apples from those crates?\n\nWait, let me check again:\n\n\"A crate holds 8 apples. Mara fills 7 crates, then gives away 12 apples.\"\n\nSo first, there are 7 crates. Each has 8 apples? Or maybe each of the 7 crates is filled with some apples? But how many apples does she have?\n\nWait, perhaps we need to assume that when she fills the crates, she adds apples to them. Let me think of it as:\n\nLet’s say Mara starts with X apples. Then she fills 7 crates, meaning she adds apples to each of those 7 crates. So if initially, each crate has 8 apples, then adding more? But how many?\n\nAlternatively, maybe the problem is that there are 7 crates, and each one originally had 8 apples, so total apples in all crates would be 56. Then Mara gives away 12 apples, so she now has 56 - 12 = 44 apples? But then why mention the orchard having 57 trees?\n\nWait, maybe there's a translation issue or something. Let me check again:\n\n\"A crate holds 8 apples. Mara fills 7 crates, then gives away 12 apples.\"\n\nSo first, there is a crate with 8 apples. Then she fills 7 crates. So perhaps she starts by having some apples in the crates? Or maybe she has to fill them up?\n\nAlternatively, maybe \"fills\" means that she adds apples to each of the 7 crates. Let me think: if initially, each crate had 8 apples, then filling them would mean adding more? But how many?\n\nWait, perhaps there's a misunderstanding here. Maybe Mara starts with some number of apples and fills up 7 crates (i.e., gives away those apples), but that doesn't make sense because she says \"fills\" first.\n\nAlternatively, maybe the problem is in another language, and \"fills\" means something else? Or maybe it's a translation error?\n\nWait, let me think again. The problem says: Mara fills 7 crates. So perhaps she has to fill up those 7 crates with apples. But how many apples does she have initially?\n\nBut since the problem doesn't mention any initial apples before filling, maybe we need to assume that when she fills the crates, she uses all the apples from them? Or maybe there's a different approach.\n\nWait, perhaps the answer is simply: starting with 8 apples in each crate (so total apples would be 7*8=56), then gives away 12 apples, so now she has 56-12=44. But why mention the orchard? Maybe that's a distractor?\n\nAlternatively, maybe there was more information missing. Let me check again:\n\n\"A crate holds 8 apples. Mara fills 7 crates, then gives away 12 apples. Her orchard has 57 trees.\"\n\nSo perhaps \"fills\" refers to adding apples to the existing ones? But if there's only one crate mentioned initially, maybe she starts with some apples and adds to each of the 7?\n\nWait, this is getting too confusing. Let me try to think of it as:\n\nTotal apples in the orchard: 57 trees. Each tree has... Well, maybe not relevant here.\n\nBut the question is about Mara's apples. So perhaps we need to find out how many apples she had before filling and then after?\n\nWait, but if there's no mention of initial apples, maybe it's a trick question where \"fills\" means that she gives away 12 apples? But that contradicts with giving away 12 apples.\n\nAlternatively, maybe the problem is in another language, and \"fills\" refers to something else. For example, maybe \"fills\" means that she adds apples to each of the 7 crates, so starting from zero, adding 8 apples per crate for 7? But then total would be 56, then gives away 12, so 44.\n\nAlternatively, if Mara starts with some number of apples and fills up 7 crates (i.e., adds apples to them), but we don't know how many she had initially. However, since the problem doesn't mention any initial apples, maybe it's implied that she started with zero? But then giving away 12 would make sense.\n\nBut if Mara starts with zero apples and fills up 7 crates (adding 8 each), then total apples after filling would be 56, then gives away 12, so 44. Then the orchard has 57 trees, which is unrelated to apples.\n\nAlternatively, maybe there's a different interpretation. Let me think again:\n\n\"A crate holds 8 apples.\" So initially, there is one crate with 8 apples. Mara fills 7 crates. So she adds 6 more apples to each of the 7 crates? Wait, but if she fills 7 crates, does that mean adding 12 apples total? Because 7 crates * 12 apples per crate would be 84.",
+          "extracted": null,
+          "extraction": "truncated",
+          "streamMarks": [
+            [
+              314,
+              32
+            ],
+            [
+              547,
+              64
+            ],
+            [
+              772,
+              96
+            ],
+            [
+              994,
+              128
+            ],
+            [
+              1219,
+              160
+            ],
+            [
+              1460,
+              192
+            ],
+            [
+              1693,
+              224
+            ],
+            [
+              1926,
+              256
+            ],
+            [
+              2160,
+              288
+            ],
+            [
+              2392,
+              320
+            ],
+            [
+              2618,
+              352
+            ],
+            [
+              2840,
+              384
+            ],
+            [
+              3061,
+              416
+            ],
+            [
+              3294,
+              448
+            ],
+            [
+              3527,
+              480
+            ],
+            [
+              3761,
+              512
+            ],
+            [
+              3995,
+              544
+            ],
+            [
+              4231,
+              576
+            ],
+            [
+              4464,
+              608
+            ],
+            [
+              4690,
+              640
+            ],
+            [
+              4914,
+              672
+            ],
+            [
+              5147,
+              704
+            ],
+            [
+              5383,
+              736
+            ],
+            [
+              5621,
+              768
+            ],
+            [
+              5857,
+              800
+            ],
+            [
+              6098,
+              832
+            ],
+            [
+              6358,
+              864
+            ],
+            [
+              6614,
+              896
+            ],
+            [
+              6870,
+              928
+            ],
+            [
+              7138,
+              960
+            ],
+            [
+              7404,
+              992
+            ],
+            [
+              7671,
+              1024
+            ],
+            [
+              7935,
+              1056
+            ],
+            [
+              8200,
+              1088
+            ],
+            [
+              8453,
+              1120
+            ],
+            [
+              8707,
+              1152
+            ],
+            [
+              8967,
+              1184
+            ],
+            [
+              9235,
+              1216
+            ],
+            [
+              9503,
+              1248
+            ],
+            [
+              9770,
+              1280
+            ],
+            [
+              10036,
+              1312
+            ],
+            [
+              10295,
+              1344
+            ],
+            [
+              10553,
+              1376
+            ],
+            [
+              10815,
+              1408
+            ],
+            [
+              11085,
+              1440
+            ],
+            [
+              11354,
+              1472
+            ],
+            [
+              11624,
+              1504
+            ],
+            [
+              11894,
+              1536
+            ],
+            [
+              12155,
+              1568
+            ],
+            [
+              12415,
+              1600
+            ],
+            [
+              12680,
+              1632
+            ],
+            [
+              12951,
+              1664
+            ],
+            [
+              13225,
+              1696
+            ],
+            [
+              13502,
+              1728
+            ],
+            [
+              13797,
+              1760
+            ],
+            [
+              14082,
+              1792
+            ],
+            [
+              14363,
+              1824
+            ],
+            [
+              14652,
+              1856
+            ],
+            [
+              14974,
+              1888
+            ],
+            [
+              15303,
+              1920
+            ],
+            [
+              15628,
+              1952
+            ],
+            [
+              15940,
+              1984
+            ],
+            [
+              16221,
+              2016
+            ],
+            [
+              16489,
+              2046
+            ]
+          ],
+          "promptTokens": 69
+        }
+      ],
+      "runtime": {
+        "modelId": "qwen3-0.6b",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "qwen3"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 2,
+      "horseId": "llama32_1b",
+      "name": "Llama 3.2 1B",
+      "accuracy": 0.5,
+      "clears": 6,
+      "fences": 12,
+      "faults": 24,
+      "partial": 6,
+      "tokens": 5266,
+      "avgLatencyMs": 4054,
+      "judgeScore": 291.208,
+      "finalTimeSeconds": 48.65,
+      "tasks": [
+        {
+          "taskId": "LOGIC_TASK_1",
+          "latencyMs": 1001,
+          "accuracy": 1,
+          "score": 14.985,
+          "output": "## Step 1: First, we need to compute 45 plus 14.\nTo do this, we simply add the two numbers together.\n\n## Step 2: Add 45 and 14.\n45 + 14 = 59\n\n## Step 3: Next, we subtract 2 from the result of step 2.\nWe will now perform the subtraction operation.\n\n## Step 4: Subtract 2 from 59.\n59 - 2 = 57\n\nThe final answer is: $\\boxed{57}$",
+          "ttftMs": 57,
+          "completionTokens": 107,
+          "tokensPerSec": 112.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "57",
+          "extraction": "boxed",
+          "streamMarks": [
+            [
+              346,
+              32
+            ],
+            [
+              634,
+              64
+            ],
+            [
+              907,
+              96
+            ],
+            [
+              1001,
+              106
+            ]
+          ],
+          "promptTokens": 45
+        },
+        {
+          "taskId": "LOGIC_TASK_2",
+          "latencyMs": 1200,
+          "accuracy": 0,
+          "score": 0,
+          "output": "## Step 1: Multiply 4 by 48\nFirst, we need to multiply 4 by 48. This means we have to perform the multiplication operation.\n\n## Step 2: Calculate the product of 4 and 48\nThe product of 4 and 48 is calculated as follows:\n4 * 40 = 160\nThen,\n4 * 8 = 32\n\n## Step 3: Add 14 to the result\nNow, we need to add 14 to the result from step 2.\nSo, we have:\n160 + 14 = 174\n\nThe final answer is: $\\boxed{174}$",
+          "ttftMs": 40,
+          "completionTokens": 132,
+          "tokensPerSec": 112.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "174",
+          "extraction": "boxed",
+          "streamMarks": [
+            [
+              311,
+              32
+            ],
+            [
+              596,
+              64
+            ],
+            [
+              880,
+              96
+            ],
+            [
+              1164,
+              128
+            ],
+            [
+              1200,
+              131
+            ]
+          ],
+          "promptTokens": 45
+        },
+        {
+          "taskId": "LOGIC_TASK_3",
+          "latencyMs": 89,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 45",
+          "ttftMs": 41,
+          "completionTokens": 6,
+          "tokensPerSec": 104.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "45",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              89,
+              5
+            ]
+          ],
+          "promptTokens": 44
+        },
+        {
+          "taskId": "LOGIC_TASK_4",
+          "latencyMs": 75,
+          "accuracy": 1,
+          "score": 200,
+          "output": "ANSWER: 73",
+          "ttftMs": 28,
+          "completionTokens": 6,
+          "tokensPerSec": 106.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "73",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              75,
+              5
+            ]
+          ],
+          "promptTokens": 44
+        },
+        {
+          "taskId": "LOGIC_TASK_5",
+          "latencyMs": 744,
+          "accuracy": 1,
+          "score": 20.161,
+          "output": "## Step 1: First, we need to add 14 to 22.\n22 + 14 = 36.\n\n## Step 2: Next, we multiply the result by 5.\n36 * 5 = 180.\n\n## Step 3: Finally, we subtract 1 from the result.\n180 - 1 = 179.\n\nThe final answer is: $\\boxed{179}$",
+          "ttftMs": 40,
+          "completionTokens": 82,
+          "tokensPerSec": 115.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "179",
+          "extraction": "boxed",
+          "streamMarks": [
+            [
+              314,
+              32
+            ],
+            [
+              588,
+              64
+            ],
+            [
+              743,
+              81
+            ]
+          ],
+          "promptTokens": 55
+        },
+        {
+          "taskId": "LOGIC_TASK_6",
+          "latencyMs": 778,
+          "accuracy": 1,
+          "score": 19.28,
+          "output": "## Step 1: First, we need to add 2 to 29.\n29 + 2 = 31.\n\n## Step 2: Next, we multiply the result by 4.\n31 * 4 = 124.\n\n## Step 3: Finally, we subtract 13 from the previous result.\n124 - 13 = 111.\n\nThe final answer is: $\\boxed{111}$",
+          "ttftMs": 41,
+          "completionTokens": 83,
+          "tokensPerSec": 111.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "111",
+          "extraction": "boxed",
+          "streamMarks": [
+            [
+              322,
+              32
+            ],
+            [
+              608,
+              64
+            ],
+            [
+              778,
+              82
+            ]
+          ],
+          "promptTokens": 55
+        },
+        {
+          "taskId": "LOGIC_TASK_7",
+          "latencyMs": 763,
+          "accuracy": 1,
+          "score": 19.659,
+          "output": "## Step 1: First, we need to add 13 to 11.\n11 + 13 = 24.\n\n## Step 2: Next, we multiply the result by 3.\n24 * 3 = 72.\n\n## Step 3: Finally, we subtract 29 from the previous result.\n72 - 29 = 43.\n\nThe final answer is: $\\boxed{43}$",
+          "ttftMs": 39,
+          "completionTokens": 83,
+          "tokensPerSec": 113.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "43",
+          "extraction": "boxed",
+          "streamMarks": [
+            [
+              319,
+              32
+            ],
+            [
+              603,
+              64
+            ],
+            [
+              763,
+              82
+            ]
+          ],
+          "promptTokens": 55
+        },
+        {
+          "taskId": "LOGIC_TASK_8",
+          "latencyMs": 876,
+          "accuracy": 1,
+          "score": 17.123,
+          "output": "## Step 1: First, we need to add 16 to 17.\nThe sum of 17 and 16 is 33.\n\n## Step 2: Next, we multiply the result by 3.\nMultiplying 33 by 3 gives us 99.\n\n## Step 3: Finally, we subtract 15 from the previous result.\nSubtracting 15 from 99 gives us 84.\n\nThe final answer is: $\\boxed{84}$",
+          "ttftMs": 42,
+          "completionTokens": 96,
+          "tokensPerSec": 113.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "84",
+          "extraction": "boxed",
+          "streamMarks": [
+            [
+              306,
+              32
+            ],
+            [
+              589,
+              64
+            ],
+            [
+              876,
+              95
+            ]
+          ],
+          "promptTokens": 55
+        },
+        {
+          "taskId": "LOGIC_TASK_9",
+          "latencyMs": 3943,
+          "accuracy": 0,
+          "score": 0,
+          "output": "## Step 1: Calculate the initial number of passengers after the first stop.\nThe train starts with 24 passengers and loses 7 at the first stop, so it has 24 - 7 = 17 passengers.\n\n## Step 2: Determine the number of passengers after the second stop.\nAt the second stop, the number of passengers doubles. So, if there were x passengers before this stop, there would be 2x after this stop. Since we don't know the exact number of passengers before this stop, let's represent it as y for now.\n\n## Step 3: Express the relationship between the initial and final number of passengers.\nWe can express the situation at the second stop in terms of x (the number of passengers before the second stop) and y (the number of passengers after the first stop). We know that after the second stop, there are 2x passengers. Since we don't know how many were on the train initially, let's represent it as z for now.\n\n## Step 4: Formulate an equation based on the information given.\nWe can set up an equation to find out how many passengers were on the train before the second stop (z). We know that after the first stop, there are 17 passengers. So, we have y = 17 and z = 2y.\n\n## Step 5: Solve for z in terms of y.\nWe can substitute y from the equation y = 17 into z = 2y to get z = 2(17) = 34.\n\n## Step 6: Calculate the total number of passengers after the second stop using the value of z.\nNow that we know there are 34 passengers before the second stop, and the train has 7 cars, we can calculate the final number of passengers. Since each car holds 7 passengers, the total number of passengers is 7 * 34.\n\n## Step 7: Calculate the final number of passengers on the train.\nThe calculation for the final number of passengers is 7 * 34 = 238.\n\nThe final answer is: $\\boxed{238}$",
+          "ttftMs": 55,
+          "completionTokens": 430,
+          "tokensPerSec": 110.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "238",
+          "extraction": "boxed",
+          "streamMarks": [
+            [
+              333,
+              32
+            ],
+            [
+              619,
+              64
+            ],
+            [
+              904,
+              96
+            ],
+            [
+              1174,
+              128
+            ],
+            [
+              1448,
+              160
+            ],
+            [
+              1742,
+              192
+            ],
+            [
+              2038,
+              224
+            ],
+            [
+              2339,
+              256
+            ],
+            [
+              2638,
+              288
+            ],
+            [
+              2930,
+              320
+            ],
+            [
+              3216,
+              352
+            ],
+            [
+              3513,
+              384
+            ],
+            [
+              3812,
+              416
+            ],
+            [
+              3943,
+              429
+            ]
+          ],
+          "promptTokens": 81
+        },
+        {
+          "taskId": "LOGIC_TASK_10",
+          "latencyMs": 18938,
+          "accuracy": 0,
+          "score": 0,
+          "output": "## Step 1: Calculate how many apples Mara had initially.\nMara starts with 13 apples.\n\n## Step 2: Determine how many apples Mara gave away.\nMara gives away 15 apples.\n\n## Step 3: Calculate how many apples Mara has left after giving some away.\nApples left = Initial apples - Apples given away = 13 - 15 = -2\n\n## Step 4: Since the number of apples cannot be negative, we need to re-evaluate our understanding of the problem. Let's correct this by assuming that Mara gave away all the apples she had initially and then some more.\nMara starts with 13 apples.\n\n## Step 5: Calculate how many apples Mara has after giving some away.\nApples given away = Initial apples - Apples left over in the first crate = 13 - 7 = 6\n\n## Step 6: Now, let's calculate how many apples Mara has now. We know that she gave away all the apples from the first 7 crates and then some more.\nMara gives away 15 apples.\n\n## Step 7: Calculate how many apples Mara has after giving some away in the second crate.\nApples left over = Apples given away - Apples given to the orchard = 6 - 15 = -9\n\n## Step 8: Since the number of apples cannot be negative, we need to re-evaluate our understanding of the problem. Let's correct this by assuming that Mara gave away all the apples she had initially and then some more.\nMara starts with 13 apples.\n\n## Step 9: Calculate how many apples Mara has after giving some away in the second crate.\nApples given away = Initial apples - Apples left over in the first crate = 13 - 7 = 6\n\n## Step 10: Now, let's calculate how many apples Mara has now. We know that she gave away all the apples from the first 7 crates and then some more.\nMara gives away 15 apples.\n\n## Step 11: Calculate how many apples Mara has after giving some away in the second crate.\nApples left over = Apples given away - Apples given to the orchard = 6 - 15 = -9\n\n## Step 12: Since the number of apples cannot be negative, we need to re-evaluate our understanding of the problem. Let's correct this by assuming that Mara gave away all the apples she had initially and then some more.\nMara starts with 13 apples.\n\n## Step 13: Calculate how many apples Mara has after giving some away in the second crate.\nApples given away = Initial apples - Apples left over in the first crate = 13 - 7 = 6\n\n## Step 14: Now, let's calculate how many apples Mara has now. We know that she gave away all the apples from the first 7 crates and then some more.\nMara gives away 15 apples.\n\n## Step 15: Calculate how many apples Mara has after giving some away in the second crate.\nApples left over = Apples given away - Apples given to the orchard = 6 - 15 = -9\n\n## Step 16: Since the number of apples cannot be negative, we need to re-evaluate our understanding of the problem. Let's correct this by assuming that Mara gave away all the apples she had initially and then some more.\nMara starts with 13 apples.\n\n## Step 17: Calculate how many apples Mara has after giving some away in the second crate.\nApples given away = Initial apples - Apples left over in the first crate = 13 - 7 = 6\n\n## Step 18: Now, let's calculate how many apples Mara has now. We know that she gave away all the apples from the first 7 crates and then some more.\nMara gives away 15 apples.\n\n## Step 19: Calculate how many apples Mara has after giving some away in the second crate.\nApples left over = Apples given away - Apples given to the orchard = 6 - 15 = -9\n\n## Step 20: Since the number of apples cannot be negative, we need to re-evaluate our understanding of the problem. Let's correct this by assuming that Mara gave away all the apples she had initially and then some more.\nMara starts with 13 apples.\n\n## Step 21: Calculate how many apples Mara has after giving some away in the second crate.\nApples given away = Initial apples - Apples left over in the first crate = 13 - 7 = 6\n\n## Step 22: Now, let's calculate how many apples Mara has now. We know that she gave away all the apples from the first 7 crates and then some more.\nMara gives away 15 apples.\n\n## Step 23: Calculate how many apples Mara has after giving some away in the second crate.\nApples left over = Apples given away - Apples given to the orchard = 6 - 15 = -9\n\n## Step 24: Since the number of apples cannot be negative, we need to re-evaluate our understanding of the problem. Let's correct this by assuming that Mara gave away all the apples she had initially and then some more.\nMara starts with 13 apples.\n\n## Step 25: Calculate how many apples Mara has after giving some away in the second crate.\nApples given away = Initial apples - Apples left over in the first crate = 13 - 7 = 6\n\n## Step 26: Now, let's calculate how many apples Mara has now. We know that she gave away all the apples from the first 7 crates and then some more.\nMara gives away 15 apples.\n\n## Step 27: Calculate how many apples Mara has after giving some away in the second crate.\nApples left over = Apples given away - Apples given to the orchard = 6 - 15 = -9\n\n## Step 28: Since the number of apples cannot be negative, we need to re-evaluate our understanding of the problem. Let's correct this by assuming that Mara gave away all the apples she had initially and then some more.\nMara starts with 13 apples.\n\n## Step 29: Calculate how many apples Mara has after giving some away in the second crate.\nApples given away = Initial apples - Apples left over in the first crate = 13 - 7 = 6\n\n## Step 30: Now, let's calculate how many apples Mara has now. We know that she gave away all the apples from the first 7 crates and then some more.\nMara gives away 15 apples.\n\n## Step 31: Calculate how many apples Mara has after giving some away in the second crate.\nApples left over = Apples given away - Apples given to the orchard = 6 - 15 = -9\n\n## Step 32: Since the number of apples cannot be negative, we need to re-evaluate our understanding of the problem. Let's correct this by assuming that Mara gave away all the apples she had initially and then some more.\nMara starts with 13 apples.\n\n## Step 33: Calculate how many apples Mara has after giving some away in the second crate.\nApples given away = Initial apples - Apples left over in the first crate = 13 - 7 = 6\n\n## Step 34: Now, let's calculate how many apples Mara has now. We know that she gave away all the apples from the first 7 crates and then some more.\nMara gives away 15 apples.\n\n## Step 35: Calculate how many apples Mara has after giving some away in the second crate.\nApples left over = Apples given away - Apples given to the orchard = 6 - 15 = -9\n\n## Step 36: Since the number of apples cannot be negative, we need to re-evaluate our understanding of the problem. Let's correct this by assuming that Mara gave away all the apples she had initially and then some more.\nMara starts with 13 apples.\n\n## Step 37: Calculate how many apples Mara has after giving some away in the second crate.\nApples given away = Initial apples - Apples left over in the first crate = 13 - 7 = 6\n\n## Step 38: Now, let's calculate how many apples Mara has now. We know that she gave away all the apples from the first 7 crates and then some more.\nMara gives away 15 apples.\n\n## Step 39: Calculate how many apples Mara has after giving some away in the second crate.\nApples left over = Apples given away - Apples given to the orchard = 6 - 15 = -9\n\n## Step 40: Since the number of apples cannot be negative, we need to re-evaluate our understanding of the problem. Let's correct this by assuming that Mara gave away all the apples she had initially and then some more.\nMara starts with 13 apples.\n\n## Step 41: Calculate how many apples Mara has after giving some away in the second crate.\nApples given away = Initial apples - Apples left over in the first crate = 13 - 7 = 6\n\n## Step 42: Now, let's calculate how many apples Mara has now. We know that she gave away all the apples from the first 7 crates and then some more.\nMara gives away 15 apples.\n\n## Step 43: Calculate how many apples Mara has after giving some away in the second crate.\nApples left over = Apples given away - Apples given to the orchard = 6 - 15 = -9\n\n## Step 44: Since the number of apples cannot be negative, we need to re-evaluate our understanding of the problem. Let's correct this by assuming that Mara gave away all the apples she had initially",
+          "ttftMs": 42,
+          "completionTokens": 2048,
+          "tokensPerSec": 108.3,
+          "finishReason": "length",
+          "truncated": true,
+          "extracted": null,
+          "extraction": "truncated",
+          "streamMarks": [
+            [
+              320,
+              32
+            ],
+            [
+              605,
+              64
+            ],
+            [
+              881,
+              96
+            ],
+            [
+              1153,
+              128
+            ],
+            [
+              1436,
+              160
+            ],
+            [
+              1728,
+              192
+            ],
+            [
+              2024,
+              224
+            ],
+            [
+              2321,
+              256
+            ],
+            [
+              2617,
+              288
+            ],
+            [
+              2901,
+              320
+            ],
+            [
+              3185,
+              352
+            ],
+            [
+              3484,
+              384
+            ],
+            [
+              3784,
+              416
+            ],
+            [
+              4086,
+              448
+            ],
+            [
+              4391,
+              480
+            ],
+            [
+              4687,
+              512
+            ],
+            [
+              4979,
+              544
+            ],
+            [
+              5279,
+              576
+            ],
+            [
+              5584,
+              608
+            ],
+            [
+              5887,
+              640
+            ],
+            [
+              6193,
+              672
+            ],
+            [
+              6494,
+              704
+            ],
+            [
+              6770,
+              736
+            ],
+            [
+              7053,
+              768
+            ],
+            [
+              7347,
+              800
+            ],
+            [
+              7643,
+              832
+            ],
+            [
+              7942,
+              864
+            ],
+            [
+              8241,
+              896
+            ],
+            [
+              8521,
+              928
+            ],
+            [
+              8798,
+              960
+            ],
+            [
+              9122,
+              992
+            ],
+            [
+              9416,
+              1024
+            ],
+            [
+              9710,
+              1056
+            ],
+            [
+              10005,
+              1088
+            ],
+            [
+              10297,
+              1120
+            ],
+            [
+              10581,
+              1152
+            ],
+            [
+              10872,
+              1184
+            ],
+            [
+              11171,
+              1216
+            ],
+            [
+              11470,
+              1248
+            ],
+            [
+              11768,
+              1280
+            ],
+            [
+              12066,
+              1312
+            ],
+            [
+              12351,
+              1344
+            ],
+            [
+              12637,
+              1376
+            ],
+            [
+              12934,
+              1408
+            ],
+            [
+              13234,
+              1440
+            ],
+            [
+              13535,
+              1472
+            ],
+            [
+              13835,
+              1504
+            ],
+            [
+              14126,
+              1536
+            ],
+            [
+              14411,
+              1568
+            ],
+            [
+              14702,
+              1600
+            ],
+            [
+              15003,
+              1632
+            ],
+            [
+              15308,
+              1664
+            ],
+            [
+              15614,
+              1696
+            ],
+            [
+              15920,
+              1728
+            ],
+            [
+              16210,
+              1760
+            ],
+            [
+              16504,
+              1792
+            ],
+            [
+              16809,
+              1824
+            ],
+            [
+              17114,
+              1856
+            ],
+            [
+              17423,
+              1888
+            ],
+            [
+              17731,
+              1920
+            ],
+            [
+              18028,
+              1952
+            ],
+            [
+              18323,
+              1984
+            ],
+            [
+              18629,
+              2016
+            ],
+            [
+              18938,
+              2048
+            ]
+          ],
+          "promptTokens": 69
+        },
+        {
+          "taskId": "LOGIC_TASK_11",
+          "latencyMs": 1314,
+          "accuracy": 0,
+          "score": 0,
+          "output": "## Step 1: Calculate the total number of apples Mara initially had.\nMara starts with 13 apples.\n\n## Step 2: Determine how many apples Mara gave away.\nMara gives away 2 apples.\n\n## Step 3: Calculate the remaining number of apples Mara has after giving some away.\nRemaining apples = Initial apples - Apples given away = 13 - 2 = 11\n\n## Step 4: Calculate the total number of apples Mara has now, including what she still has and what her orchard has.\nMara's current apples = Remaining apples + Apples from the orchard = 11 + 58 = 69\n\nThe final answer is: $\\boxed{69}$",
+          "ttftMs": 49,
+          "completionTokens": 145,
+          "tokensPerSec": 113.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "69",
+          "extraction": "boxed",
+          "streamMarks": [
+            [
+              330,
+              32
+            ],
+            [
+              622,
+              64
+            ],
+            [
+              899,
+              96
+            ],
+            [
+              1169,
+              128
+            ],
+            [
+              1314,
+              144
+            ]
+          ],
+          "promptTokens": 69
+        },
+        {
+          "taskId": "LOGIC_TASK_12",
+          "latencyMs": 18924,
+          "accuracy": 0,
+          "score": 0,
+          "output": "## Step 1: Calculate how many apples Mara had initially.\nMara starts with 8 apples.\n\n## Step 2: Determine how many apples Mara gave away.\nMara gives away 12 apples.\n\n## Step 3: Calculate how many apples Mara has left after giving some away.\nApples left = Initial apples - Apples given away = 8 - 12 = -4\n\n## Step 4: Since the number of apples cannot be negative, we need to re-evaluate our understanding of the problem. Let's correct this by assuming that Mara gave away all the apples she had initially and then some more.\nMara starts with 8 apples.\n\n## Step 5: Calculate how many apples Mara has after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 6: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 7: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 8: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 9: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 10: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 11: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 12: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 13: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 14: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 15: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 16: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 17: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 18: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 19: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 20: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 21: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 22: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 23: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 24: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 25: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 26: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 27: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 28: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 29: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 30: Calculate how many apples Mara has now after filling 7 crates and giving some away.\nApples filled = Initial apples - Apples given away = 8 - 12 = -4\nSo, Mara fills 7 crates but gives away all the apples she had initially. This means we need to add back the apples she gave away.\n\n## Step 31: Calculate how many apples Mara has now after filling 7",
+          "ttftMs": 41,
+          "completionTokens": 2048,
+          "tokensPerSec": 108.4,
+          "finishReason": "length",
+          "truncated": true,
+          "extracted": null,
+          "extraction": "truncated",
+          "streamMarks": [
+            [
+              319,
+              32
+            ],
+            [
+              605,
+              64
+            ],
+            [
+              891,
+              96
+            ],
+            [
+              1180,
+              128
+            ],
+            [
+              1466,
+              160
+            ],
+            [
+              1745,
+              192
+            ],
+            [
+              2031,
+              224
+            ],
+            [
+              2328,
+              256
+            ],
+            [
+              2625,
+              288
+            ],
+            [
+              2921,
+              320
+            ],
+            [
+              3219,
+              352
+            ],
+            [
+              3507,
+              384
+            ],
+            [
+              3794,
+              416
+            ],
+            [
+              4096,
+              448
+            ],
+            [
+              4400,
+              480
+            ],
+            [
+              4704,
+              512
+            ],
+            [
+              5007,
+              544
+            ],
+            [
+              5302,
+              576
+            ],
+            [
+              5590,
+              608
+            ],
+            [
+              5885,
+              640
+            ],
+            [
+              6192,
+              672
+            ],
+            [
+              6500,
+              704
+            ],
+            [
+              6790,
+              736
+            ],
+            [
+              7080,
+              768
+            ],
+            [
+              7362,
+              800
+            ],
+            [
+              7640,
+              832
+            ],
+            [
+              7933,
+              864
+            ],
+            [
+              8227,
+              896
+            ],
+            [
+              8520,
+              928
+            ],
+            [
+              8815,
+              960
+            ],
+            [
+              9104,
+              992
+            ],
+            [
+              9389,
+              1024
+            ],
+            [
+              9690,
+              1056
+            ],
+            [
+              9989,
+              1088
+            ],
+            [
+              10284,
+              1120
+            ],
+            [
+              10579,
+              1152
+            ],
+            [
+              10874,
+              1184
+            ],
+            [
+              11158,
+              1216
+            ],
+            [
+              11443,
+              1248
+            ],
+            [
+              11741,
+              1280
+            ],
+            [
+              12041,
+              1312
+            ],
+            [
+              12341,
+              1344
+            ],
+            [
+              12641,
+              1376
+            ],
+            [
+              12932,
+              1408
+            ],
+            [
+              13218,
+              1440
+            ],
+            [
+              13512,
+              1472
+            ],
+            [
+              13810,
+              1504
+            ],
+            [
+              14111,
+              1536
+            ],
+            [
+              14412,
+              1568
+            ],
+            [
+              14712,
+              1600
+            ],
+            [
+              15002,
+              1632
+            ],
+            [
+              15297,
+              1664
+            ],
+            [
+              15601,
+              1696
+            ],
+            [
+              15905,
+              1728
+            ],
+            [
+              16209,
+              1760
+            ],
+            [
+              16514,
+              1792
+            ],
+            [
+              16807,
+              1824
+            ],
+            [
+              17098,
+              1856
+            ],
+            [
+              17404,
+              1888
+            ],
+            [
+              17710,
+              1920
+            ],
+            [
+              18021,
+              1952
+            ],
+            [
+              18332,
+              1984
+            ],
+            [
+              18632,
+              2016
+            ],
+            [
+              18922,
+              2048
+            ]
+          ],
+          "promptTokens": 69
+        }
+      ],
+      "runtime": {
+        "modelId": "llama-3.2-1b-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "llama"
+      },
+      "pedigree": {
+        "bloodline": "Llama",
+        "stable": "Meta AI",
+        "silks": {
+          "primary": "#0064e0",
+          "secondary": "#ffffff"
+        }
+      }
+    },
+    {
+      "position": 3,
+      "horseId": "qwen25_05b",
+      "name": "Qwen 2.5 0.5B",
+      "accuracy": 0.42,
+      "clears": 5,
+      "fences": 12,
+      "faults": 28,
+      "partial": 5,
+      "tokens": 715,
+      "avgLatencyMs": 405,
+      "judgeScore": 286.421,
+      "finalTimeSeconds": 4.86,
+      "tasks": [
+        {
+          "taskId": "LOGIC_TASK_1",
+          "latencyMs": 76,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 53",
+          "ttftMs": 29,
+          "completionTokens": 7,
+          "tokensPerSec": 127.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "53",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              76,
+              6
+            ]
+          ],
+          "promptTokens": 66
+        },
+        {
+          "taskId": "LOGIC_TASK_2",
+          "latencyMs": 75,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 260",
+          "ttftMs": 27,
+          "completionTokens": 8,
+          "tokensPerSec": 145.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "260",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              75,
+              7
+            ]
+          ],
+          "promptTokens": 66
+        },
+        {
+          "taskId": "LOGIC_TASK_3",
+          "latencyMs": 63,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 55",
+          "ttftMs": 23,
+          "completionTokens": 7,
+          "tokensPerSec": 150,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "55",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              63,
+              6
+            ]
+          ],
+          "promptTokens": 65
+        },
+        {
+          "taskId": "LOGIC_TASK_4",
+          "latencyMs": 59,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 63",
+          "ttftMs": 18,
+          "completionTokens": 7,
+          "tokensPerSec": 146.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "63",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              59,
+              6
+            ]
+          ],
+          "promptTokens": 64
+        },
+        {
+          "taskId": "LOGIC_TASK_5",
+          "latencyMs": 65,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 83",
+          "ttftMs": 23,
+          "completionTokens": 7,
+          "tokensPerSec": 142.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "83",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              65,
+              6
+            ]
+          ],
+          "promptTokens": 76
+        },
+        {
+          "taskId": "LOGIC_TASK_6",
+          "latencyMs": 66,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 85",
+          "ttftMs": 24,
+          "completionTokens": 7,
+          "tokensPerSec": 142.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "85",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              66,
+              6
+            ]
+          ],
+          "promptTokens": 76
+        },
+        {
+          "taskId": "LOGIC_TASK_7",
+          "latencyMs": 64,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 60",
+          "ttftMs": 23,
+          "completionTokens": 7,
+          "tokensPerSec": 146.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "60",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              64,
+              6
+            ]
+          ],
+          "promptTokens": 77
+        },
+        {
+          "taskId": "LOGIC_TASK_8",
+          "latencyMs": 65,
+          "accuracy": 1,
+          "score": 230.769,
+          "output": "ANSWER: 84",
+          "ttftMs": 23,
+          "completionTokens": 7,
+          "tokensPerSec": 142.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "84",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              65,
+              6
+            ]
+          ],
+          "promptTokens": 77
+        },
+        {
+          "taskId": "LOGIC_TASK_9",
+          "latencyMs": 1166,
+          "accuracy": 1,
+          "score": 12.864,
+          "output": "To determine the current number of passengers on the train, we need to follow these steps:\n\n1. **Initial Number of Passengers**: The train starts with 24 passengers.\n\n2. **First Stop**:\n   - At the first stop, 7 passengers get off.\n   - At the same time, 14 passengers get on.\n   \n   So, the number of passengers after the first stop is:\n   \\[\n   24 - 7 + 14 = 31\n   \\]\n\n3. **Second Stop**:\n   - The number of passengers doubles at the second stop.\n   - Therefore, the new number of passengers is:\n   \\[\n   31 \\times 2 = 62\n   \\]\n\nThus, the current number of passengers on the train is \\(\\boxed{62}\\).",
+          "ttftMs": 29,
+          "completionTokens": 175,
+          "tokensPerSec": 153,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "62",
+          "extraction": "boxed",
+          "streamMarks": [
+            [
+              233,
+              32
+            ],
+            [
+              444,
+              64
+            ],
+            [
+              649,
+              96
+            ],
+            [
+              854,
+              128
+            ],
+            [
+              1066,
+              160
+            ],
+            [
+              1166,
+              174
+            ]
+          ],
+          "promptTokens": 102
+        },
+        {
+          "taskId": "LOGIC_TASK_10",
+          "latencyMs": 1076,
+          "accuracy": 1,
+          "score": 13.941,
+          "output": "To determine how many apples Mara has now, we need to follow these steps:\n\n1. Calculate the total number of apples Mara initially had.\n2. Subtract the number of apples she gave away from her initial amount.\n\nFirst, let's calculate the total number of apples Mara initially had:\n- Each crate holds 13 apples.\n- Mara filled 7 crates.\n- Therefore, the total number of apples is \\( 13 \\times 7 = 91 \\).\n\nNext, we subtract the number of apples she gave away from her initial amount:\n- Mara gave away 15 apples.\n- The remaining number of apples is \\( 91 - 15 = 76 \\).\n\nSo, the final answer is:\n\\[\n\\boxed{76}\n\\]",
+          "ttftMs": 24,
+          "completionTokens": 160,
+          "tokensPerSec": 151.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "76",
+          "extraction": "boxed",
+          "streamMarks": [
+            [
+              231,
+              32
+            ],
+            [
+              445,
+              64
+            ],
+            [
+              661,
+              96
+            ],
+            [
+              874,
+              128
+            ],
+            [
+              1076,
+              159
+            ]
+          ],
+          "promptTokens": 91
+        },
+        {
+          "taskId": "LOGIC_TASK_11",
+          "latencyMs": 1046,
+          "accuracy": 1,
+          "score": 14.34,
+          "output": "To determine how many apples Mara has now, we need to follow these steps:\n\n1. Calculate the total number of apples Mara initially had.\n2. Subtract the number of apples she gave away.\n\nFirst, let's calculate the initial number of apples:\n- Mara filled 9 crates with 13 apples each.\n\\[\n9 \\text{ crates} \\times 13 \\text{ apples/crate} = 117 \\text{ apples}\n\\]\n\nNext, we subtract the number of apples she gave away:\n- Mara gave away 2 apples.\n\\[\n117 \\text{ apples} - 2 \\text{ apples} = 115 \\text{ apples}\n\\]\n\nTherefore, the final answer is:\n\\[\n\\boxed{115}\n\\]",
+          "ttftMs": 24,
+          "completionTokens": 164,
+          "tokensPerSec": 159.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "115",
+          "extraction": "boxed",
+          "streamMarks": [
+            [
+              221,
+              32
+            ],
+            [
+              420,
+              64
+            ],
+            [
+              614,
+              96
+            ],
+            [
+              817,
+              128
+            ],
+            [
+              1020,
+              160
+            ],
+            [
+              1046,
+              163
+            ]
+          ],
+          "promptTokens": 90
+        },
+        {
+          "taskId": "LOGIC_TASK_12",
+          "latencyMs": 1034,
+          "accuracy": 1,
+          "score": 14.507,
+          "output": "To determine how many apples Mara has now, we need to follow these steps:\n\n1. Calculate the total number of apples Mara initially had.\n2. Subtract the number of apples she gave away from her initial amount.\n\nStep 1: Initial number of apples\nMara fills 7 crates with 8 apples each:\n\\[ 7 \\text{ crates} \\times 8 \\text{ apples/crate} = 56 \\text{ apples} \\]\n\nStep 2: Apples given away\nMara gives away 12 apples:\n\\[ 56 \\text{ apples} - 12 \\text{ apples} = 44 \\text{ apples} \\]\n\nTherefore, the final answer is:\n\\[\n\\boxed{44}\n\\]",
+          "ttftMs": 24,
+          "completionTokens": 159,
+          "tokensPerSec": 156.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "44",
+          "extraction": "boxed",
+          "streamMarks": [
+            [
+              225,
+              32
+            ],
+            [
+              434,
+              64
+            ],
+            [
+              636,
+              96
+            ],
+            [
+              842,
+              128
+            ],
+            [
+              1034,
+              158
+            ]
+          ],
+          "promptTokens": 90
+        }
+      ],
+      "runtime": {
+        "modelId": "qwen2.5-0.5b-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "qwen2"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 4,
+      "horseId": "smollm2_360m",
+      "name": "SmolLM2 360M",
+      "accuracy": 0,
+      "clears": 0,
+      "fences": 12,
+      "faults": 48,
+      "partial": 0,
+      "tokens": 233,
+      "avgLatencyMs": 130,
+      "judgeScore": 0,
+      "finalTimeSeconds": 1.56,
+      "tasks": [
+        {
+          "taskId": "LOGIC_TASK_1",
+          "latencyMs": 82,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 67",
+          "ttftMs": 29,
+          "completionTokens": 8,
+          "tokensPerSec": 132.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "67",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              82,
+              7
+            ]
+          ],
+          "promptTokens": 71
+        },
+        {
+          "taskId": "LOGIC_TASK_2",
+          "latencyMs": 88,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 560",
+          "ttftMs": 29,
+          "completionTokens": 9,
+          "tokensPerSec": 135.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "560",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              88,
+              8
+            ]
+          ],
+          "promptTokens": 72
+        },
+        {
+          "taskId": "LOGIC_TASK_3",
+          "latencyMs": 61,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Answer: 47",
+          "ttftMs": 27,
+          "completionTokens": 6,
+          "tokensPerSec": 147.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "47",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              61,
+              5
+            ]
+          ],
+          "promptTokens": 70
+        },
+        {
+          "taskId": "LOGIC_TASK_4",
+          "latencyMs": 78,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 104",
+          "ttftMs": 27,
+          "completionTokens": 9,
+          "tokensPerSec": 156.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "104",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              78,
+              8
+            ]
+          ],
+          "promptTokens": 69
+        },
+        {
+          "taskId": "LOGIC_TASK_5",
+          "latencyMs": 68,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 36",
+          "ttftMs": 25,
+          "completionTokens": 8,
+          "tokensPerSec": 162.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "36",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              68,
+              7
+            ]
+          ],
+          "promptTokens": 81
+        },
+        {
+          "taskId": "LOGIC_TASK_6",
+          "latencyMs": 64,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 56",
+          "ttftMs": 23,
+          "completionTokens": 8,
+          "tokensPerSec": 170.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "56",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              64,
+              7
+            ]
+          ],
+          "promptTokens": 81
+        },
+        {
+          "taskId": "LOGIC_TASK_7",
+          "latencyMs": 62,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 45",
+          "ttftMs": 23,
+          "completionTokens": 8,
+          "tokensPerSec": 179.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "45",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              62,
+              7
+            ]
+          ],
+          "promptTokens": 82
+        },
+        {
+          "taskId": "LOGIC_TASK_8",
+          "latencyMs": 59,
+          "accuracy": 0,
+          "score": 0,
+          "output": "ANSWER: 24",
+          "ttftMs": 21,
+          "completionTokens": 8,
+          "tokensPerSec": 184.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "24",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              59,
+              7
+            ]
+          ],
+          "promptTokens": 82
+        },
+        {
+          "taskId": "LOGIC_TASK_9",
+          "latencyMs": 257,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The total number of passengers is 24 + 14 = 38. Since there are 7 cars, the number of passengers on the train is 38 / 7 = 5.",
+          "ttftMs": 28,
+          "completionTokens": 44,
+          "tokensPerSec": 187.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "5",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              192,
+              32
+            ],
+            [
+              257,
+              43
+            ]
+          ],
+          "promptTokens": 107
+        },
+        {
+          "taskId": "LOGIC_TASK_10",
+          "latencyMs": 431,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Mara has a total of 13 + 7 = 20 apples. She gave away 15 apples, so she is left with 20 - 15 = 5 apples. Her orchard now has 88 - 5 = 83 trees. Therefore, Mara has a final answer of 5 apples and 83 trees.",
+          "ttftMs": 27,
+          "completionTokens": 78,
+          "tokensPerSec": 190.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "83",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              191,
+              32
+            ],
+            [
+              358,
+              64
+            ],
+            [
+              431,
+              77
+            ]
+          ],
+          "promptTokens": 99
+        },
+        {
+          "taskId": "LOGIC_TASK_11",
+          "latencyMs": 118,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Mara has a total of 13 + 9 = 22 apples.",
+          "ttftMs": 23,
+          "completionTokens": 19,
+          "tokensPerSec": 189.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "22",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              118,
+              18
+            ]
+          ],
+          "promptTokens": 98
+        },
+        {
+          "taskId": "LOGIC_TASK_12",
+          "latencyMs": 193,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Mara has 8 + (7 * 12) = 8 + 84 = 92 apples now.",
+          "ttftMs": 22,
+          "completionTokens": 28,
+          "tokensPerSec": 157.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "92",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              193,
+              27
+            ]
+          ],
+          "promptTokens": 98
+        }
+      ],
+      "runtime": {
+        "modelId": "smollm2-360m-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "llama"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 5,
+      "horseId": "gemma3_270m",
+      "name": "Gemma 3 270M",
+      "accuracy": 0,
+      "clears": 0,
+      "fences": 12,
+      "faults": 48,
+      "partial": 0,
+      "tokens": 388,
+      "avgLatencyMs": 287,
+      "judgeScore": 0,
+      "finalTimeSeconds": 3.44,
+      "tasks": [
+        {
+          "taskId": "LOGIC_TASK_1",
+          "latencyMs": 234,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```python\nresult = 45 + 14 - 2\nprint(result)\n```",
+          "ttftMs": 32,
+          "completionTokens": 23,
+          "tokensPerSec": 108.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "2",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              234,
+              22
+            ]
+          ],
+          "promptTokens": 47
+        },
+        {
+          "taskId": "LOGIC_TASK_2",
+          "latencyMs": 152,
+          "accuracy": 0,
+          "score": 0,
+          "output": "4 * 48 = 232\n",
+          "ttftMs": 36,
+          "completionTokens": 12,
+          "tokensPerSec": 94.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "232",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              152,
+              11
+            ]
+          ],
+          "promptTokens": 47
+        },
+        {
+          "taskId": "LOGIC_TASK_3",
+          "latencyMs": 170,
+          "accuracy": 0,
+          "score": 0,
+          "output": "13 + 20 + 2 = 33\n",
+          "ttftMs": 34,
+          "completionTokens": 15,
+          "tokensPerSec": 102.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "33",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              169,
+              14
+            ]
+          ],
+          "promptTokens": 46
+        },
+        {
+          "taskId": "LOGIC_TASK_4",
+          "latencyMs": 153,
+          "accuracy": 0,
+          "score": 0,
+          "output": "59 + 9 + 5 = 154",
+          "ttftMs": 30,
+          "completionTokens": 14,
+          "tokensPerSec": 105.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "154",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              153,
+              13
+            ]
+          ],
+          "promptTokens": 45
+        },
+        {
+          "taskId": "LOGIC_TASK_5",
+          "latencyMs": 525,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Okay, I understand. Let's start with 22 and add 14, then multiply the result by 5, and subtract 1.\n\nAnswer: 22 * 5 - 1 = 100 - 1 = 99\n",
+          "ttftMs": 36,
+          "completionTokens": 58,
+          "tokensPerSec": 116.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "99",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              327,
+              32
+            ],
+            [
+              525,
+              57
+            ]
+          ],
+          "promptTokens": 57
+        },
+        {
+          "taskId": "LOGIC_TASK_6",
+          "latencyMs": 440,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Okay, I understand. Let's start with 29 and add 2, then multiply the result by 4, then subtract 13.\n\nAnswer: 29 * 4 - 13 = 106 - 13 = 93\n",
+          "ttftMs": 27,
+          "completionTokens": 60,
+          "tokensPerSec": 142.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "93",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              254,
+              32
+            ],
+            [
+              440,
+              59
+            ]
+          ],
+          "promptTokens": 57
+        },
+        {
+          "taskId": "LOGIC_TASK_7",
+          "latencyMs": 440,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Okay, I understand. Let's start with 11 and add 13, then multiply the result by 3, and subtract 29.\n\nAnswer: 11 * 3 * 3 = 9 * 3 = 27\n",
+          "ttftMs": 25,
+          "completionTokens": 57,
+          "tokensPerSec": 134.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "27",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              240,
+              32
+            ],
+            [
+              440,
+              56
+            ]
+          ],
+          "promptTokens": 58
+        },
+        {
+          "taskId": "LOGIC_TASK_8",
+          "latencyMs": 510,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Okay, I understand. Let's start with 17. Add 16, then multiply the result by 3, and subtract 15.\n\nAnswer: 17 * 3 - 15 = 54 - 15 = 49\n",
+          "ttftMs": 28,
+          "completionTokens": 60,
+          "tokensPerSec": 122.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "49",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              286,
+              32
+            ],
+            [
+              510,
+              59
+            ]
+          ],
+          "promptTokens": 58
+        },
+        {
+          "taskId": "LOGIC_TASK_9",
+          "latencyMs": 632,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The problem states that the train has 7 cars, and at the first stop, there are 24 passengers. At the second stop, the number of passengers doubles to 36. The train has 7 cars, so the number of passengers on the train is 7 * 2 = 14.\nTherefore, the answer is 14.",
+          "ttftMs": 30,
+          "completionTokens": 76,
+          "tokensPerSec": 124.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "14",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              275,
+              32
+            ],
+            [
+              534,
+              64
+            ],
+            [
+              632,
+              75
+            ]
+          ],
+          "promptTokens": 83
+        },
+        {
+          "taskId": "LOGIC_TASK_10",
+          "latencyMs": 64,
+          "accuracy": 0,
+          "score": 0,
+          "output": "13 apples\n",
+          "ttftMs": 30,
+          "completionTokens": 5,
+          "tokensPerSec": 117.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "13",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              64,
+              4
+            ]
+          ],
+          "promptTokens": 71
+        },
+        {
+          "taskId": "LOGIC_TASK_11",
+          "latencyMs": 68,
+          "accuracy": 0,
+          "score": 0,
+          "output": "13 apples\n",
+          "ttftMs": 32,
+          "completionTokens": 5,
+          "tokensPerSec": 111.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "13",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              68,
+              4
+            ]
+          ],
+          "promptTokens": 70
+        },
+        {
+          "taskId": "LOGIC_TASK_12",
+          "latencyMs": 51,
+          "accuracy": 0,
+          "score": 0,
+          "output": "1\n",
+          "ttftMs": 32,
+          "completionTokens": 3,
+          "tokensPerSec": 105.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "1",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              51,
+              2
+            ]
+          ],
+          "promptTokens": 70
+        }
+      ],
+      "runtime": {
+        "modelId": "gemma-3-270m-it-qat",
+        "format": "gguf",
+        "quantization": "Q4_0",
+        "arch": "gemma3"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 6,
+      "horseId": "smollm2_135m",
+      "name": "SmolLM2 135M",
+      "accuracy": 0,
+      "clears": 0,
+      "fences": 12,
+      "faults": 48,
+      "partial": 0,
+      "tokens": 559,
+      "avgLatencyMs": 230,
+      "judgeScore": 0,
+      "finalTimeSeconds": 2.76,
+      "tasks": [
+        {
+          "taskId": "LOGIC_TASK_1",
+          "latencyMs": 556,
+          "accuracy": 0,
+          "score": 0,
+          "output": "To compute 45 + 14 and subtract 2, we need to follow these steps:\n\n1. Add 14 to 45: 45 + 14 = 69\n2. Subtract 2 from 69: 69 - 2 = 67\n3. Add the result of step 2 (67) to the previous answer: 67 + 69 = 136",
+          "ttftMs": 18,
+          "completionTokens": 98,
+          "tokensPerSec": 180.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "136",
+          "extraction": "tagged",
+          "streamMarks": [
+            [
+              218,
+              32
+            ],
+            [
+              399,
+              64
+            ],
+            [
+              547,
+              96
+            ],
+            [
+              556,
+              97
+            ]
+          ],
+          "promptTokens": 71
+        },
+        {
+          "taskId": "LOGIC_TASK_2",
+          "latencyMs": 288,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The multiplication of 4 and 48 is 208, which equals 36 * 4 = 1592. The addition of 14 results in 176. Therefore, the final answer to the logic task would be: 176 + 14 = 200",
+          "ttftMs": 16,
+          "completionTokens": 69,
+          "tokensPerSec": 250,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "200",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              146,
+              32
+            ],
+            [
+              269,
+              64
+            ],
+            [
+              288,
+              68
+            ]
+          ],
+          "promptTokens": 72
+        },
+        {
+          "taskId": "LOGIC_TASK_3",
+          "latencyMs": 91,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The correct answer to this logic task would be \"4\".",
+          "ttftMs": 29,
+          "completionTokens": 13,
+          "tokensPerSec": 193.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "4",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              91,
+              12
+            ]
+          ],
+          "promptTokens": 70
+        },
+        {
+          "taskId": "LOGIC_TASK_4",
+          "latencyMs": 70,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The correct answer to this logic task would be \"10\".",
+          "ttftMs": 13,
+          "completionTokens": 14,
+          "tokensPerSec": 228.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "10",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              70,
+              13
+            ]
+          ],
+          "promptTokens": 69
+        },
+        {
+          "taskId": "LOGIC_TASK_5",
+          "latencyMs": 270,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The sum of 22 and 14 is 36, so we add 14 to get 37. Then we multiply this result by 5 gives us 180. Finally, subtracting 1 from 180 leaves us with 90.",
+          "ttftMs": 13,
+          "completionTokens": 60,
+          "tokensPerSec": 229.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "90",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              143,
+              32
+            ],
+            [
+              270,
+              59
+            ]
+          ],
+          "promptTokens": 81
+        },
+        {
+          "taskId": "LOGIC_TASK_6",
+          "latencyMs": 55,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The correct answer is: 50",
+          "ttftMs": 19,
+          "completionTokens": 9,
+          "tokensPerSec": 222.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "50",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              55,
+              8
+            ]
+          ],
+          "promptTokens": 81
+        },
+        {
+          "taskId": "LOGIC_TASK_7",
+          "latencyMs": 55,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The correct answer is: 65",
+          "ttftMs": 15,
+          "completionTokens": 9,
+          "tokensPerSec": 200,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "65",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              55,
+              8
+            ]
+          ],
+          "promptTokens": 82
+        },
+        {
+          "taskId": "LOGIC_TASK_8",
+          "latencyMs": 321,
+          "accuracy": 0,
+          "score": 0,
+          "output": "The sum of 17 and 16 is 24, so we add 16 to get 29. Then we multiply this result by 3 gives us 81. Finally subtracting 15 from 81 leaves us with 70. The final answer is 70",
+          "ttftMs": 16,
+          "completionTokens": 65,
+          "tokensPerSec": 209.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "70",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              163,
+              32
+            ],
+            [
+              316,
+              64
+            ]
+          ],
+          "promptTokens": 82
+        },
+        {
+          "taskId": "LOGIC_TASK_9",
+          "latencyMs": 286,
+          "accuracy": 0,
+          "score": 0,
+          "output": "[LOGIC_TASK] A train leaves with 24 passengers. At the first stop 7 get off and 14 get on. At the second stop the number of passengers doubles. The train has 7 cars. How many passengers are on the train now?\nAnswer:",
+          "ttftMs": 19,
+          "completionTokens": 61,
+          "tokensPerSec": 224.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "",
+          "extraction": "tagged-unparsed",
+          "streamMarks": [
+            [
+              164,
+              32
+            ],
+            [
+              286,
+              60
+            ]
+          ],
+          "promptTokens": 107
+        },
+        {
+          "taskId": "LOGIC_TASK_10",
+          "latencyMs": 292,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Mara filled 7 * 13 = 90 apples.\nHer orchard had 88 * 15 = 1460 trees, so Mara now has 1460 - 90 + 15 = 1235 apples.",
+          "ttftMs": 18,
+          "completionTokens": 61,
+          "tokensPerSec": 219,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "1235",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              161,
+              32
+            ],
+            [
+              292,
+              60
+            ]
+          ],
+          "promptTokens": 99
+        },
+        {
+          "taskId": "LOGIC_TASK_11",
+          "latencyMs": 259,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Mara filled 13 * 9 = 106 crates, and then gave away 2 * 13 = 27 apples. So Mara has now 106 - 27 = 85 apples.",
+          "ttftMs": 16,
+          "completionTokens": 53,
+          "tokensPerSec": 214,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "85",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              160,
+              32
+            ],
+            [
+              259,
+              52
+            ]
+          ],
+          "promptTokens": 98
+        },
+        {
+          "taskId": "LOGIC_TASK_12",
+          "latencyMs": 217,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Mara filled 8 * 7 = 56 crates, and then gave away 12 apples. So, Mara has 56 - 12 = 40 apples left in her orchard.",
+          "ttftMs": 17,
+          "completionTokens": 47,
+          "tokensPerSec": 230,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "40",
+          "extraction": "fallback",
+          "streamMarks": [
+            [
+              151,
+              32
+            ],
+            [
+              217,
+              46
+            ]
+          ],
+          "promptTokens": 98
+        }
+      ],
+      "runtime": {
+        "modelId": "smollm2-135m-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "llama"
+      },
+      "pedigree": null
+    }
+  ],
+  "verificationProof": {
+    "seedHash": "5eef76b53728336af61591a89bbfdf5e8339417e995f7f63bb59a44c4268c884",
+    "commitmentHash": null,
+    "revealedSeed": "pony_reasoning_20261201",
+    "revealedSalt": null,
+    "manifestHash": "77a7794fd690a29e47ba9e3b86ebdb81c89bcc65cdf60c111a3a426a1253dbaa",
+    "manifest": {
+      "scheme": "hr-manifest-v1",
+      "trackType": "reasoning",
+      "raceClass": "pony",
+      "provider": "lmstudio",
+      "endpoint": "http://Mac-mini.local:1234",
+      "grade": "standard",
+      "generatorVersion": 3,
+      "distance": "mile",
+      "fences": 12,
+      "raceConditions": {
+        "scoringVersion": 3,
+        "order": [
+          "clears",
+          "partial",
+          "tokens",
+          "seconds"
+        ],
+        "faultsPerKnock": 4,
+        "partial": "each clear counts 1; a knocked fence counts constraintsEarned/constraintsEarnable (rules a blank reply would fail) or testsPassed/testsTotal",
+        "tokensBasis": "completion tokens over every fence; a failed call or a missing count is charged the token cap",
+        "unraced": "a horse with no judged fences places behind every horse that ran",
+        "voidRule": "no horse clears a fence or earns partial credit: the race is void",
+        "formAffectsTime": false
+      },
+      "inference": {
+        "temperature": 0,
+        "maxTokens": 2048,
+        "timeoutMs": 300000
+      },
+      "codeVersion": "be0f031095669c5df19af272369c1f41fd724c5b-dirty-409b720984c2aecf",
+      "field": [
+        {
+          "horseId": "gemma3_270m",
+          "name": "Gemma 3 270M",
+          "modelId": "gemma-3-270m-it-qat",
+          "format": "gguf",
+          "quantization": "Q4_0",
+          "arch": "gemma3"
+        },
+        {
+          "horseId": "llama32_1b",
+          "name": "Llama 3.2 1B",
+          "modelId": "llama-3.2-1b-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "llama"
+        },
+        {
+          "horseId": "qwen25_05b",
+          "name": "Qwen 2.5 0.5B",
+          "modelId": "qwen2.5-0.5b-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "qwen2"
+        },
+        {
+          "horseId": "qwen3_06b",
+          "name": "Qwen 3 0.6B",
+          "modelId": "qwen3-0.6b",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "qwen3"
+        },
+        {
+          "horseId": "smollm2_135m",
+          "name": "SmolLM2 135M",
+          "modelId": "smollm2-135m-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "llama"
+        },
+        {
+          "horseId": "smollm2_360m",
+          "name": "SmolLM2 360M",
+          "modelId": "smollm2-360m-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "llama"
+        }
+      ]
+    },
+    "reproducible": false,
+    "tasks": [
+      {
+        "id": "LOGIC_TASK_1",
+        "kind": "reasoning",
+        "prompt": "[LOGIC_TASK] Compute 45 plus 14, then subtract 2.\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 57
+        },
+        "simAnswer": "Working it through, the result is 57.\nANSWER: 57",
+        "simWrongAnswer": "ANSWER: 64",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "easy"
+      },
+      {
+        "id": "LOGIC_TASK_2",
+        "kind": "reasoning",
+        "prompt": "[LOGIC_TASK] Multiply 4 by 48, then add 14.\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 206
+        },
+        "simAnswer": "Working it through, the result is 206.\nANSWER: 206",
+        "simWrongAnswer": "ANSWER: 213",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "easy"
+      },
+      {
+        "id": "LOGIC_TASK_3",
+        "kind": "reasoning",
+        "prompt": "[LOGIC_TASK] What is 13 + 20 + 2?\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 35
+        },
+        "simAnswer": "Working it through, the result is 35.\nANSWER: 35",
+        "simWrongAnswer": "ANSWER: 42",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "easy"
+      },
+      {
+        "id": "LOGIC_TASK_4",
+        "kind": "reasoning",
+        "prompt": "[LOGIC_TASK] What is 59 + 9 + 5?\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 73
+        },
+        "simAnswer": "Working it through, the result is 73.\nANSWER: 73",
+        "simWrongAnswer": "ANSWER: 80",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "easy"
+      },
+      {
+        "id": "LOGIC_TASK_5",
+        "kind": "reasoning",
+        "prompt": "[LOGIC_TASK] Start with 22. Add 14, then multiply the result by 5, then subtract 1.\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 179
+        },
+        "simAnswer": "Working it through, the result is 179.\nANSWER: 179",
+        "simWrongAnswer": "ANSWER: 186",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "medium"
+      },
+      {
+        "id": "LOGIC_TASK_6",
+        "kind": "reasoning",
+        "prompt": "[LOGIC_TASK] Start with 29. Add 2, then multiply the result by 4, then subtract 13.\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 111
+        },
+        "simAnswer": "Working it through, the result is 111.\nANSWER: 111",
+        "simWrongAnswer": "ANSWER: 118",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "medium"
+      },
+      {
+        "id": "LOGIC_TASK_7",
+        "kind": "reasoning",
+        "prompt": "[LOGIC_TASK] Start with 11. Add 13, then multiply the result by 3, then subtract 29.\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 43
+        },
+        "simAnswer": "Working it through, the result is 43.\nANSWER: 43",
+        "simWrongAnswer": "ANSWER: 50",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "medium"
+      },
+      {
+        "id": "LOGIC_TASK_8",
+        "kind": "reasoning",
+        "prompt": "[LOGIC_TASK] Start with 17. Add 16, then multiply the result by 3, then subtract 15.\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 84
+        },
+        "simAnswer": "Working it through, the result is 84.\nANSWER: 84",
+        "simWrongAnswer": "ANSWER: 91",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "medium"
+      },
+      {
+        "id": "LOGIC_TASK_9",
+        "kind": "reasoning",
+        "prompt": "[LOGIC_TASK] A train leaves with 24 passengers. At the first stop 7 get off and 14 get on. At the second stop the number of passengers doubles. The train has 7 cars. How many passengers are on the train now?\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 62
+        },
+        "simAnswer": "Working it through, the result is 62.\nANSWER: 62",
+        "simWrongAnswer": "ANSWER: 69",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "hard"
+      },
+      {
+        "id": "LOGIC_TASK_10",
+        "kind": "reasoning",
+        "prompt": "[LOGIC_TASK] A crate holds 13 apples. Mara fills 7 crates, then gives away 15 apples. Her orchard has 88 trees. How many apples does Mara have now?\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 76
+        },
+        "simAnswer": "Working it through, the result is 76.\nANSWER: 76",
+        "simWrongAnswer": "ANSWER: 83",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "hard"
+      },
+      {
+        "id": "LOGIC_TASK_11",
+        "kind": "reasoning",
+        "prompt": "[LOGIC_TASK] A crate holds 13 apples. Mara fills 9 crates, then gives away 2 apples. Her orchard has 58 trees. How many apples does Mara have now?\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 115
+        },
+        "simAnswer": "Working it through, the result is 115.\nANSWER: 115",
+        "simWrongAnswer": "ANSWER: 122",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "hard"
+      },
+      {
+        "id": "LOGIC_TASK_12",
+        "kind": "reasoning",
+        "prompt": "[LOGIC_TASK] A crate holds 8 apples. Mara fills 7 crates, then gives away 12 apples. Her orchard has 57 trees. How many apples does Mara have now?\nGive your final answer on the last line in the form: ANSWER: <answer>",
+        "judging": {
+          "type": "integer",
+          "expected": 44
+        },
+        "simAnswer": "Working it through, the result is 44.\nANSWER: 44",
+        "simWrongAnswer": "ANSWER: 51",
+        "weight": 1.5,
+        "generatorVersion": 3,
+        "rung": "hard"
+      }
+    ]
+  }
+}

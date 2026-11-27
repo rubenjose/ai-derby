@@ -1,0 +1,4754 @@
+{
+  "raceId": "race-c6833eadc47002aae6596d718d25e305",
+  "seed": "pony_json_20261202",
+  "trackType": "json",
+  "grade": "scale",
+  "levels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "distance": "mile",
+  "fences": 12,
+  "raceClass": "pony",
+  "provider": "lmstudio",
+  "timestamp": "2026-11-27T09:33:34.844Z",
+  "raceConditions": {
+    "scoringVersion": 3,
+    "order": [
+      "clears",
+      "partial",
+      "tokens",
+      "seconds"
+    ],
+    "faultsPerKnock": 4,
+    "partial": "each clear counts 1; a knocked fence counts constraintsEarned/constraintsEarnable (rules a blank reply would fail) or testsPassed/testsTotal",
+    "tokensBasis": "completion tokens over every fence; a failed call or a missing count is charged the token cap",
+    "unraced": "a horse with no judged fences places behind every horse that ran",
+    "voidRule": "no horse clears a fence or earns partial credit: the race is void",
+    "formAffectsTime": false
+  },
+  "entrants": [
+    {
+      "position": 1,
+      "horseId": "qwen3_06b",
+      "name": "Qwen 3 0.6B",
+      "accuracy": 0.67,
+      "clears": 8,
+      "fences": 12,
+      "faults": 16,
+      "partial": 11.038,
+      "tokens": 6188,
+      "avgLatencyMs": 3801,
+      "judgeScore": 26.663,
+      "finalTimeSeconds": 45.61,
+      "tasks": [
+        {
+          "taskId": "JSON_L1_1",
+          "latencyMs": 2898,
+          "accuracy": 1,
+          "score": 4.141,
+          "output": "```json\n{\n  \"customer\": {\n    \"name\": \"Cosmo Crane\",\n    \"town\": \"Hartmere\"\n  },\n  \"delivery_date\": \"2026-01-16\"\n}\n```",
+          "ttftMs": 83,
+          "completionTokens": 391,
+          "tokensPerSec": 138.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. The user wants me to turn this order note into a JSON according to their provided schema. First, I need to parse the note correctly.\n\nThe original note says: \"Note for the order desk, from Cosmo Crane in Hartmere. Cash on delivery is fine. The delivery date is 2026-01-16.\" \n\nBreaking it down, the customer information is Cosmo Crane and they are in Hartmere. So the customer's name is Cosmo Crane, town is Hartmere.\n\nNext, the delivery details: the order was placed by Cosmo Crane, and the delivery date is 2026-01-16. The note mentions cash on delivery, which probably means that payment is received before delivery. But in JSON, I just need to include the delivery date as given.\n\nLooking at the schema, the required fields are customer name, town, delivery_date. So I'll structure the JSON with those keys. Make sure the types are strings for all fields. Also, check if there's any other information that needs to be included but according to the note, only those three fields are necessary.\n\nWait, the note says \"who placed the order and where they are\" which is Cosmo Crane in Hartmere. So customer name is Cosmo Crane, town is Hartmere. Delivery date is 2026-01-16. No other details. So the JSON should be exactly that. Let me double-check the schema again to ensure I'm not missing any fields. The schema has customer with name and town, delivery_date as a string. Yep, looks good.\n",
+          "extracted": "{\"customer\":{\"name\":\"Cosmo Crane\",\"town\":\"Hartmere\"},\"delivery_date\":\"2026-01-16\"}",
+          "extraction": "fenced",
+          "constraintsMet": 3,
+          "constraintsTotal": 3,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              312,
+              32
+            ],
+            [
+              547,
+              64
+            ],
+            [
+              781,
+              96
+            ],
+            [
+              1013,
+              128
+            ],
+            [
+              1235,
+              160
+            ],
+            [
+              1465,
+              192
+            ],
+            [
+              1698,
+              224
+            ],
+            [
+              1930,
+              256
+            ],
+            [
+              2162,
+              288
+            ],
+            [
+              2394,
+              320
+            ],
+            [
+              2642,
+              352
+            ],
+            [
+              2876,
+              384
+            ],
+            [
+              2898,
+              386
+            ]
+          ],
+          "promptTokens": 144
+        },
+        {
+          "taskId": "JSON_L1_2",
+          "latencyMs": 2569,
+          "accuracy": 1,
+          "score": 4.671,
+          "output": "```json\n{\n  \"customer\": {\n    \"name\": \"Finn Oakes\",\n    \"town\": \"Langham\"\n  },\n  \"delivery_date\": \"2027-04-14\"\n}\n```",
+          "ttftMs": 56,
+          "completionTokens": 354,
+          "tokensPerSec": 140.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. The user wants me to turn this order note into a JSON according to the provided schema. First, I need to parse the note correctly.\n\nThe original note says \"Finn Oakes of Langham rang this morning. Ring twice at the side gate. The delivery date is 2027-04-14.\" \n\nLooking at the schema, the structure should be a JSON object with customer details and delivery date. The customer's name is Finn Oakes, town is Langham. Delivery date is 2027-04-14.\n\nI need to make sure that all required fields are present. The customer's name and town are strings, so I'll use \"Finn Oakes\" and \"Langham\". The delivery date is a string in the correct format. \n\nWait, the note mentions \"ranged this morning\" but the schema doesn't have any mention of time. So maybe that part isn't necessary. The key info is the name, town, and delivery date. \n\nI should check if there are other fields required. The schema only includes customer details and delivery date. No other fields like order number or something else. \n\nSo putting it all together, the JSON object will have those three keys with the correct values. Let me double-check the syntax to ensure it's a valid JSON object without any extra commas or brackets. Once that's done, I can present the answer as a ```json block.\n",
+          "extracted": "{\"customer\":{\"name\":\"Finn Oakes\",\"town\":\"Langham\"},\"delivery_date\":\"2027-04-14\"}",
+          "extraction": "fenced",
+          "constraintsMet": 3,
+          "constraintsTotal": 3,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              271,
+              32
+            ],
+            [
+              495,
+              64
+            ],
+            [
+              724,
+              96
+            ],
+            [
+              958,
+              128
+            ],
+            [
+              1191,
+              160
+            ],
+            [
+              1426,
+              192
+            ],
+            [
+              1664,
+              224
+            ],
+            [
+              1897,
+              256
+            ],
+            [
+              2120,
+              288
+            ],
+            [
+              2356,
+              320
+            ],
+            [
+              2569,
+              349
+            ]
+          ],
+          "promptTokens": 142
+        },
+        {
+          "taskId": "JSON_L2_1",
+          "latencyMs": 2235,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```json\n{\n  \"customer\": {\n    \"name\": \"Quill Vale\",\n    \"town\": \"Carstead\"\n  },\n  \"delivery_date\": \"9 September 2026\"\n}\n```",
+          "ttftMs": 59,
+          "completionTokens": 305,
+          "tokensPerSec": 139.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. The user wants me to turn this order note into JSON according to a specific schema. First, I need to parse the message.\n\nThe note says: \"Ring twice at the side gate. The delivery date is 9 September 2026.\" The customer's information is needed here. The message left by Quill Vale (Carstead) mentions that they placed the order and are in Carstead. So, the customer's name is Quill Vale, town is Carstead.\n\nThe delivery date is given as 9 September 2026. I need to format that as a string in YYYY-MM-DD. The schema requires exactly one JSON object with those fields. Let me check the schema again: customer has name and town, delivery_date as a string. No other fields. So the JSON should have \"customer\" with name and town, and delivery_date.\n\nWait, the note says \"Ring twice at the side gate.\" That's probably just extra info, so I don't need to include that in the JSON. The main points are the customer details and the delivery date. Let me make sure there are no typos. The JSON should be valid, with correct keys and types. Alright, that should do it.\n",
+          "extracted": "{\"customer\":{\"name\":\"Quill Vale\",\"town\":\"Carstead\"},\"delivery_date\":\"9 September 2026\"}",
+          "extraction": "fenced",
+          "constraintsMet": 2,
+          "constraintsTotal": 3,
+          "constraintsEarned": 2,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              284,
+              32
+            ],
+            [
+              518,
+              64
+            ],
+            [
+              752,
+              96
+            ],
+            [
+              988,
+              128
+            ],
+            [
+              1221,
+              160
+            ],
+            [
+              1444,
+              192
+            ],
+            [
+              1668,
+              224
+            ],
+            [
+              1893,
+              256
+            ],
+            [
+              2140,
+              288
+            ],
+            [
+              2235,
+              300
+            ]
+          ],
+          "fieldsWrong": [
+            "delivery_date"
+          ],
+          "promptTokens": 149
+        },
+        {
+          "taskId": "JSON_L2_2",
+          "latencyMs": 3001,
+          "accuracy": 1,
+          "score": 3.999,
+          "output": "```json\n{\n  \"customer\": {\n    \"name\": \"Orrin Vale\",\n    \"town\": \"Elmham\"\n  },\n  \"delivery_date\": \"2026-01-03\"\n}\n```",
+          "ttftMs": 58,
+          "completionTokens": 411,
+          "tokensPerSec": 139.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's see. The user wants me to turn this order note into JSON according to a specific schema. First, I need to parse the message.\n\nThe original note says: \"Thanks! Needed on the 3rd of January 2026. Same address as always.\" From Orrin Vale (Elmham). \n\nSo the customer part is \"Orrin Vale\" and his address is Elmham. The order was placed, so I need to include that in the customer field. The delivery date is January 3rd, 2026.\n\nThe schema requires exactly one JSON object with those fields. Let me check the types: customer has name and town, both strings. Delivery_date is a string in YYYY-MM-DD format. \n\nWait, the note mentions \"Same address as always\" which probably means the delivery address is Elmham. So I need to make sure that the town field is Elmham instead of Vale's name. Also, the date should be formatted correctly.\n\nPutting it all together: customer.name would be Orrin Vale, customer.town Elmham. Delivery_date January 3rd, 2026. The JSON should look like:\n\n{\n  \"customer\": {\n    \"name\": \"Orrin Vale\",\n    \"town\": \"Elmham\"\n  },\n  \"delivery_date\": \"2026-01-03\"\n}\n\nI need to make sure there are no extra fields and that the date is in the correct format. Let me double-check the date: January 3rd, 2026, which is \"2026-01-03\". Yes, that's right. The JSON should be valid and match the schema exactly.\n",
+          "extracted": "{\"customer\":{\"name\":\"Orrin Vale\",\"town\":\"Elmham\"},\"delivery_date\":\"2026-01-03\"}",
+          "extraction": "fenced",
+          "constraintsMet": 3,
+          "constraintsTotal": 3,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              283,
+              32
+            ],
+            [
+              515,
+              64
+            ],
+            [
+              746,
+              96
+            ],
+            [
+              976,
+              128
+            ],
+            [
+              1202,
+              160
+            ],
+            [
+              1426,
+              192
+            ],
+            [
+              1658,
+              224
+            ],
+            [
+              1892,
+              256
+            ],
+            [
+              2126,
+              288
+            ],
+            [
+              2361,
+              320
+            ],
+            [
+              2594,
+              352
+            ],
+            [
+              2840,
+              384
+            ],
+            [
+              3001,
+              406
+            ]
+          ],
+          "promptTokens": 151
+        },
+        {
+          "taskId": "JSON_L3_1",
+          "latencyMs": 2924,
+          "accuracy": 1,
+          "score": 4.104,
+          "output": "```json\n{\n  \"customer\": {\n    \"name\": \"Nell Whitlow\",\n    \"town\": \"Belford\"\n  },\n  \"delivery_date\": \"2027-01-16\",\n  \"items\": [\n    {\n      \"item\": \"jugs\",\n      \"quantity\": 47\n    }\n  ]\n}\n```",
+          "ttftMs": 74,
+          "completionTokens": 399,
+          "tokensPerSec": 139.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's tackle this problem step by step. The user wants to convert an order note into a JSON object according to a specific schema. First, I need to parse the original note.\n\nThe note starts with \"Hi, it's Nell Whitlow from Belford. Ring twice at the side gate. Mind the dog. The delivery date is January 16th 2027. We need 47 jugs.\" \n\nBreaking this down into the required fields: customer name and town, delivery date, and items.\n\nCustomer info: Nell Whitlow from Belford. Town is probably Belford since it's mentioned as her address. Delivery date is January 16th 2027, which needs to be in YYYY-MM-DD format. The items are \"jugs\" with quantity 47. \n\nI need to make sure each field matches the schema exactly. The customer name and town should be strings. The delivery date as a string. Items as an array of objects with item and quantity.\n\nWait, the note mentions \"Mind the dog.\" That's probably a cancellation notice, so I should exclude it from the items list. So only the 47 jugs are included. Also, check that all dates are in correct format. The delivery date is January 16th 2027, which becomes \"2027-01-16\".\n\nPutting it all together into a JSON object with the specified structure. Make sure there's exactly one JSON block and no extra text.\n",
+          "extracted": "{\"customer\":{\"name\":\"Nell Whitlow\",\"town\":\"Belford\"},\"delivery_date\":\"2027-01-16\",\"items\":[{\"item\":\"jugs\",\"quantity\":47}]}",
+          "extraction": "fenced",
+          "constraintsMet": 5,
+          "constraintsTotal": 5,
+          "constraintsEarned": 5,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              288,
+              32
+            ],
+            [
+              517,
+              64
+            ],
+            [
+              748,
+              96
+            ],
+            [
+              982,
+              128
+            ],
+            [
+              1219,
+              160
+            ],
+            [
+              1454,
+              192
+            ],
+            [
+              1689,
+              224
+            ],
+            [
+              1912,
+              256
+            ],
+            [
+              2136,
+              288
+            ],
+            [
+              2378,
+              320
+            ],
+            [
+              2612,
+              352
+            ],
+            [
+              2843,
+              384
+            ],
+            [
+              2924,
+              394
+            ]
+          ],
+          "promptTokens": 217
+        },
+        {
+          "taskId": "JSON_L3_2",
+          "latencyMs": 3256,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```json\n{\n  \"customer\": {\n    \"name\": \"Marlow Tanner\",\n    \"town\": \"Langmore\"\n  },\n  \"delivery_date\": \"2026-09-16\",\n  \"items\": [\n    {\n      \"item\": \"8 lanterns\",\n      \"quantity\": 8\n    }\n  ]\n}\n```",
+          "ttftMs": 66,
+          "completionTokens": 447,
+          "tokensPerSec": 139.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's tackle this problem step by step. The user wants to convert an order note into a JSON object according to a specific schema. First, I need to parse the note carefully.\n\nThe original note says: \"Hi, it's Marlow Tanner from Langmore. Thanks! Also 8 lanterns. Needed on 16 September 2026. Same address as always.\" \n\nBreaking this down, the customer is mentioned first. The name is Marlow Tanner, and their town is Langmore. So in the \"customer\" field, I'll set name to \"Marlow Tanner\" and town to \"Langmore\".\n\nNext, the delivery date is given as 16 September 2026. That's a string in the format YYYY-MM-DD. So I need to convert that into \"2026-09-16\".\n\nNow for the items. The note mentions \"Also 8 lanterns\". Since this is the first line, and there are no other lines mentioned (like cancelled items), I'll include one item with quantity 8.\n\nWait, but the user said to list items in order they are first mentioned, leaving out any cancelled ones. So here, \"8 lanterns\" is the only item mentioned, so that's correct.\n\nPutting it all together into JSON:\n\n{\n  \"customer\": {\"name\": \"Marlow Tanner\", \"town\": \"Langmore\"},\n  \"delivery_date\": \"2026-09-16\",\n  \"items\": [{\"item\": \"8 lanterns\", \"quantity\": 8}]\n}\n\nI need to make sure all the fields match exactly as specified. The schema requires exactly those three fields with the given types. Also, check that there are no extra fields or missing ones. Looks good.\n",
+          "extracted": "{\"customer\":{\"name\":\"Marlow Tanner\",\"town\":\"Langmore\"},\"delivery_date\":\"2026-09-16\",\"items\":[{\"item\":\"8 lanterns\",\"quantity\":8}]}",
+          "extraction": "fenced",
+          "constraintsMet": 4,
+          "constraintsTotal": 5,
+          "constraintsEarned": 4,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              289,
+              32
+            ],
+            [
+              522,
+              64
+            ],
+            [
+              753,
+              96
+            ],
+            [
+              976,
+              128
+            ],
+            [
+              1199,
+              160
+            ],
+            [
+              1430,
+              192
+            ],
+            [
+              1665,
+              224
+            ],
+            [
+              1901,
+              256
+            ],
+            [
+              2136,
+              288
+            ],
+            [
+              2370,
+              320
+            ],
+            [
+              2606,
+              352
+            ],
+            [
+              2842,
+              384
+            ],
+            [
+              3064,
+              416
+            ],
+            [
+              3256,
+              442
+            ]
+          ],
+          "fieldsWrong": [
+            "items[0].item"
+          ],
+          "promptTokens": 206
+        },
+        {
+          "taskId": "JSON_L4_1",
+          "latencyMs": 4638,
+          "accuracy": 1,
+          "score": 2.587,
+          "output": "```json\n{\n  \"customer\": {\n    \"name\": \"Nell Pell\",\n    \"town\": \"Elmby\"\n  },\n  \"delivery_date\": \"2026-09-20\",\n  \"items\": [\n    {\n      \"item\": \"bridles\",\n      \"quantity\": 4\n    }\n  ]\n}\n```",
+          "ttftMs": 69,
+          "completionTokens": 633,
+          "tokensPerSec": 138.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's tackle this problem step by step. The user wants to convert an order note into a JSON object according to a specific schema. First, I need to parse the original note.\n\nThe note says: \"Nell Pell of Elmby rang this morning. Needed on September 20th 2026. Ring twice at the side gate. Add four bridles.\" \n\nBreaking it down, the customer is Nell Pell, and she's from Elmby. The delivery date is September 20, 2026. Then there are two items mentioned: \"Add four bridles\" and \"Ring twice at the side gate\". Wait, but the note mentions adding four bridles as an item. So that's one entry in the items array with quantity 4.\n\nWait, looking again: \"Add four bridles.\" That's a single item. Then \"Ring twice at the side gate.\" Is that another item? But the original note says \"needed on September 20th...\" so maybe those are separate actions but not items. The user wants to list the items as per their first mention, leaving out any cancelled lines.\n\nSo the order has two items: four bridles and ring twice at the side gate. Wait, but the note doesn't specify that \"ring twice\" is an item. Maybe it's a delivery method or something else. But according to the rules, we need to list the items as per their first mention. So if \"Add four bridles\" is the first line mentioning an item, then that's one entry. The other part about ringing twice at the gate might be a separate action but not an item. Therefore, only one item: four bridles.\n\nWait, let me check again. The original note says \"needed on September 20th...\" which implies that the order is for those items. Then \"Ring twice at the side gate.\" That's probably part of the delivery instructions, so maybe it's not an item. So only one entry in the items array: four bridles with quantity 4.\n\nSo putting it all together:\n\n{\n  \"customer\": {\n    \"name\": \"Nell Pell\",\n    \"town\": \"Elmby\"\n  },\n  \"delivery_date\": \"2026-09-20\",\n  \"items\": [\n    {\n      \"item\": \"bridles\",\n      \"quantity\": 4\n    }\n  ]\n}\n\nI need to make sure that the JSON is correctly formatted, with the exact field names and types. Also, check for any possible errors in parsing the note. The dates are in the correct format, quantities are integers, and items are listed as per their first mention.\n",
+          "extracted": "{\"customer\":{\"name\":\"Nell Pell\",\"town\":\"Elmby\"},\"delivery_date\":\"2026-09-20\",\"items\":[{\"item\":\"bridles\",\"quantity\":4}]}",
+          "extraction": "fenced",
+          "constraintsMet": 5,
+          "constraintsTotal": 5,
+          "constraintsEarned": 5,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              296,
+              32
+            ],
+            [
+              531,
+              64
+            ],
+            [
+              766,
+              96
+            ],
+            [
+              1001,
+              128
+            ],
+            [
+              1234,
+              160
+            ],
+            [
+              1460,
+              192
+            ],
+            [
+              1682,
+              224
+            ],
+            [
+              1910,
+              256
+            ],
+            [
+              2143,
+              288
+            ],
+            [
+              2377,
+              320
+            ],
+            [
+              2611,
+              352
+            ],
+            [
+              2845,
+              384
+            ],
+            [
+              3079,
+              416
+            ],
+            [
+              3307,
+              448
+            ],
+            [
+              3533,
+              480
+            ],
+            [
+              3760,
+              512
+            ],
+            [
+              3995,
+              544
+            ],
+            [
+              4248,
+              576
+            ],
+            [
+              4484,
+              608
+            ],
+            [
+              4638,
+              628
+            ]
+          ],
+          "promptTokens": 220
+        },
+        {
+          "taskId": "JSON_L4_2",
+          "latencyMs": 4251,
+          "accuracy": 1,
+          "score": 2.823,
+          "output": "```json\n{\n  \"customer\": {\n    \"name\": \"Rhea Harrow\",\n    \"town\": \"Langstead\"\n  },\n  \"delivery_date\": \"2026-03-19\",\n  \"items\": [\n    {\n      \"item\": \"blankets\",\n      \"quantity\": 6\n    }\n  ]\n}\n```",
+          "ttftMs": 73,
+          "completionTokens": 581,
+          "tokensPerSec": 138.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's tackle this problem step by step. The user wants to convert an order note into a JSON object according to a specific schema. First, I need to parse the note and extract the relevant information.\n\nThe original note is: \"Hi, it's Rhea Harrow from Langstead. Same address as always. Also six blankets. Needed on 19 March 2026. Thanks!\" \n\nBreaking this down:\n\n- The customer is mentioned as Rhea Harrow from Langstead.\n- The town is Langstead.\n- Delivery date is 19 March 2026, which needs to be in YYYY-MM-DD format. So that's \"2026-03-19\".\n- Items: six blankets. Since the note mentions \"six blankets\", and quantities like \"two dozen\" are integers, I need to convert \"six\" into an integer. But wait, the note says \"six blankets\". If it's a quantity, maybe they mean 6? Or is there more context? The note doesn't specify how many, just six. So probably 6.\n\nNow, checking the schema: items should be an array of objects with item and quantity. Each entry corresponds to one order line. Since only the blankets are mentioned, that's one item with quantity 6.\n\nPutting it all together:\n\n{\n  \"customer\": {\"name\": \"Rhea Harrow\", \"town\": \"Langstead\"},\n  \"delivery_date\": \"2026-03-19\",\n  \"items\": [\n    {\"item\": \"blankets\", \"quantity\": 6}\n  ]\n}\n\nWait, but the note says \"six blankets\". If it's six in quantity, then yes. But sometimes people might say \"six\" without a number, so maybe they mean 6? The problem states to use integers for quantities like \"two dozen\" which is 24. So \"six\" would be 6. That makes sense.\n\nI need to make sure there are no other fields or extra entries. The schema requires exactly those three fields: customer, delivery date, items. No other information. Also, the JSON must match exactly, so I can't add anything else.\n\nDouble-checking the date format: March 19, 2026 is \"2026-03-19\", which is correct. Items are listed once with quantity 6. All looks good.\n",
+          "extracted": "{\"customer\":{\"name\":\"Rhea Harrow\",\"town\":\"Langstead\"},\"delivery_date\":\"2026-03-19\",\"items\":[{\"item\":\"blankets\",\"quantity\":6}]}",
+          "extraction": "fenced",
+          "constraintsMet": 5,
+          "constraintsTotal": 5,
+          "constraintsEarned": 5,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              304,
+              32
+            ],
+            [
+              529,
+              64
+            ],
+            [
+              750,
+              96
+            ],
+            [
+              973,
+              128
+            ],
+            [
+              1206,
+              160
+            ],
+            [
+              1441,
+              192
+            ],
+            [
+              1675,
+              224
+            ],
+            [
+              1908,
+              256
+            ],
+            [
+              2143,
+              288
+            ],
+            [
+              2376,
+              320
+            ],
+            [
+              2604,
+              352
+            ],
+            [
+              2827,
+              384
+            ],
+            [
+              3059,
+              416
+            ],
+            [
+              3292,
+              448
+            ],
+            [
+              3526,
+              480
+            ],
+            [
+              3775,
+              512
+            ],
+            [
+              4010,
+              544
+            ],
+            [
+              4243,
+              576
+            ]
+          ],
+          "promptTokens": 220
+        },
+        {
+          "taskId": "JSON_L5_1",
+          "latencyMs": 3761,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```json\n{\n  \"customer\": {\n    \"name\": \"Leif Harrow\",\n    \"town\": \"Glenmore\"\n  },\n  \"delivery_date\": \"2026-06-14\",\n  \"items\": [\n    {\"item\": \"hinges\", \"quantity\": 24},\n    {\"item\": \"nails\", \"quantity\": 3}\n  ]\n}\n```",
+          "ttftMs": 76,
+          "completionTokens": 512,
+          "tokensPerSec": 138.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's tackle this problem step by step. The user wants to convert an order note into a JSON object according to a specific schema. First, I need to parse the original note.\n\nThe note starts with \"Hi, it's Leif Harrow from Glenmore. Mind the dog. Cash on delivery is fine. Put down four dozen hinges. The delivery date is June 14, 2026.\" \n\nBreaking this down into fields:\n\n- customer: name and town. From \"Leif Harrow from Glenmore\", so name is Leif Harrow, town is Glenmore.\n- delivery_date: June 14, 2026. That's the date given.\n- items: entries for each item mentioned. The note mentions four dozen hinges and three nails. Since they are listed first, I need to include both. But wait, the original note says \"Put down four dozen hinges\" and \"Add three nails\". So those two items. Quantities: \"four dozen\" is 24, so quantity for hinges would be 24, and nails as 3.\n\nNow, checking the schema again. The items should be an array of objects with item and quantity. Each entry corresponds to a line. The note mentions two lines, so two entries. \n\nWait, but the original note says \"Mind the dog\" which might be a separate line? But according to the rules, we need to list items in order first mentioned, leaving out any cancelled lines. However, in this case, there's no mention of cancellation here. So both hinges and nails are included.\n\nSo putting it all together:\n\ncustomer: name and town as \"Leif Harrow\" and \"Glenmore\"\n\ndelivery_date: \"2026-06-14\"\n\nitems array with two entries: one for hinges (quantity 24) and another for nails (quantity 3).\n\nMake sure the JSON is correctly formatted, no extra commas or brackets. Also, check that all required fields are present and have the correct types.\n",
+          "extracted": "{\"customer\":{\"name\":\"Leif Harrow\",\"town\":\"Glenmore\"},\"delivery_date\":\"2026-06-14\",\"items\":[{\"item\":\"hinges\",\"quantity\":24},{\"item\":\"nails\",\"quantity\":3}]}",
+          "extraction": "fenced",
+          "constraintsMet": 6,
+          "constraintsTotal": 7,
+          "constraintsEarned": 6,
+          "constraintsEarnable": 7,
+          "streamMarks": [
+            [
+              292,
+              32
+            ],
+            [
+              518,
+              64
+            ],
+            [
+              753,
+              96
+            ],
+            [
+              988,
+              128
+            ],
+            [
+              1223,
+              160
+            ],
+            [
+              1457,
+              192
+            ],
+            [
+              1690,
+              224
+            ],
+            [
+              1918,
+              256
+            ],
+            [
+              2142,
+              288
+            ],
+            [
+              2363,
+              320
+            ],
+            [
+              2595,
+              352
+            ],
+            [
+              2833,
+              384
+            ],
+            [
+              3069,
+              416
+            ],
+            [
+              3321,
+              448
+            ],
+            [
+              3556,
+              480
+            ],
+            [
+              3761,
+              507
+            ]
+          ],
+          "fieldsWrong": [
+            "items[0].quantity"
+          ],
+          "promptTokens": 232
+        },
+        {
+          "taskId": "JSON_L5_2",
+          "latencyMs": 4162,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```json\n{\n  \"customer\": {\n    \"name\": \"Imogen Winter\",\n    \"town\": \"Kingswick\"\n  },\n  \"delivery_date\": \"2026-12-10\",\n  \"items\": [\n    {\"item\": \"5 sacks\", \"quantity\": 5},\n    {\"item\": \"36 candles\", \"quantity\": 36}\n  ]\n}\n```",
+          "ttftMs": 73,
+          "completionTokens": 571,
+          "tokensPerSec": 139.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's tackle this problem step by step. The user wants to convert a note into JSON according to a specific schema. First, I need to parse the original note.\n\nThe note says: \"Note for the order desk, from Imogen Winter in Kingswick. Ring twice at the side gate. Put down 5 sacks. Same address as always. Needed on December 10, 2026. Add 36 candles.\"\n\nBreaking this down:\n\n- Customer information: Imogen Winter, Kingswick.\n- Delivery date: December 10, 2026 (YYYY-MM-DD format).\n- Items: The first mention is \"Ring twice at the side gate\" which might be a delivery method, but the note says \"Put down 5 sacks. Same address as always.\" So the items are 5 sacks and 36 candles.\n\nWait, the original note mentions putting down 5 sacks and adding 36 candles. The first line is about the order desk, then the ring twice at the side gate, which might be a delivery method. But the user wants to list the items as per their first mention. So \"Ring twice\" isn't an item but a delivery instruction. Then \"Put down 5 sacks\" and \"Add 36 candles\". \n\nSo the items are 5 sacks and 36 candles. Quantities: \"two dozen\" is 24, but here it's just 5 and 36. So convert those to integers.\n\nNow, check the schema again. The customer name and town are strings. Delivery date as a string in YYYY-MM-DD format. Items are an array of objects with item and quantity.\n\nSo putting it all together:\n\n{\n  \"customer\": {\"name\": \"Imogen Winter\", \"town\": \"Kingswick\"},\n  \"delivery_date\": \"2026-12-10\",\n  \"items\": [\n    {\"item\": \"5 sacks\", \"quantity\": 5},\n    {\"item\": \"36 candles\", \"quantity\": 36}\n  ]\n}\n\nWait, but the note says \"Add 36 candles\" which is separate. So yes, those are two items. Also, check that all fields match the schema exactly. No extra fields. Dates in correct format. Quantities as integers. Looks good.\n",
+          "extracted": "{\"customer\":{\"name\":\"Imogen Winter\",\"town\":\"Kingswick\"},\"delivery_date\":\"2026-12-10\",\"items\":[{\"item\":\"5 sacks\",\"quantity\":5},{\"item\":\"36 candles\",\"quantity\":36}]}",
+          "extraction": "fenced",
+          "constraintsMet": 5,
+          "constraintsTotal": 7,
+          "constraintsEarned": 5,
+          "constraintsEarnable": 7,
+          "streamMarks": [
+            [
+              288,
+              32
+            ],
+            [
+              509,
+              64
+            ],
+            [
+              741,
+              96
+            ],
+            [
+              972,
+              128
+            ],
+            [
+              1207,
+              160
+            ],
+            [
+              1440,
+              192
+            ],
+            [
+              1674,
+              224
+            ],
+            [
+              1907,
+              256
+            ],
+            [
+              2132,
+              288
+            ],
+            [
+              2356,
+              320
+            ],
+            [
+              2587,
+              352
+            ],
+            [
+              2822,
+              384
+            ],
+            [
+              3055,
+              416
+            ],
+            [
+              3289,
+              448
+            ],
+            [
+              3524,
+              480
+            ],
+            [
+              3775,
+              512
+            ],
+            [
+              4001,
+              544
+            ],
+            [
+              4162,
+              566
+            ]
+          ],
+          "fieldsWrong": [
+            "items[0].item",
+            "items[1].item"
+          ],
+          "promptTokens": 236
+        },
+        {
+          "taskId": "JSON_L6_1",
+          "latencyMs": 4368,
+          "accuracy": 1,
+          "score": 2.747,
+          "output": "```json\n{\n  \"customer\": {\n    \"name\": \"Ezra Winter\",\n    \"town\": \"Fenton\"\n  },\n  \"delivery_date\": \"2026-07-04\",\n  \"items\": [\n    {\"item\": \"lamps\", \"quantity\": 10},\n    {\"item\": \"ropes\", \"quantity\": 2},\n    {\"item\": \"ladders\", \"quantity\": 8}\n  ]\n}\n```",
+          "ttftMs": 93,
+          "completionTokens": 593,
+          "tokensPerSec": 138.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's tackle this problem step by step. The user wants to convert a note into JSON according to a specific schema. First, I need to parse the original note.\n\nThe note says: \"Note for the order desk, from Ezra Winter in Fenton. Add ten lamps. Ring twice at the side gate. We need two ropes. Add 8 ladders. The delivery date is July 4th 2026.\"\n\nBreaking this down into parts:\n\n- Customer information: \"Ezra Winter\" and \"Fenton\". So customer.name is Ezra Winter, customer.town is Fenton.\n- Delivery date: July 4th 2026. That's in the format YYYY-MM-DD, so I'll need to check if that's correct. July 4th would be 2026-07-04, which matches the schema.\n- Items: The note mentions adding ten lamps, two ropes, and eight ladders. Each of these is a separate item with quantity. Since \"two dozen\" is 24, but here it's \"two ropes\", so quantities are integers. So each line corresponds to an item with its quantity.\n\nNow, I need to structure this into the JSON schema provided. The keys should be exactly as specified: customer, delivery_date, items. Each field must have the correct type. \n\nWait, the note mentions adding ten lamps, which is 10 units. But in the schema, the quantity is an integer. So even though it's \"ten\", converting to integer would make it 10. Similarly for ropes and ladders.\n\nSo putting it all together:\n\ncustomer: {\n  name: \"Ezra Winter\",\n  town: \"Fenton\"\n}\n\ndelivery_date: \"2026-07-04\"\n\nitems: [\n  {\"item\": \"lamps\", \"quantity\": 10},\n  {\"item\": \"ropes\", \"quantity\": 2},\n  {\"item\": \"ladders\", \"quantity\": 8}\n]\n\nI need to make sure there are no extra fields and that the JSON is correctly formatted. Also, check for any possible errors in the note's details. The note mentions adding ten lamps, which I'll map as quantity 10. All other items have their quantities specified directly. The delivery date is correct. Looks like this should work.\n",
+          "extracted": "{\"customer\":{\"name\":\"Ezra Winter\",\"town\":\"Fenton\"},\"delivery_date\":\"2026-07-04\",\"items\":[{\"item\":\"lamps\",\"quantity\":10},{\"item\":\"ropes\",\"quantity\":2},{\"item\":\"ladders\",\"quantity\":8}]}",
+          "extraction": "fenced",
+          "constraintsMet": 9,
+          "constraintsTotal": 9,
+          "constraintsEarned": 9,
+          "constraintsEarnable": 9,
+          "streamMarks": [
+            [
+              316,
+              32
+            ],
+            [
+              550,
+              64
+            ],
+            [
+              784,
+              96
+            ],
+            [
+              1020,
+              128
+            ],
+            [
+              1255,
+              160
+            ],
+            [
+              1490,
+              192
+            ],
+            [
+              1713,
+              224
+            ],
+            [
+              1935,
+              256
+            ],
+            [
+              2163,
+              288
+            ],
+            [
+              2397,
+              320
+            ],
+            [
+              2631,
+              352
+            ],
+            [
+              2864,
+              384
+            ],
+            [
+              3098,
+              416
+            ],
+            [
+              3332,
+              448
+            ],
+            [
+              3560,
+              480
+            ],
+            [
+              3802,
+              512
+            ],
+            [
+              4033,
+              544
+            ],
+            [
+              4268,
+              576
+            ],
+            [
+              4368,
+              588
+            ]
+          ],
+          "promptTokens": 234
+        },
+        {
+          "taskId": "JSON_L6_2",
+          "latencyMs": 7543,
+          "accuracy": 1,
+          "score": 1.591,
+          "output": "```json\n{\n  \"customer\": {\n    \"name\": \"Tamsin Oakes\",\n    \"town\": \"Thornby\"\n  },\n  \"delivery_date\": \"2027-08-11\",\n  \"items\": [\n    {\"item\": \"lamps\", \"quantity\": 18},\n    {\"item\": \"candles\", \"quantity\": 36},\n    {\"item\": \"saddles\", \"quantity\": 10}\n  ]\n}\n```",
+          "ttftMs": 80,
+          "completionTokens": 991,
+          "tokensPerSec": 132.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "reasoning": "Okay, let's tackle this problem step by step. The user wants to convert a note into JSON according to a specific schema. First, I need to parse the note and extract all relevant information.\n\nThe original note is: \"Tamsin Oakes of Thornby rang this morning. Also 18 lamps. Thanks! Needed on August 11, 2027. We need three dozen candles. Cash on delivery is fine. Add 10 saddles.\"\n\nBreaking it down:\n\n- Customer info: Tamsin Oakes of Thornby. Town is Thornby.\n- Delivery date: August 11, 2027 (YYYY-MM-DD format).\n- Items: The items mentioned are 18 lamps, three dozen candles, and ten saddles. Quantities need to be converted from \"two dozen\" to integers. So 3 dozen is 24, and 10 is just 10.\n\nNow, checking the schema again to make sure all fields are present. The customer's name and town are strings. Delivery date as a string. Items list with each item having item name and quantity as integers. Also, no other fields.\n\nWait, the note mentions \"Also 18 lamps\" which is part of the items. So I need to include those. Then \"three dozen candles\" and \"ten saddles\". Quantities: \"two dozen\" becomes 24, so three dozen is 3*12=36? Wait, no, wait. The note says \"We need three dozen candles.\" So that's 3 times twelve, which would be 36. But the user wrote \"three dozen\", which is 3*12=36. However, in the example given by the user, they converted \"two dozen\" to 24. Wait, but looking at the note again: \"We need three dozen candles.\" So that's 36. But maybe I should check if there's a mistake here. Let me confirm.\n\nOriginal note says \"three dozen candles\". The quantity is an integer. So 3 dozen would be 3*12=36, so the JSON entry for items would have 36 as the quantity. However, in the example given by the user (if any), they converted \"two dozen\" to 24. But here, it's three dozen. Wait, but maybe I need to check again.\n\nWait, looking at the note: \"We need three dozen candles.\" So that's three times twelve, which is 36. Therefore, quantity should be 36. Similarly, \"Add 10 saddles\" would be 10. The other item is 18 lamps, so quantity 18.\n\nSo putting it all together:\n\ncustomer: name Tamsin Oakes, town Thornby\n\ndelivery_date: August 11, 2027\n\nitems:\n[\n  {\"item\": \"lamps\", \"quantity\": 18},\n  {\"item\": \"candles\", \"quantity\": 36},\n  {\"item\": \"saddles\", \"quantity\": 10}\n]\n\nWait, but the note says \"Also 18 lamps.\" So that's one entry. Then three dozen candles and ten saddles. So yes, three entries.\n\nNow, check if all fields are present in the JSON. The schema requires exactly those fields. Also, ensure no extra fields. The user specified to list items in order they are first mentioned, which is \"lamps\", then \"candles\", then \"saddles\". Quantities as integers. Dates as strings.\n\nSo the final JSON should look like:\n\n{\n  \"customer\": {\"name\": \"Tamsin Oakes\", \"town\": \"Thornby\"},\n  \"delivery_date\": \"2027-08-11\",\n  \"items\": [\n    {\"item\": \"lamps\", \"quantity\": 18},\n    {\"item\": \"candles\", \"quantity\": 36},\n    {\"item\": \"saddles\", \"quantity\": 10}\n  ]\n}\n\nI need to make sure that the JSON is correctly formatted, with proper quotes and commas. Also, check for any typos in the names or quantities.\n",
+          "extracted": "{\"customer\":{\"name\":\"Tamsin Oakes\",\"town\":\"Thornby\"},\"delivery_date\":\"2027-08-11\",\"items\":[{\"item\":\"lamps\",\"quantity\":18},{\"item\":\"candles\",\"quantity\":36},{\"item\":\"saddles\",\"quantity\":10}]}",
+          "extraction": "fenced",
+          "constraintsMet": 9,
+          "constraintsTotal": 9,
+          "constraintsEarned": 9,
+          "constraintsEarnable": 9,
+          "streamMarks": [
+            [
+              306,
+              32
+            ],
+            [
+              537,
+              64
+            ],
+            [
+              771,
+              96
+            ],
+            [
+              1000,
+              128
+            ],
+            [
+              1221,
+              160
+            ],
+            [
+              1444,
+              192
+            ],
+            [
+              1674,
+              224
+            ],
+            [
+              1910,
+              256
+            ],
+            [
+              2147,
+              288
+            ],
+            [
+              2380,
+              320
+            ],
+            [
+              2616,
+              352
+            ],
+            [
+              2849,
+              384
+            ],
+            [
+              3071,
+              416
+            ],
+            [
+              3295,
+              448
+            ],
+            [
+              3523,
+              480
+            ],
+            [
+              3756,
+              512
+            ],
+            [
+              3993,
+              544
+            ],
+            [
+              4231,
+              576
+            ],
+            [
+              4469,
+              608
+            ],
+            [
+              4707,
+              640
+            ],
+            [
+              4942,
+              672
+            ],
+            [
+              5196,
+              704
+            ],
+            [
+              5458,
+              736
+            ],
+            [
+              5724,
+              768
+            ],
+            [
+              5993,
+              800
+            ],
+            [
+              6257,
+              832
+            ],
+            [
+              6523,
+              864
+            ],
+            [
+              6798,
+              896
+            ],
+            [
+              7053,
+              928
+            ],
+            [
+              7318,
+              960
+            ],
+            [
+              7542,
+              986
+            ]
+          ],
+          "promptTokens": 237
+        }
+      ],
+      "runtime": {
+        "modelId": "qwen3-0.6b",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "qwen3"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 2,
+      "horseId": "qwen25_05b",
+      "name": "Qwen 2.5 0.5B",
+      "accuracy": 0.5,
+      "clears": 6,
+      "fences": 12,
+      "faults": 24,
+      "partial": 10.219,
+      "tokens": 827,
+      "avgLatencyMs": 466,
+      "judgeScore": 202.704,
+      "finalTimeSeconds": 5.6,
+      "tasks": [
+        {
+          "taskId": "JSON_L1_1",
+          "latencyMs": 334,
+          "accuracy": 1,
+          "score": 35.928,
+          "output": "```json\n{\n  \"customer\": {\"name\": \"Cosmo Crane\", \"town\": \"Hartmere\"},\n  \"delivery_date\": \"2026-01-16\"\n}\n```",
+          "ttftMs": 53,
+          "completionTokens": 44,
+          "tokensPerSec": 153,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Cosmo Crane\",\"town\":\"Hartmere\"},\"delivery_date\":\"2026-01-16\"}",
+          "extraction": "fenced",
+          "constraintsMet": 3,
+          "constraintsTotal": 3,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              254,
+              32
+            ],
+            [
+              333,
+              43
+            ]
+          ],
+          "promptTokens": 165
+        },
+        {
+          "taskId": "JSON_L1_2",
+          "latencyMs": 314,
+          "accuracy": 1,
+          "score": 38.217,
+          "output": "```json\n{\n  \"customer\": {\"name\": \"Finn Oakes\", \"town\": \"Langham\"},\n  \"delivery_date\": \"2027-04-14\"\n}\n```",
+          "ttftMs": 30,
+          "completionTokens": 44,
+          "tokensPerSec": 151.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Finn Oakes\",\"town\":\"Langham\"},\"delivery_date\":\"2027-04-14\"}",
+          "extraction": "fenced",
+          "constraintsMet": 3,
+          "constraintsTotal": 3,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              238,
+              32
+            ],
+            [
+              314,
+              43
+            ]
+          ],
+          "promptTokens": 163
+        },
+        {
+          "taskId": "JSON_L2_1",
+          "latencyMs": 300,
+          "accuracy": 1,
+          "score": 40,
+          "output": "```json\n{\n  \"customer\": {\"name\": \"Quill Vale\", \"town\": \"Carstead\"},\n  \"delivery_date\": \"2026-09-09\"\n}\n```",
+          "ttftMs": 30,
+          "completionTokens": 43,
+          "tokensPerSec": 155.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Quill Vale\",\"town\":\"Carstead\"},\"delivery_date\":\"2026-09-09\"}",
+          "extraction": "fenced",
+          "constraintsMet": 3,
+          "constraintsTotal": 3,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              229,
+              32
+            ],
+            [
+              300,
+              42
+            ]
+          ],
+          "promptTokens": 170
+        },
+        {
+          "taskId": "JSON_L2_2",
+          "latencyMs": 313,
+          "accuracy": 1,
+          "score": 38.339,
+          "output": "```json\n{\n  \"customer\": {\"name\": \"Orrin Vale\", \"town\": \"Elmham\"},\n  \"delivery_date\": \"2026-01-03\"\n}\n```",
+          "ttftMs": 30,
+          "completionTokens": 45,
+          "tokensPerSec": 155.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Orrin Vale\",\"town\":\"Elmham\"},\"delivery_date\":\"2026-01-03\"}",
+          "extraction": "fenced",
+          "constraintsMet": 3,
+          "constraintsTotal": 3,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              230,
+              32
+            ],
+            [
+              313,
+              44
+            ]
+          ],
+          "promptTokens": 172
+        },
+        {
+          "taskId": "JSON_L3_1",
+          "latencyMs": 485,
+          "accuracy": 1,
+          "score": 24.742,
+          "output": "```json\n{\n  \"customer\": {\"name\": \"Nell Whitlow\", \"town\": \"Belford\"},\n  \"delivery_date\": \"2027-01-16\",\n  \"items\": [\n    {\n      \"item\": \"jugs\",\n      \"quantity\": 47\n    }\n  ]\n}\n```",
+          "ttftMs": 42,
+          "completionTokens": 72,
+          "tokensPerSec": 160.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Nell Whitlow\",\"town\":\"Belford\"},\"delivery_date\":\"2027-01-16\",\"items\":[{\"item\":\"jugs\",\"quantity\":47}]}",
+          "extraction": "fenced",
+          "constraintsMet": 5,
+          "constraintsTotal": 5,
+          "constraintsEarned": 5,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              241,
+              32
+            ],
+            [
+              437,
+              64
+            ],
+            [
+              485,
+              71
+            ]
+          ],
+          "promptTokens": 238
+        },
+        {
+          "taskId": "JSON_L3_2",
+          "latencyMs": 449,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```json\n{\n  \"customer\": {\"name\": \"Marlow Tanner\", \"town\": \"Langmore\"},\n  \"delivery_date\": \"2026-09-16\",\n  \"items\": [\n    {\n      \"item\": \"lantern\",\n      \"quantity\": 8\n    }\n  ]\n}\n```",
+          "ttftMs": 35,
+          "completionTokens": 69,
+          "tokensPerSec": 164.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Marlow Tanner\",\"town\":\"Langmore\"},\"delivery_date\":\"2026-09-16\",\"items\":[{\"item\":\"lantern\",\"quantity\":8}]}",
+          "extraction": "fenced",
+          "constraintsMet": 4,
+          "constraintsTotal": 5,
+          "constraintsEarned": 4,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              224,
+              32
+            ],
+            [
+              417,
+              64
+            ],
+            [
+              449,
+              68
+            ]
+          ],
+          "fieldsWrong": [
+            "items[0].item"
+          ],
+          "promptTokens": 227
+        },
+        {
+          "taskId": "JSON_L4_1",
+          "latencyMs": 471,
+          "accuracy": 1,
+          "score": 25.478,
+          "output": "```json\n{\n  \"customer\": {\"name\": \"Nell Pell\", \"town\": \"Elmby\"},\n  \"delivery_date\": \"2026-09-20\",\n  \"items\": [\n    {\n      \"item\": \"bridles\",\n      \"quantity\": 4\n    }\n  ]\n}\n```",
+          "ttftMs": 36,
+          "completionTokens": 70,
+          "tokensPerSec": 158.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Nell Pell\",\"town\":\"Elmby\"},\"delivery_date\":\"2026-09-20\",\"items\":[{\"item\":\"bridles\",\"quantity\":4}]}",
+          "extraction": "fenced",
+          "constraintsMet": 5,
+          "constraintsTotal": 5,
+          "constraintsEarned": 5,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              232,
+              32
+            ],
+            [
+              432,
+              64
+            ],
+            [
+              471,
+              69
+            ]
+          ],
+          "promptTokens": 241
+        },
+        {
+          "taskId": "JSON_L4_2",
+          "latencyMs": 474,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```json\n{\n  \"customer\": {\"name\": \"Rhea Harrow\", \"town\": \"Langstead\"},\n  \"delivery_date\": \"19-03-2026\",\n  \"items\": [\n    {\n      \"item\": \"blankets\",\n      \"quantity\": 6\n    }\n  ]\n}\n```",
+          "ttftMs": 37,
+          "completionTokens": 70,
+          "tokensPerSec": 157.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Rhea Harrow\",\"town\":\"Langstead\"},\"delivery_date\":\"19-03-2026\",\"items\":[{\"item\":\"blankets\",\"quantity\":6}]}",
+          "extraction": "fenced",
+          "constraintsMet": 4,
+          "constraintsTotal": 5,
+          "constraintsEarned": 4,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              235,
+              32
+            ],
+            [
+              436,
+              64
+            ],
+            [
+              474,
+              69
+            ]
+          ],
+          "fieldsWrong": [
+            "delivery_date"
+          ],
+          "promptTokens": 241
+        },
+        {
+          "taskId": "JSON_L5_1",
+          "latencyMs": 596,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```json\n{\n  \"customer\": {\"name\": \"Leif Harrow\", \"town\": \"Glenmore\"},\n  \"delivery_date\": \"2026-06-14\",\n  \"items\": [\n    {\n      \"item\": \"hinges\",\n      \"quantity\": 4\n    },\n    {\n      \"item\": \"nails\",\n      \"quantity\": 3\n    }\n  ]\n}\n```",
+          "ttftMs": 43,
+          "completionTokens": 90,
+          "tokensPerSec": 160.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Leif Harrow\",\"town\":\"Glenmore\"},\"delivery_date\":\"2026-06-14\",\"items\":[{\"item\":\"hinges\",\"quantity\":4},{\"item\":\"nails\",\"quantity\":3}]}",
+          "extraction": "fenced",
+          "constraintsMet": 6,
+          "constraintsTotal": 7,
+          "constraintsEarned": 6,
+          "constraintsEarnable": 7,
+          "streamMarks": [
+            [
+              244,
+              32
+            ],
+            [
+              439,
+              64
+            ],
+            [
+              595,
+              89
+            ]
+          ],
+          "fieldsWrong": [
+            "items[0].quantity"
+          ],
+          "promptTokens": 253
+        },
+        {
+          "taskId": "JSON_L5_2",
+          "latencyMs": 474,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```json\n{\n  \"customer\": {\"name\": \"Imogen Winter\", \"town\": \"Kingswick\"},\n  \"delivery_date\": \"2026-12-10\",\n  \"items\": [\n    {\n      \"item\": \"candles\",\n      \"quantity\": 36\n    }\n  ]\n}\n```",
+          "ttftMs": 41,
+          "completionTokens": 71,
+          "tokensPerSec": 161.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Imogen Winter\",\"town\":\"Kingswick\"},\"delivery_date\":\"2026-12-10\",\"items\":[{\"item\":\"candles\",\"quantity\":36}]}",
+          "extraction": "fenced",
+          "constraintsMet": 3,
+          "constraintsTotal": 7,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 7,
+          "streamMarks": [
+            [
+              230,
+              32
+            ],
+            [
+              430,
+              64
+            ],
+            [
+              474,
+              70
+            ]
+          ],
+          "fieldsWrong": [
+            "items[0].item",
+            "items[0].quantity",
+            "items[1].item",
+            "items[1].quantity"
+          ],
+          "promptTokens": 257
+        },
+        {
+          "taskId": "JSON_L6_1",
+          "latencyMs": 726,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```json\n{\n  \"customer\": {\"name\": \"Ezra Winter\", \"town\": \"Fenton\"},\n  \"delivery_date\": \"2026-07-04\",\n  \"items\": [\n    {\n      \"item\": \"lamps\",\n      \"quantity\": 10\n    },\n    {\n      \"item\": \"rings\",\n      \"quantity\": 2\n    },\n    {\n      \"item\": \"rods\",\n      \"quantity\": 8\n    }\n  ]\n}\n```",
+          "ttftMs": 42,
+          "completionTokens": 109,
+          "tokensPerSec": 157.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Ezra Winter\",\"town\":\"Fenton\"},\"delivery_date\":\"2026-07-04\",\"items\":[{\"item\":\"lamps\",\"quantity\":10},{\"item\":\"rings\",\"quantity\":2},{\"item\":\"rods\",\"quantity\":8}]}",
+          "extraction": "fenced",
+          "constraintsMet": 7,
+          "constraintsTotal": 9,
+          "constraintsEarned": 7,
+          "constraintsEarnable": 9,
+          "streamMarks": [
+            [
+              241,
+              32
+            ],
+            [
+              443,
+              64
+            ],
+            [
+              645,
+              96
+            ],
+            [
+              726,
+              108
+            ]
+          ],
+          "fieldsWrong": [
+            "items[1].item",
+            "items[2].item"
+          ],
+          "promptTokens": 255
+        },
+        {
+          "taskId": "JSON_L6_2",
+          "latencyMs": 660,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```json\n{\n  \"customer\": {\"name\": \"Tamsin Oakes\", \"town\": \"Thornby\"},\n  \"delivery_date\": \"2027-08-11\",\n  \"items\": [\n    {\n      \"item\": \"lamps\",\n      \"quantity\": 18\n    },\n    {\n      \"item\": \"candles\",\n      \"quantity\": 3,\n      \"unit\": \"dozen\"\n    }\n  ]\n}\n```",
+          "ttftMs": 43,
+          "completionTokens": 100,
+          "tokensPerSec": 160.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Tamsin Oakes\",\"town\":\"Thornby\"},\"delivery_date\":\"2027-08-11\",\"items\":[{\"item\":\"lamps\",\"quantity\":18},{\"item\":\"candles\",\"quantity\":3,\"unit\":\"dozen\"}]}",
+          "extraction": "fenced",
+          "constraintsMet": 6,
+          "constraintsTotal": 9,
+          "constraintsEarned": 5,
+          "constraintsEarnable": 9,
+          "streamMarks": [
+            [
+              245,
+              32
+            ],
+            [
+              444,
+              64
+            ],
+            [
+              635,
+              96
+            ],
+            [
+              660,
+              99
+            ]
+          ],
+          "fieldsWrong": [
+            "items[1].quantity",
+            "items[2].item",
+            "items[2].quantity",
+            "+items[1].unit"
+          ],
+          "promptTokens": 258
+        }
+      ],
+      "runtime": {
+        "modelId": "qwen2.5-0.5b-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "qwen2"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 3,
+      "horseId": "llama32_1b",
+      "name": "Llama 3.2 1B",
+      "accuracy": 0.33,
+      "clears": 4,
+      "fences": 12,
+      "faults": 32,
+      "partial": 5.886,
+      "tokens": 820,
+      "avgLatencyMs": 678,
+      "judgeScore": 86.615,
+      "finalTimeSeconds": 8.14,
+      "tasks": [
+        {
+          "taskId": "JSON_L1_1",
+          "latencyMs": 538,
+          "accuracy": 1,
+          "score": 22.305,
+          "output": "Here is the order note in JSON format:\n\n```\n{\n  \"customer\": {\n    \"name\": \"Cosmo Crane\",\n    \"town\": \"Hartmere\"\n  },\n  \"delivery_date\": \"2026-01-16\"\n}\n```",
+          "ttftMs": 84,
+          "completionTokens": 53,
+          "tokensPerSec": 114.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Cosmo Crane\",\"town\":\"Hartmere\"},\"delivery_date\":\"2026-01-16\"}",
+          "extraction": "fenced",
+          "constraintsMet": 3,
+          "constraintsTotal": 3,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              356,
+              32
+            ],
+            [
+              537,
+              52
+            ]
+          ],
+          "promptTokens": 142
+        },
+        {
+          "taskId": "JSON_L1_2",
+          "latencyMs": 527,
+          "accuracy": 1,
+          "score": 22.77,
+          "output": "Here is the order note in JSON format:\n\n```\n{\n  \"customer\": {\n    \"name\": \"Finn Oakes\",\n    \"town\": \"Langham\"\n  },\n  \"delivery_date\": \"2027-04-14\"\n}\n```",
+          "ttftMs": 53,
+          "completionTokens": 53,
+          "tokensPerSec": 109.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Finn Oakes\",\"town\":\"Langham\"},\"delivery_date\":\"2027-04-14\"}",
+          "extraction": "fenced",
+          "constraintsMet": 3,
+          "constraintsTotal": 3,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              336,
+              32
+            ],
+            [
+              527,
+              52
+            ]
+          ],
+          "promptTokens": 140
+        },
+        {
+          "taskId": "JSON_L2_1",
+          "latencyMs": 802,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Here is the order note converted to JSON:\n\n```\n{\n  \"customer\": {\n    \"name\": \"Quill Vale (Carstead)\",\n    \"town\": \"Unknown\"\n  },\n  \"delivery_date\": \"2026-09-09\",\n  \"reply\": {\n    \"message\": \"Ring twice at the side gate. The delivery date is 9 September 2026.\"\n  }\n}\n```",
+          "ttftMs": 56,
+          "completionTokens": 84,
+          "tokensPerSec": 111.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Quill Vale (Carstead)\",\"town\":\"Unknown\"},\"delivery_date\":\"2026-09-09\",\"reply\":{\"message\":\"Ring twice at the side gate. The delivery date is 9 September 2026.\"}}",
+          "extraction": "fenced",
+          "constraintsMet": 1,
+          "constraintsTotal": 3,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              336,
+              32
+            ],
+            [
+              621,
+              64
+            ],
+            [
+              802,
+              83
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "+reply.message"
+          ],
+          "promptTokens": 149
+        },
+        {
+          "taskId": "JSON_L2_2",
+          "latencyMs": 482,
+          "accuracy": 1,
+          "score": 24.896,
+          "output": "Here is the order note converted to JSON:\n\n{\n  \"customer\": {\n    \"name\": \"Orrin Vale\",\n    \"town\": \"Elmham\"\n  },\n  \"delivery_date\": \"2026-01-03\"\n}",
+          "ttftMs": 55,
+          "completionTokens": 51,
+          "tokensPerSec": 117.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Orrin Vale\",\"town\":\"Elmham\"},\"delivery_date\":\"2026-01-03\"}",
+          "extraction": "object",
+          "constraintsMet": 3,
+          "constraintsTotal": 3,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              320,
+              32
+            ],
+            [
+              482,
+              50
+            ]
+          ],
+          "promptTokens": 151
+        },
+        {
+          "taskId": "JSON_L3_1",
+          "latencyMs": 719,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Here is the JSON representation of the order note:\n\n```\n{\n  \"customer\": {\n    \"name\": \"Nell Whitlow\",\n    \"town\": \"Belford\"\n  },\n  \"delivery_date\": \"2027-01-16\",\n  \"items\": [\n    \"jugs\",\n    \"47\"\n  ]\n}\n```",
+          "ttftMs": 83,
+          "completionTokens": 71,
+          "tokensPerSec": 110.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Nell Whitlow\",\"town\":\"Belford\"},\"delivery_date\":\"2027-01-16\",\"items\":[\"jugs\",\"47\"]}",
+          "extraction": "fenced",
+          "constraintsMet": 3,
+          "constraintsTotal": 5,
+          "constraintsEarned": 1,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              359,
+              32
+            ],
+            [
+              654,
+              64
+            ],
+            [
+              719,
+              70
+            ]
+          ],
+          "fieldsWrong": [
+            "items[0].item",
+            "items[0].quantity",
+            "+items[0]",
+            "+items[1]"
+          ],
+          "promptTokens": 215
+        },
+        {
+          "taskId": "JSON_L3_2",
+          "latencyMs": 707,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Here is the JSON representation of the order note:\n\n```\n{\n  \"customer\": {\n    \"name\": \"Marlow Tanner\",\n    \"town\": \"Langmore\"\n  },\n  \"delivery_date\": \"2026-09-16\",\n  \"items\": [\n    \"lanterns\",\n    \"8\"\n  ]\n}\n```",
+          "ttftMs": 71,
+          "completionTokens": 70,
+          "tokensPerSec": 108.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Marlow Tanner\",\"town\":\"Langmore\"},\"delivery_date\":\"2026-09-16\",\"items\":[\"lanterns\",\"8\"]}",
+          "extraction": "fenced",
+          "constraintsMet": 3,
+          "constraintsTotal": 5,
+          "constraintsEarned": 1,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              357,
+              32
+            ],
+            [
+              649,
+              64
+            ],
+            [
+              707,
+              69
+            ]
+          ],
+          "fieldsWrong": [
+            "items[0].item",
+            "items[0].quantity",
+            "+items[0]",
+            "+items[1]"
+          ],
+          "promptTokens": 205
+        },
+        {
+          "taskId": "JSON_L4_1",
+          "latencyMs": 721,
+          "accuracy": 1,
+          "score": 16.644,
+          "output": "Here is the JSON representation of the order note:\n\n```\n{\n  \"customer\": {\n    \"name\": \"Nell Pell\",\n    \"town\": \"Elmby\"\n  },\n  \"delivery_date\": \"2026-09-20\",\n  \"items\": [\n    {\"item\": \"bridles\", \"quantity\": 4}\n  ]\n}\n```",
+          "ttftMs": 71,
+          "completionTokens": 75,
+          "tokensPerSec": 113.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Nell Pell\",\"town\":\"Elmby\"},\"delivery_date\":\"2026-09-20\",\"items\":[{\"item\":\"bridles\",\"quantity\":4}]}",
+          "extraction": "fenced",
+          "constraintsMet": 5,
+          "constraintsTotal": 5,
+          "constraintsEarned": 5,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              341,
+              32
+            ],
+            [
+              620,
+              64
+            ],
+            [
+              721,
+              74
+            ]
+          ],
+          "promptTokens": 218
+        },
+        {
+          "taskId": "JSON_L4_2",
+          "latencyMs": 590,
+          "accuracy": 0,
+          "score": 0,
+          "output": "{\n  \"customer\": {\n    \"name\": \"Rhea Harrow\",\n    \"town\": \"Langstead\"\n  },\n  \"delivery_date\": \"2026-03-19\",\n  \"items\": [\n    \"blankets\",\n    \"six blankets\"\n  ]\n}",
+          "ttftMs": 72,
+          "completionTokens": 58,
+          "tokensPerSec": 110,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Rhea Harrow\",\"town\":\"Langstead\"},\"delivery_date\":\"2026-03-19\",\"items\":[\"blankets\",\"six blankets\"]}",
+          "extraction": "object",
+          "constraintsMet": 3,
+          "constraintsTotal": 5,
+          "constraintsEarned": 1,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              351,
+              32
+            ],
+            [
+              590,
+              57
+            ]
+          ],
+          "fieldsWrong": [
+            "items[0].item",
+            "items[0].quantity",
+            "+items[0]",
+            "+items[1]"
+          ],
+          "promptTokens": 218
+        },
+        {
+          "taskId": "JSON_L5_1",
+          "latencyMs": 893,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Here is the JSON representation of the order note:\n\n```\n{\n  \"customer\": {\n    \"name\": \"Leif Harrow\",\n    \"town\": \"Glenmore\"\n  },\n  \"delivery_date\": \"2026-06-14\",\n  \"items\": [\n    {\"item\": \"hinges\", \"quantity\": 4},\n    {\"item\": \"nails\", \"quantity\": 3}\n  ]\n}\n```",
+          "ttftMs": 85,
+          "completionTokens": 90,
+          "tokensPerSec": 110.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Leif Harrow\",\"town\":\"Glenmore\"},\"delivery_date\":\"2026-06-14\",\"items\":[{\"item\":\"hinges\",\"quantity\":4},{\"item\":\"nails\",\"quantity\":3}]}",
+          "extraction": "fenced",
+          "constraintsMet": 6,
+          "constraintsTotal": 7,
+          "constraintsEarned": 6,
+          "constraintsEarnable": 7,
+          "streamMarks": [
+            [
+              368,
+              32
+            ],
+            [
+              662,
+              64
+            ],
+            [
+              893,
+              89
+            ]
+          ],
+          "fieldsWrong": [
+            "items[0].quantity"
+          ],
+          "promptTokens": 230
+        },
+        {
+          "taskId": "JSON_L5_2",
+          "latencyMs": 835,
+          "accuracy": 0,
+          "score": 0,
+          "output": "{\n  \"customer\": {\n    \"name\": \"Imogen Winter\",\n    \"town\": \"Kingswick\"\n  },\n  \"delivery_date\": \"2026-12-10\",\n  \"items\": [\n    {\"item\": \"sacks\", \"quantity\": 5}\n  ],\n  \"order_line\": [\n    {\"item\": \"candles\", \"quantity\": 36}\n  ]\n}",
+          "ttftMs": 82,
+          "completionTokens": 84,
+          "tokensPerSec": 110.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Imogen Winter\",\"town\":\"Kingswick\"},\"delivery_date\":\"2026-12-10\",\"items\":[{\"item\":\"sacks\",\"quantity\":5}],\"order_line\":[{\"item\":\"candles\",\"quantity\":36}]}",
+          "extraction": "object",
+          "constraintsMet": 5,
+          "constraintsTotal": 7,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 7,
+          "streamMarks": [
+            [
+              354,
+              32
+            ],
+            [
+              651,
+              64
+            ],
+            [
+              835,
+              83
+            ]
+          ],
+          "fieldsWrong": [
+            "items[1].item",
+            "items[1].quantity",
+            "+order_line[0].item",
+            "+order_line[0].quantity"
+          ],
+          "promptTokens": 233
+        },
+        {
+          "taskId": "JSON_L6_1",
+          "latencyMs": 663,
+          "accuracy": 0,
+          "score": 0,
+          "output": "{\n  \"customer\": {\n    \"name\": \"Ezra Winter\",\n    \"town\": \"Fenton\"\n  },\n  \"delivery_date\": \"2026-07-04\",\n  \"items\": [\n    \"ten lamps\",\n    \"two ropes\",\n    \"eight ladders\"\n  ]\n}",
+          "ttftMs": 84,
+          "completionTokens": 64,
+          "tokensPerSec": 108.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Ezra Winter\",\"town\":\"Fenton\"},\"delivery_date\":\"2026-07-04\",\"items\":[\"ten lamps\",\"two ropes\",\"eight ladders\"]}",
+          "extraction": "object",
+          "constraintsMet": 3,
+          "constraintsTotal": 9,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 9,
+          "streamMarks": [
+            [
+              369,
+              32
+            ],
+            [
+              663,
+              63
+            ]
+          ],
+          "fieldsWrong": [
+            "items[0].item",
+            "items[0].quantity",
+            "items[1].item",
+            "items[1].quantity",
+            "items[2].item",
+            "items[2].quantity",
+            "+items[0]",
+            "+items[1]",
+            "+items[2]"
+          ],
+          "promptTokens": 233
+        },
+        {
+          "taskId": "JSON_L6_2",
+          "latencyMs": 664,
+          "accuracy": 0,
+          "score": 0,
+          "output": "{\n  \"customer\": {\n    \"name\": \"Tamsin Oakes\",\n    \"town\": \"Thornby\"\n  },\n  \"delivery_date\": \"2027-08-11\",\n  \"items\": [\n    \"18 lamps\",\n    \"three dozen candles\",\n    \"10 saddles\"\n  ]\n}",
+          "ttftMs": 85,
+          "completionTokens": 67,
+          "tokensPerSec": 114,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Tamsin Oakes\",\"town\":\"Thornby\"},\"delivery_date\":\"2027-08-11\",\"items\":[\"18 lamps\",\"three dozen candles\",\"10 saddles\"]}",
+          "extraction": "object",
+          "constraintsMet": 3,
+          "constraintsTotal": 9,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 9,
+          "streamMarks": [
+            [
+              358,
+              32
+            ],
+            [
+              637,
+              64
+            ],
+            [
+              664,
+              66
+            ]
+          ],
+          "fieldsWrong": [
+            "items[0].item",
+            "items[0].quantity",
+            "items[1].item",
+            "items[1].quantity",
+            "items[2].item",
+            "items[2].quantity",
+            "+items[0]",
+            "+items[1]",
+            "+items[2]"
+          ],
+          "promptTokens": 233
+        }
+      ],
+      "runtime": {
+        "modelId": "llama-3.2-1b-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "llama"
+      },
+      "pedigree": {
+        "bloodline": "Llama",
+        "stable": "Meta AI",
+        "silks": {
+          "primary": "#0064e0",
+          "secondary": "#ffffff"
+        }
+      }
+    },
+    {
+      "position": 4,
+      "horseId": "smollm2_360m",
+      "name": "SmolLM2 360M",
+      "accuracy": 0.25,
+      "clears": 3,
+      "fences": 12,
+      "faults": 36,
+      "partial": 5.489,
+      "tokens": 784,
+      "avgLatencyMs": 378,
+      "judgeScore": 99.53,
+      "finalTimeSeconds": 4.53,
+      "tasks": [
+        {
+          "taskId": "JSON_L1_1",
+          "latencyMs": 267,
+          "accuracy": 0,
+          "score": 0,
+          "output": "{\n  \"customer\": {\n    \"name\": \"\",\n    \"town\": \"\"\n  },\n  \"delivery_date\": \"2026-01-16\"\n}",
+          "ttftMs": 52,
+          "completionTokens": 39,
+          "tokensPerSec": 176.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"\",\"town\":\"\"},\"delivery_date\":\"2026-01-16\"}",
+          "extraction": "object",
+          "constraintsMet": 1,
+          "constraintsTotal": 3,
+          "constraintsEarned": 1,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              230,
+              32
+            ],
+            [
+              267,
+              38
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town"
+          ],
+          "promptTokens": 183
+        },
+        {
+          "taskId": "JSON_L1_2",
+          "latencyMs": 285,
+          "accuracy": 1,
+          "score": 42.105,
+          "output": "{\n  \"customer\": {\n    \"name\": \"Finn Oakes\",\n    \"town\": \"Langham\"\n  },\n  \"delivery_date\": \"2027-04-14\"\n}",
+          "ttftMs": 29,
+          "completionTokens": 49,
+          "tokensPerSec": 187.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Finn Oakes\",\"town\":\"Langham\"},\"delivery_date\":\"2027-04-14\"}",
+          "extraction": "object",
+          "constraintsMet": 3,
+          "constraintsTotal": 3,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              193,
+              32
+            ],
+            [
+              285,
+              48
+            ]
+          ],
+          "promptTokens": 182
+        },
+        {
+          "taskId": "JSON_L2_1",
+          "latencyMs": 220,
+          "accuracy": 0,
+          "score": 0,
+          "output": "{\n  \"customer\": {\n    \"name\": \"\",\n    \"town\": \"\"\n  },\n  \"delivery_date\": \"9 September 2026\"\n}",
+          "ttftMs": 33,
+          "completionTokens": 36,
+          "tokensPerSec": 187.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"\",\"town\":\"\"},\"delivery_date\":\"9 September 2026\"}",
+          "extraction": "object",
+          "constraintsMet": 0,
+          "constraintsTotal": 3,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              198,
+              32
+            ],
+            [
+              220,
+              35
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "delivery_date"
+          ],
+          "promptTokens": 195
+        },
+        {
+          "taskId": "JSON_L2_2",
+          "latencyMs": 276,
+          "accuracy": 0,
+          "score": 0,
+          "output": "{\n  \"customer\": {\n    \"name\": \"Orrin Vale\",\n    \"town\": \"Elmham\"\n  },\n  \"delivery_date\": \"2026-03-03\"\n}",
+          "ttftMs": 29,
+          "completionTokens": 48,
+          "tokensPerSec": 190.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Orrin Vale\",\"town\":\"Elmham\"},\"delivery_date\":\"2026-03-03\"}",
+          "extraction": "object",
+          "constraintsMet": 2,
+          "constraintsTotal": 3,
+          "constraintsEarned": 2,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              195,
+              32
+            ],
+            [
+              276,
+              47
+            ]
+          ],
+          "fieldsWrong": [
+            "delivery_date"
+          ],
+          "promptTokens": 197
+        },
+        {
+          "taskId": "JSON_L3_1",
+          "latencyMs": 413,
+          "accuracy": 1,
+          "score": 29.056,
+          "output": "{\n  \"customer\": {\n    \"name\": \"Nell Whitlow\",\n    \"town\": \"Belford\"\n  },\n  \"delivery_date\": \"2027-01-16\",\n  \"items\": [\n    {\n      \"item\": \"jugs\",\n      \"quantity\": 47\n    }\n  ]\n}",
+          "ttftMs": 44,
+          "completionTokens": 74,
+          "tokensPerSec": 197.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Nell Whitlow\",\"town\":\"Belford\"},\"delivery_date\":\"2027-01-16\",\"items\":[{\"item\":\"jugs\",\"quantity\":47}]}",
+          "extraction": "object",
+          "constraintsMet": 5,
+          "constraintsTotal": 5,
+          "constraintsEarned": 5,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              204,
+              32
+            ],
+            [
+              363,
+              64
+            ],
+            [
+              413,
+              73
+            ]
+          ],
+          "promptTokens": 264
+        },
+        {
+          "taskId": "JSON_L3_2",
+          "latencyMs": 397,
+          "accuracy": 0,
+          "score": 0,
+          "output": "{\n  \"customer\": {\n    \"name\": Marlow Tanner,\n    \"town\": Langmore\n  },\n  \"delivery_date\": \"2026-09-16\",\n  \"items\": [\n    {\n      \"item\": \"Lanterns\",\n      \"quantity\": 8\n    }\n  ]\n}",
+          "ttftMs": 33,
+          "completionTokens": 70,
+          "tokensPerSec": 189.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"item\":\"Lanterns\",\"quantity\":8}",
+          "extraction": "object",
+          "constraintsMet": 0,
+          "constraintsTotal": 5,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              197,
+              32
+            ],
+            [
+              365,
+              64
+            ],
+            [
+              397,
+              69
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "delivery_date",
+            "items[0].item",
+            "items[0].quantity",
+            "+item",
+            "+quantity"
+          ],
+          "promptTokens": 254
+        },
+        {
+          "taskId": "JSON_L4_1",
+          "latencyMs": 429,
+          "accuracy": 0,
+          "score": 0,
+          "output": "{\n  \"customer\": {\n    \"name\": \"Nell Pell\",\n    \"town\": \"Elmby\"\n  },\n  \"delivery_date\": \"2026-09-20\",\n  \"items\": [\n    {\n      \"item\": \"Bread\",\n      \"quantity\": 1\n    }\n  ]\n}",
+          "ttftMs": 45,
+          "completionTokens": 73,
+          "tokensPerSec": 187.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Nell Pell\",\"town\":\"Elmby\"},\"delivery_date\":\"2026-09-20\",\"items\":[{\"item\":\"Bread\",\"quantity\":1}]}",
+          "extraction": "object",
+          "constraintsMet": 3,
+          "constraintsTotal": 5,
+          "constraintsEarned": 3,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              216,
+              32
+            ],
+            [
+              382,
+              64
+            ],
+            [
+              429,
+              72
+            ]
+          ],
+          "fieldsWrong": [
+            "items[0].item",
+            "items[0].quantity"
+          ],
+          "promptTokens": 271
+        },
+        {
+          "taskId": "JSON_L4_2",
+          "latencyMs": 423,
+          "accuracy": 1,
+          "score": 28.369,
+          "output": "{\n  \"customer\": {\n    \"name\": \"Rhea Harrow\",\n    \"town\": \"Langstead\"\n  },\n  \"delivery_date\": \"2026-03-19\",\n  \"items\": [\n    {\n      \"item\": \"blankets\",\n      \"quantity\": 6\n    }\n  ]\n}",
+          "ttftMs": 41,
+          "completionTokens": 73,
+          "tokensPerSec": 188.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Rhea Harrow\",\"town\":\"Langstead\"},\"delivery_date\":\"2026-03-19\",\"items\":[{\"item\":\"blankets\",\"quantity\":6}]}",
+          "extraction": "object",
+          "constraintsMet": 5,
+          "constraintsTotal": 5,
+          "constraintsEarned": 5,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              206,
+              32
+            ],
+            [
+              374,
+              64
+            ],
+            [
+              423,
+              72
+            ]
+          ],
+          "promptTokens": 269
+        },
+        {
+          "taskId": "JSON_L5_1",
+          "latencyMs": 386,
+          "accuracy": 0,
+          "score": 0,
+          "output": "{\n  \"customer\": {\n    \"name\": Leif Harrow,\n    \"town\": Glenmore\n  },\n  \"delivery_date\": \"June 14, 2026\",\n  \"items\": [\n    {\n      \"item\": \"hinges\",\n      \"quantity\": 4\n    }\n  ]\n}",
+          "ttftMs": 40,
+          "completionTokens": 69,
+          "tokensPerSec": 196.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"item\":\"hinges\",\"quantity\":4}",
+          "extraction": "object",
+          "constraintsMet": 0,
+          "constraintsTotal": 7,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 7,
+          "streamMarks": [
+            [
+              203,
+              32
+            ],
+            [
+              361,
+              64
+            ],
+            [
+              386,
+              68
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "delivery_date",
+            "items[0].item",
+            "items[0].quantity",
+            "items[1].item",
+            "items[1].quantity",
+            "+item",
+            "+quantity"
+          ],
+          "promptTokens": 281
+        },
+        {
+          "taskId": "JSON_L5_2",
+          "latencyMs": 369,
+          "accuracy": 0,
+          "score": 0,
+          "output": "{\n  \"customer\": {\n    \"name\": \"\",\n    \"town\": \"\"\n  },\n  \"delivery_date\": \"2026-12-01\",\n  \"items\": [\n    {\n      \"item\": \"two dozen candles\",\n      \"quantity\": 36\n    }\n  ]\n}",
+          "ttftMs": 40,
+          "completionTokens": 66,
+          "tokensPerSec": 197.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"\",\"town\":\"\"},\"delivery_date\":\"2026-12-01\",\"items\":[{\"item\":\"two dozen candles\",\"quantity\":36}]}",
+          "extraction": "object",
+          "constraintsMet": 0,
+          "constraintsTotal": 7,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 7,
+          "streamMarks": [
+            [
+              198,
+              32
+            ],
+            [
+              358,
+              64
+            ],
+            [
+              369,
+              65
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "delivery_date",
+            "items[0].item",
+            "items[0].quantity",
+            "items[1].item",
+            "items[1].quantity"
+          ],
+          "promptTokens": 286
+        },
+        {
+          "taskId": "JSON_L6_1",
+          "latencyMs": 635,
+          "accuracy": 0,
+          "score": 0,
+          "output": "{\n  \"customer\": {\n    \"name\": \"Ezra Winter\",\n    \"town\": \"Fenton\"\n  },\n  \"delivery_date\": \"2026-07-04\",\n  \"items\": [\n    {\n      \"item\": \"ten lamps\",\n      \"quantity\": 10\n    },\n    {\n      \"item\": \"twelve ladders\",\n      \"quantity\": 12\n    },\n    {\n      \"item\": \"fourteen ropes\",\n      \"quantity\": 4\n    }\n  ]\n}",
+          "ttftMs": 41,
+          "completionTokens": 113,
+          "tokensPerSec": 188.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Ezra Winter\",\"town\":\"Fenton\"},\"delivery_date\":\"2026-07-04\",\"items\":[{\"item\":\"ten lamps\",\"quantity\":10},{\"item\":\"twelve ladders\",\"quantity\":12},{\"item\":\"fourteen ropes\",\"quantity\":4}]}",
+          "extraction": "object",
+          "constraintsMet": 4,
+          "constraintsTotal": 9,
+          "constraintsEarned": 4,
+          "constraintsEarnable": 9,
+          "streamMarks": [
+            [
+              207,
+              32
+            ],
+            [
+              376,
+              64
+            ],
+            [
+              545,
+              96
+            ],
+            [
+              635,
+              112
+            ]
+          ],
+          "fieldsWrong": [
+            "items[0].item",
+            "items[1].item",
+            "items[1].quantity",
+            "items[2].item",
+            "items[2].quantity"
+          ],
+          "promptTokens": 283
+        },
+        {
+          "taskId": "JSON_L6_2",
+          "latencyMs": 434,
+          "accuracy": 0,
+          "score": 0,
+          "output": "{\n  \"customer\": {\n    \"name\": \"Tamsin Oakes\",\n    \"town\": \"Thornby\"\n  },\n  \"delivery_date\": \"2027-08-11\",\n  \"items\": [\n    {\n      \"item\": \"lamps\",\n      \"quantity\": 1\n    }\n  ]\n}",
+          "ttftMs": 43,
+          "completionTokens": 74,
+          "tokensPerSec": 186.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Tamsin Oakes\",\"town\":\"Thornby\"},\"delivery_date\":\"2027-08-11\",\"items\":[{\"item\":\"lamps\",\"quantity\":1}]}",
+          "extraction": "object",
+          "constraintsMet": 4,
+          "constraintsTotal": 9,
+          "constraintsEarned": 4,
+          "constraintsEarnable": 9,
+          "streamMarks": [
+            [
+              211,
+              32
+            ],
+            [
+              381,
+              64
+            ],
+            [
+              434,
+              73
+            ]
+          ],
+          "fieldsWrong": [
+            "items[0].quantity",
+            "items[1].item",
+            "items[1].quantity",
+            "items[2].item",
+            "items[2].quantity"
+          ],
+          "promptTokens": 287
+        }
+      ],
+      "runtime": {
+        "modelId": "smollm2-360m-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "llama"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 5,
+      "horseId": "gemma3_270m",
+      "name": "Gemma 3 270M",
+      "accuracy": 0,
+      "clears": 0,
+      "fences": 12,
+      "faults": 48,
+      "partial": 0.686,
+      "tokens": 1115,
+      "avgLatencyMs": 676,
+      "judgeScore": 0,
+      "finalTimeSeconds": 8.11,
+      "tasks": [
+        {
+          "taskId": "JSON_L1_1",
+          "latencyMs": 913,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```json\n{\n  \"customer\": {\"name\": \"Cosmo Crane\", \"town\": \"Hartmere\"}, who placed the order and where they are,\n  \"delivery_date\": \"2026-01-16\",\n  \"order_status\": \"Shipped\",\n  \"shipping_address\": \"123 Main Street, Hartmere, OH 45101\"\n}\n```",
+          "ttftMs": 57,
+          "completionTokens": 93,
+          "tokensPerSec": 107.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"name\":\"Cosmo Crane\",\"town\":\"Hartmere\"}",
+          "extraction": "object",
+          "constraintsMet": 0,
+          "constraintsTotal": 3,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              344,
+              32
+            ],
+            [
+              640,
+              64
+            ],
+            [
+              912,
+              92
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "delivery_date",
+            "+name",
+            "+town"
+          ],
+          "promptTokens": 158
+        },
+        {
+          "taskId": "JSON_L1_2",
+          "latencyMs": 666,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```json\n{\n  \"customer\": {\"name\": \"Finn Oakes of Langham\", \"town\": \"London\"}, who placed the order and where they are,\n  \"delivery_date\": \"2027-04-14\",\n  \"order_id\": \"1234567890\",\n  \"reason\": \"Finn Oakes of Langham rang this morning.\"\n}\n```",
+          "ttftMs": 48,
+          "completionTokens": 94,
+          "tokensPerSec": 150.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"name\":\"Finn Oakes of Langham\",\"town\":\"London\"}",
+          "extraction": "object",
+          "constraintsMet": 0,
+          "constraintsTotal": 3,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              283,
+              32
+            ],
+            [
+              487,
+              64
+            ],
+            [
+              666,
+              93
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "delivery_date",
+            "+name",
+            "+town"
+          ],
+          "promptTokens": 156
+        },
+        {
+          "taskId": "JSON_L2_1",
+          "latencyMs": 383,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```json\n{\n  \"customer\": {\"name\": \"Carstead\", \"town\": \"London\"}, who placed the order and where they are,\n  \"delivery_date\": \"September 9, 2026\"\n}\n```",
+          "ttftMs": 33,
+          "completionTokens": 54,
+          "tokensPerSec": 151.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"name\":\"Carstead\",\"town\":\"London\"}",
+          "extraction": "object",
+          "constraintsMet": 0,
+          "constraintsTotal": 3,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              232,
+              32
+            ],
+            [
+              383,
+              53
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "delivery_date",
+            "+name",
+            "+town"
+          ],
+          "promptTokens": 168
+        },
+        {
+          "taskId": "JSON_L2_2",
+          "latencyMs": 944,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```json\n{\n  \"customer\": {\"name\": \"Orrin Vale\", \"town\": \"Elmham\"},\n  \"delivery_date\": \"3rd of January 2026\",\n  \"order_id\": \"1234567890\",\n  \"status\": \"Shipped\",\n  \"address\": \"123 Elmham Road, Elmham, MA 02101\"\n}\n```",
+          "ttftMs": 38,
+          "completionTokens": 100,
+          "tokensPerSec": 109.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Orrin Vale\",\"town\":\"Elmham\"},\"delivery_date\":\"3rd of January 2026\",\"order_id\":\"1234567890\",\"status\":\"Shipped\",\"address\":\"123 Elmham Road, Elmham, MA 02101\"}",
+          "extraction": "fenced",
+          "constraintsMet": 2,
+          "constraintsTotal": 3,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              290,
+              32
+            ],
+            [
+              604,
+              64
+            ],
+            [
+              908,
+              96
+            ],
+            [
+              943,
+              99
+            ]
+          ],
+          "fieldsWrong": [
+            "delivery_date",
+            "+order_id",
+            "+status",
+            "+address"
+          ],
+          "promptTokens": 171
+        },
+        {
+          "taskId": "JSON_L3_1",
+          "latencyMs": 600,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```json\n{\n  \"customer\": {\"name\": \"Nell Whitlow\", \"town\": \"Belford\"},\n  \"delivery_date\": \"January 16th, 2027\",\n  \"items\": [\n    {\"item\": \"47 jugs\", \"quantity\": 47},\n    {\"item\": \"one entry per order line: the goods as the note names them, how many\"}\n  ]\n}\n```",
+          "ttftMs": 50,
+          "completionTokens": 99,
+          "tokensPerSec": 178.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Nell Whitlow\",\"town\":\"Belford\"},\"delivery_date\":\"January 16th, 2027\",\"items\":[{\"item\":\"47 jugs\",\"quantity\":47},{\"item\":\"one entry per order line: the goods as the note names them, how many\"}]}",
+          "extraction": "fenced",
+          "constraintsMet": 3,
+          "constraintsTotal": 5,
+          "constraintsEarned": 2,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              237,
+              32
+            ],
+            [
+              414,
+              64
+            ],
+            [
+              583,
+              96
+            ],
+            [
+              600,
+              98
+            ]
+          ],
+          "fieldsWrong": [
+            "delivery_date",
+            "items[0].item",
+            "+items[1].item"
+          ],
+          "promptTokens": 237
+        },
+        {
+          "taskId": "JSON_L3_2",
+          "latencyMs": 551,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```json\n{\n  \"customer\": {\"name\": \"Marlow Tanner\", \"town\": \"Langmore\"}, who placed the order and where they are,\n  \"delivery_date\": \"16 September 2026\",\n  \"items\": [\n    {\"item\": \"8 lanterns\", \"quantity\": 1},\n    {\"item\": \"one lantern\", \"quantity\": 1}\n  ]\n}\n```",
+          "ttftMs": 30,
+          "completionTokens": 94,
+          "tokensPerSec": 178.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"name\":\"Marlow Tanner\",\"town\":\"Langmore\"}",
+          "extraction": "object",
+          "constraintsMet": 0,
+          "constraintsTotal": 5,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              193,
+              32
+            ],
+            [
+              371,
+              64
+            ],
+            [
+              551,
+              93
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "delivery_date",
+            "items[0].item",
+            "items[0].quantity",
+            "+name",
+            "+town"
+          ],
+          "promptTokens": 227
+        },
+        {
+          "taskId": "JSON_L4_1",
+          "latencyMs": 880,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```json\n{\n  \"customer\": {\"name\": \"Nell Pell of Elmby\"},\n  \"town\": \"Elmby\",\n  \"delivery_date\": \"September 20th, 2026\",\n  \"items\": [\n    {\"item\": \"two dozen\", \"quantity\": 24},\n    {\"item\": \"one dozen\", \"quantity\": 12}\n  ]\n}\n```",
+          "ttftMs": 44,
+          "completionTokens": 95,
+          "tokensPerSec": 112.4,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Nell Pell of Elmby\"},\"town\":\"Elmby\",\"delivery_date\":\"September 20th, 2026\",\"items\":[{\"item\":\"two dozen\",\"quantity\":24},{\"item\":\"one dozen\",\"quantity\":12}]}",
+          "extraction": "fenced",
+          "constraintsMet": 0,
+          "constraintsTotal": 5,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              301,
+              32
+            ],
+            [
+              619,
+              64
+            ],
+            [
+              880,
+              94
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "delivery_date",
+            "items[0].item",
+            "items[0].quantity",
+            "+town",
+            "+items[1].item",
+            "+items[1].quantity"
+          ],
+          "promptTokens": 242
+        },
+        {
+          "taskId": "JSON_L4_2",
+          "latencyMs": 222,
+          "accuracy": 0,
+          "score": 0,
+          "output": "Okay, I understand. Please provide the JSON data you want me to convert into a JSON object. I will format it according to your specifications.",
+          "ttftMs": 47,
+          "completionTokens": 30,
+          "tokensPerSec": 165.7,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": null,
+          "extraction": "none",
+          "constraintsMet": 0,
+          "constraintsTotal": 5,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              222,
+              29
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "delivery_date",
+            "items[0].item",
+            "items[0].quantity"
+          ],
+          "promptTokens": 242
+        },
+        {
+          "taskId": "JSON_L5_1",
+          "latencyMs": 523,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```json\n{\n  \"customer\": {\"name\": \"Leif Harrow\", \"town\": \"Glenmore\"},\n  \"delivery_date\": \"June 14, 2026\",\n  \"items\": [\n    {\"item\": \"two dozen hinges\", \"quantity\": 3},\n    {\"item\": \"three nails\", \"quantity\": 1}\n  ]\n}\n```",
+          "ttftMs": 35,
+          "completionTokens": 88,
+          "tokensPerSec": 178.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Leif Harrow\",\"town\":\"Glenmore\"},\"delivery_date\":\"June 14, 2026\",\"items\":[{\"item\":\"two dozen hinges\",\"quantity\":3},{\"item\":\"three nails\",\"quantity\":1}]}",
+          "extraction": "fenced",
+          "constraintsMet": 2,
+          "constraintsTotal": 7,
+          "constraintsEarned": 2,
+          "constraintsEarnable": 7,
+          "streamMarks": [
+            [
+              210,
+              32
+            ],
+            [
+              385,
+              64
+            ],
+            [
+              523,
+              87
+            ]
+          ],
+          "fieldsWrong": [
+            "delivery_date",
+            "items[0].item",
+            "items[0].quantity",
+            "items[1].item",
+            "items[1].quantity"
+          ],
+          "promptTokens": 255
+        },
+        {
+          "taskId": "JSON_L5_2",
+          "latencyMs": 1386,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```json\n{\n  \"customer\": {\"name\": \"Imogen Winter\"},\n  \"order_desk\": {\n    \"from\": \"Kingswick\",\n    \"ring\": \"twice at the side gate\",\n    \"put_down\": 5,\n    \"address\": \"Ring twice at the side gate\",\n    \"items\": [\n      {\n        \"item\": \"two dozen candles\",\n        \"quantity\": 24\n      }\n    ]\n  },\n  \"delivery_date\": \"December 10, 2026\",\n  \"items\": [\n    {\n      \"item\": \"one entry per order line: the goods as the note names them\",\n      \"quantity\": 1\n    },\n    {\n      \"item\": \"three dozen candles\",\n      \"quantity\": 36\n    }\n  ]\n}\n```",
+          "ttftMs": 37,
+          "completionTokens": 195,
+          "tokensPerSec": 143.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Imogen Winter\"},\"order_desk\":{\"from\":\"Kingswick\",\"ring\":\"twice at the side gate\",\"put_down\":5,\"address\":\"Ring twice at the side gate\",\"items\":[{\"item\":\"two dozen candles\",\"quantity\":24}]},\"delivery_date\":\"December 10, 2026\",\"items\":[{\"item\":\"one entry per order line: the goods as the note names them\",\"quantity\":1},{\"item\":\"three dozen candles\",\"quantity\":36}]}",
+          "extraction": "fenced",
+          "constraintsMet": 2,
+          "constraintsTotal": 7,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 7,
+          "streamMarks": [
+            [
+              210,
+              32
+            ],
+            [
+              403,
+              64
+            ],
+            [
+              627,
+              96
+            ],
+            [
+              912,
+              128
+            ],
+            [
+              1165,
+              160
+            ],
+            [
+              1368,
+              192
+            ],
+            [
+              1386,
+              194
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.town",
+            "delivery_date",
+            "items[0].item",
+            "items[0].quantity",
+            "items[1].item",
+            "+order_desk.from",
+            "+order_desk.ring",
+            "+order_desk.put_down",
+            "+order_desk.address",
+            "+order_desk.items[0].item",
+            "+order_desk.items[0].quantity"
+          ],
+          "promptTokens": 259
+        },
+        {
+          "taskId": "JSON_L6_1",
+          "latencyMs": 556,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```json\n{\n  \"customer\": {\"name\": \"Ezra Winter\", \"town\": \"Fenton\"}, who placed the order and where they are,\n  \"delivery_date\": \"July 4th 2026\",\n  \"items\": [\n    {\"item\": \"two dozen\", \"quantity\": 24},\n    {\"item\": \"one dozen\", \"quantity\": 12}\n  ]\n}\n```",
+          "ttftMs": 38,
+          "completionTokens": 97,
+          "tokensPerSec": 185.3,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"name\":\"Ezra Winter\",\"town\":\"Fenton\"}",
+          "extraction": "object",
+          "constraintsMet": 0,
+          "constraintsTotal": 9,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 9,
+          "streamMarks": [
+            [
+              209,
+              32
+            ],
+            [
+              382,
+              64
+            ],
+            [
+              549,
+              96
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "delivery_date",
+            "items[0].item",
+            "items[0].quantity",
+            "items[1].item",
+            "items[1].quantity",
+            "items[2].item",
+            "items[2].quantity",
+            "+name",
+            "+town"
+          ],
+          "promptTokens": 255
+        },
+        {
+          "taskId": "JSON_L6_2",
+          "latencyMs": 490,
+          "accuracy": 0,
+          "score": 0,
+          "output": "```json\n{\n  \"customer\": {\"name\": \"Tamsin Oakes of Thornby\"},\n  \"delivery_date\": \"Monday, August 11, 2027\",\n  \"items\": [\n    {\"item\": \"three dozen candles\"},\n    {\"item\": \"one saddle\"}\n  ]\n}\n```",
+          "ttftMs": 33,
+          "completionTokens": 76,
+          "tokensPerSec": 164.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Tamsin Oakes of Thornby\"},\"delivery_date\":\"Monday, August 11, 2027\",\"items\":[{\"item\":\"three dozen candles\"},{\"item\":\"one saddle\"}]}",
+          "extraction": "fenced",
+          "constraintsMet": 0,
+          "constraintsTotal": 9,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 9,
+          "streamMarks": [
+            [
+              205,
+              32
+            ],
+            [
+              400,
+              64
+            ],
+            [
+              490,
+              75
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "delivery_date",
+            "items[0].item",
+            "items[0].quantity",
+            "items[1].item",
+            "items[1].quantity",
+            "items[2].item",
+            "items[2].quantity"
+          ],
+          "promptTokens": 259
+        }
+      ],
+      "runtime": {
+        "modelId": "gemma-3-270m-it-qat",
+        "format": "gguf",
+        "quantization": "Q4_0",
+        "arch": "gemma3"
+      },
+      "pedigree": null
+    },
+    {
+      "position": 6,
+      "horseId": "smollm2_135m",
+      "name": "SmolLM2 135M",
+      "accuracy": 0,
+      "clears": 0,
+      "fences": 12,
+      "faults": 48,
+      "partial": 0,
+      "tokens": 3923,
+      "avgLatencyMs": 1284,
+      "judgeScore": 0,
+      "finalTimeSeconds": 15.4,
+      "tasks": [
+        {
+          "taskId": "JSON_L1_1",
+          "latencyMs": 571,
+          "accuracy": 0,
+          "score": 0,
+          "output": "[JSON_SCALE] Turn this order note into JSON.\n{\n  \"customer\": {\n    \"name\": string,\n    \"town\": string,\n    \"delivery_date\": string,\n    \"address\": string,\n    \"city\": string,\n    \"state\": string,\n    \"zipcode\": string,\n    \"country\": string,\n    \"phoneNumber\": string,\n    \"emailAddress\": string\n  }, who placed the order and where they are,\n  \"delivery_date\": string, the date the order is to be delivered, as YYYY-MM-DD\n}",
+          "ttftMs": 22,
+          "completionTokens": 123,
+          "tokensPerSec": 222.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": null,
+          "extraction": "invalid",
+          "constraintsMet": 0,
+          "constraintsTotal": 3,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              168,
+              32
+            ],
+            [
+              321,
+              64
+            ],
+            [
+              461,
+              96
+            ],
+            [
+              571,
+              122
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "delivery_date"
+          ],
+          "promptTokens": 183
+        },
+        {
+          "taskId": "JSON_L1_2",
+          "latencyMs": 479,
+          "accuracy": 0,
+          "score": 0,
+          "output": "[JSON_SCALE] Turn this order note into JSON.\n{\n  \"customer\": {\n    \"name\": \"Finn Oakes\",\n    \"town\": \"Langham\",\n    \"delivery_date\": \"2027-04-14\",\n    \"order_note\": \"Turn this order note into JSON.\",\n  }, who placed the order and where they are,\n  \"delivery_date\": \"2027-04-14\", the date the order is to be delivered, as YYYY-MM-DD\n}",
+          "ttftMs": 19,
+          "completionTokens": 121,
+          "tokensPerSec": 260.9,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": null,
+          "extraction": "invalid",
+          "constraintsMet": 0,
+          "constraintsTotal": 3,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              144,
+              32
+            ],
+            [
+              267,
+              64
+            ],
+            [
+              386,
+              96
+            ],
+            [
+              479,
+              120
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "delivery_date"
+          ],
+          "promptTokens": 182
+        },
+        {
+          "taskId": "JSON_L2_1",
+          "latencyMs": 311,
+          "accuracy": 0,
+          "score": 0,
+          "output": "[JSON_SCALE] Turn this order note into JSON.\n{\n  \"customer\": {\n    \"name\": \"Quill Vale\",\n    \"town\": \"Carstead\",\n    \"delivery_date\": \"9 September 2026\"\n  }, who placed the order and where they are,\n  \"delivery_date\": \"9 September 2026\"\n}",
+          "ttftMs": 18,
+          "completionTokens": 82,
+          "tokensPerSec": 276.5,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"name\":\"Quill Vale\",\"town\":\"Carstead\",\"delivery_date\":\"9 September 2026\"}",
+          "extraction": "object",
+          "constraintsMet": 0,
+          "constraintsTotal": 3,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              132,
+              32
+            ],
+            [
+              246,
+              64
+            ],
+            [
+              311,
+              81
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "delivery_date",
+            "+name",
+            "+town"
+          ],
+          "promptTokens": 195
+        },
+        {
+          "taskId": "JSON_L2_2",
+          "latencyMs": 411,
+          "accuracy": 0,
+          "score": 0,
+          "output": "[JSON_SCALE] Turn this order note into JSON.\n{\n  \"customer\": {\n    \"name\": \"Elmham\",\n    \"town\": \"Elmham\",\n    \"delivery_date\": \"2026-01-30\"\n  }, who placed the order and where they are,\n  \"delivery_date\": \"2026-01-30\"\n}",
+          "ttftMs": 17,
+          "completionTokens": 88,
+          "tokensPerSec": 220.8,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"name\":\"Elmham\",\"town\":\"Elmham\",\"delivery_date\":\"2026-01-30\"}",
+          "extraction": "object",
+          "constraintsMet": 0,
+          "constraintsTotal": 3,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 3,
+          "streamMarks": [
+            [
+              168,
+              32
+            ],
+            [
+              304,
+              64
+            ],
+            [
+              411,
+              87
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "delivery_date",
+            "+name",
+            "+town"
+          ],
+          "promptTokens": 197
+        },
+        {
+          "taskId": "JSON_L3_1",
+          "latencyMs": 1048,
+          "accuracy": 0,
+          "score": 0,
+          "output": "[JSON_SCALE] Turn this order note into JSON.\n{\n  \"customer\": {\n    \"name\": \"Nell Whitlow\",\n    \"town\": \"Belford\",\n    \"delivery_date\": \"January 16th 2027\",\n    \"items\": [\n      {\n        \"item\": \"jars\",\n        \"quantity\": 4,\n        \"price\": 5.99,\n        \"name\": \"Jar Jacks\"\n      },\n      {\n        \"item\": \"cups\",\n        \"quantity\": 16,\n        \"price\": 7.29,\n        \"name\": \"Cup Cups\"\n      }\n    ]\n  }, who placed the order and where they are,\n  \"delivery_date\": \"January 16th 2027\",\n  \"items\": [\n    {\n      \"item\": \"jars\",\n      \"quantity\": 4,\n      \"price\": 5.99,\n      \"name\": \"Jar Jacks\"\n    },\n    {\n      \"item\": \"cups\",\n      \"quantity\": 16,\n      \"price\": 7.29,\n      \"name\": \"Cup Cups\"\n    }\n  ]\n}",
+          "ttftMs": 29,
+          "completionTokens": 261,
+          "tokensPerSec": 255.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"name\":\"Nell Whitlow\",\"town\":\"Belford\",\"delivery_date\":\"January 16th 2027\",\"items\":[{\"item\":\"jars\",\"quantity\":4,\"price\":5.99,\"name\":\"Jar Jacks\"},{\"item\":\"cups\",\"quantity\":16,\"price\":7.29,\"name\":\"Cup Cups\"}]}",
+          "extraction": "object",
+          "constraintsMet": 0,
+          "constraintsTotal": 5,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              175,
+              32
+            ],
+            [
+              316,
+              64
+            ],
+            [
+              441,
+              96
+            ],
+            [
+              558,
+              128
+            ],
+            [
+              675,
+              160
+            ],
+            [
+              795,
+              192
+            ],
+            [
+              910,
+              224
+            ],
+            [
+              1029,
+              256
+            ],
+            [
+              1048,
+              260
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "delivery_date",
+            "items[0].item",
+            "items[0].quantity",
+            "+name",
+            "+town",
+            "+items[0].price",
+            "+items[0].name",
+            "+items[1].item",
+            "+items[1].quantity",
+            "+items[1].price",
+            "+items[1].name"
+          ],
+          "promptTokens": 264
+        },
+        {
+          "taskId": "JSON_L3_2",
+          "latencyMs": 1038,
+          "accuracy": 0,
+          "score": 0,
+          "output": "[JSON_SCALE] Turn this order note into JSON.\n{\n  \"customer\": {\n    \"name\": \"Marlow Tanner\",\n    \"town\": \"Langmore\",\n    \"delivery_date\": \"16 September 2026\",\n    \"items\": [\n      {\n        \"item\": \"apple\",\n        \"quantity\": 5,\n        \"price\": 3.99,\n        \"address\": \"8-Nine-Acre, Langmore, Kentucky\"\n      },\n      {\n        \"item\": \"banana\",\n        \"quantity\": 10,\n        \"price\": 2.49,\n        \"address\": \"5-6th Street, Langmore, Kentucky\"\n      }\n    ]\n  }, who placed the order and where they are,\n  \"delivery_date\": \"16 September 2026\",\n  \"items\": [\n    {\n      \"item\": \"apple\",\n      \"quantity\": 3,\n      \"price\": 4.99,\n      \"address\": \"8-Nine-Acre, Langmore, Kentucky\"\n    },\n    {\n      \"item\": \"banana\",\n      \"quantity\": 10,\n      \"price\": 2.59,\n      \"address\": \"5-6th Street, Langmore, Kentucky\"\n    }\n  ]\n}",
+          "ttftMs": 20,
+          "completionTokens": 283,
+          "tokensPerSec": 277,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"name\":\"Marlow Tanner\",\"town\":\"Langmore\",\"delivery_date\":\"16 September 2026\",\"items\":[{\"item\":\"apple\",\"quantity\":5,\"price\":3.99,\"address\":\"8-Nine-Acre, Langmore, Kentucky\"},{\"item\":\"banana\",\"quantity\":10,\"price\":2.49,\"address\":\"5-6th Street, Langmore, Kentucky\"}]}",
+          "extraction": "object",
+          "constraintsMet": 0,
+          "constraintsTotal": 5,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              135,
+              32
+            ],
+            [
+              249,
+              64
+            ],
+            [
+              361,
+              96
+            ],
+            [
+              474,
+              128
+            ],
+            [
+              585,
+              160
+            ],
+            [
+              698,
+              192
+            ],
+            [
+              818,
+              224
+            ],
+            [
+              938,
+              256
+            ],
+            [
+              1038,
+              282
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "delivery_date",
+            "items[0].item",
+            "items[0].quantity",
+            "+name",
+            "+town",
+            "+items[0].price",
+            "+items[0].address",
+            "+items[1].item",
+            "+items[1].quantity",
+            "+items[1].price",
+            "+items[1].address"
+          ],
+          "promptTokens": 254
+        },
+        {
+          "taskId": "JSON_L4_1",
+          "latencyMs": 1074,
+          "accuracy": 0,
+          "score": 0,
+          "output": "[JSON_SCALE] Turn this order note into JSON.\n{\n  \"customer\": {\n    \"name\": \"Nell Pell of Elmby\",\n    \"town\": \"Elmby\",\n    \"delivery_date\": \"September 20th 2026\",\n    \"items\": [\n      {\n        \"item\": \"two dozen\",\n        \"quantity\": 4,\n        \"price\": 15.99,\n        \"booking_time\": \"at the side gate\"\n      },\n      {\n        \"item\": \"one hundred fifty six twenty five eight thirty four seven ten one hundred ninety nine two thousand three hundred forty-nine\",\n        \"quantity\": 2048,\n        \"price\": 15.99,\n        \"booking_time\": \"at the side gate\"\n      }\n    ]\n  }, who placed the order and where they are,\n  \"delivery_date\": \"September 20th 2026\", the date the order is to be delivered, as YYYY-MM-DD,\n  \"items\": [{\"item\": \"two dozen\", \"quantity\": 4}, {\n        \"item\": \"one hundred fifty six twenty five eight thirty four seven ten one hundred ninety nine two thousand three hundred forty-nine\"},\n        \"price\": 15.99\n    ]]\n}",
+          "ttftMs": 21,
+          "completionTokens": 287,
+          "tokensPerSec": 271.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"name\":\"Nell Pell of Elmby\",\"town\":\"Elmby\",\"delivery_date\":\"September 20th 2026\",\"items\":[{\"item\":\"two dozen\",\"quantity\":4,\"price\":15.99,\"booking_time\":\"at the side gate\"},{\"item\":\"one hundred fifty six twenty five eight thirty four seven ten one hundred ninety nine two thousand three hundred forty-nine\",\"quantity\":2048,\"price\":15.99,\"booking_time\":\"at the side gate\"}]}",
+          "extraction": "object",
+          "constraintsMet": 1,
+          "constraintsTotal": 5,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              139,
+              32
+            ],
+            [
+              259,
+              64
+            ],
+            [
+              376,
+              96
+            ],
+            [
+              493,
+              128
+            ],
+            [
+              610,
+              160
+            ],
+            [
+              729,
+              192
+            ],
+            [
+              847,
+              224
+            ],
+            [
+              964,
+              256
+            ],
+            [
+              1074,
+              286
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "delivery_date",
+            "items[0].item",
+            "+name",
+            "+town",
+            "+items[0].price",
+            "+items[0].booking_time",
+            "+items[1].item",
+            "+items[1].quantity",
+            "+items[1].price",
+            "+items[1].booking_time"
+          ],
+          "promptTokens": 271
+        },
+        {
+          "taskId": "JSON_L4_2",
+          "latencyMs": 556,
+          "accuracy": 0,
+          "score": 0,
+          "output": "[JSON_SCALE] Turn this order note into JSON.\n{\n  \"customer\": {\n    \"name\": \"Rhea Harrow\",\n    \"town\": \"Langstead\",\n    \"delivery_date\": \"19 March 2026\",\n    \"items\": [\n      {\n        \"item\": \"two dozen\",\n        \"quantity\": 24,\n        \"price\": 5.75,\n        \"status\": \"cancelled\"\n      },\n      {\n        \"item\": \"one blanket\",\n        \"quantity\": 1,\n        \"price\": 0.99,\n        \"status\": \"in progress\"\n      }\n    ]\n  }\n}",
+          "ttftMs": 22,
+          "completionTokens": 142,
+          "tokensPerSec": 264,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"customer\":{\"name\":\"Rhea Harrow\",\"town\":\"Langstead\",\"delivery_date\":\"19 March 2026\",\"items\":[{\"item\":\"two dozen\",\"quantity\":24,\"price\":5.75,\"status\":\"cancelled\"},{\"item\":\"one blanket\",\"quantity\":1,\"price\":0.99,\"status\":\"in progress\"}]}}",
+          "extraction": "object",
+          "constraintsMet": 2,
+          "constraintsTotal": 5,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 5,
+          "streamMarks": [
+            [
+              137,
+              32
+            ],
+            [
+              252,
+              64
+            ],
+            [
+              372,
+              96
+            ],
+            [
+              497,
+              128
+            ],
+            [
+              556,
+              141
+            ]
+          ],
+          "fieldsWrong": [
+            "delivery_date",
+            "items[0].item",
+            "items[0].quantity",
+            "+customer.delivery_date",
+            "+customer.items[0].item",
+            "+customer.items[0].quantity",
+            "+customer.items[0].price",
+            "+customer.items[0].status",
+            "+customer.items[1].item",
+            "+customer.items[1].quantity",
+            "+customer.items[1].price",
+            "+customer.items[1].status"
+          ],
+          "promptTokens": 269
+        },
+        {
+          "taskId": "JSON_L5_1",
+          "latencyMs": 612,
+          "accuracy": 0,
+          "score": 0,
+          "output": "[JSON_SCALE] Turn this order note into JSON.\n{\n  \"customer\": {\n    \"name\": \"Leif Harrow\",\n    \"town\": \"Glenmore\",\n    \"delivery_date\": \"June 14, 2026\",\n    \"items\": [\n      {\n        \"item\": \"two dozen hinges\",\n        \"quantity\": 24\n      },\n      {\n        \"item\": \"three nails\"\n      }\n    ]\n  }, who placed the order and where they are,\n  \"delivery_date\": \"June 14, 2026\", add three nails. The delivery date is June 14, 2026. Add one more nail.\n}",
+          "ttftMs": 25,
+          "completionTokens": 152,
+          "tokensPerSec": 257.2,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"name\":\"Leif Harrow\",\"town\":\"Glenmore\",\"delivery_date\":\"June 14, 2026\",\"items\":[{\"item\":\"two dozen hinges\",\"quantity\":24},{\"item\":\"three nails\"}]}",
+          "extraction": "object",
+          "constraintsMet": 0,
+          "constraintsTotal": 7,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 7,
+          "streamMarks": [
+            [
+              160,
+              32
+            ],
+            [
+              285,
+              64
+            ],
+            [
+              403,
+              96
+            ],
+            [
+              521,
+              128
+            ],
+            [
+              612,
+              151
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "delivery_date",
+            "items[0].item",
+            "items[0].quantity",
+            "items[1].item",
+            "items[1].quantity",
+            "+name",
+            "+town"
+          ],
+          "promptTokens": 281
+        },
+        {
+          "taskId": "JSON_L5_2",
+          "latencyMs": 812,
+          "accuracy": 0,
+          "score": 0,
+          "output": "[JSON_SCALE] Turn this order note into JSON.\n{\n  \"customer\": {\n    \"name\": \"John Doe\",\n    \"town\": \"London\",\n    \"delivery_date\": \"2026-12-30\",\n    \"items\": [\n      {\n        \"item\": \"two dozen\",\n        \"quantity\": 5,\n        \"price\": 4.99,\n        \"address\": \"John Doe, London, UK\"\n      },\n      {\n        \"item\": \"three sixes\",\n        \"quantity\": 10,\n        \"price\": 2.99,\n        \"address\": \"London, UK\"\n      }\n    ]\n  }, who placed the order and where they are,\n  \"delivery_date\": \"2026-12-30\", the date the order is to be delivered, as YYYY-MM-DD,\n  \"items\": [{\"item\": \"two dozen\", \"quantity\": 5}, {...}]\n}",
+          "ttftMs": 22,
+          "completionTokens": 214,
+          "tokensPerSec": 269.6,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"name\":\"John Doe\",\"town\":\"London\",\"delivery_date\":\"2026-12-30\",\"items\":[{\"item\":\"two dozen\",\"quantity\":5,\"price\":4.99,\"address\":\"John Doe, London, UK\"},{\"item\":\"three sixes\",\"quantity\":10,\"price\":2.99,\"address\":\"London, UK\"}]}",
+          "extraction": "object",
+          "constraintsMet": 1,
+          "constraintsTotal": 7,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 7,
+          "streamMarks": [
+            [
+              142,
+              32
+            ],
+            [
+              263,
+              64
+            ],
+            [
+              382,
+              96
+            ],
+            [
+              502,
+              128
+            ],
+            [
+              620,
+              160
+            ],
+            [
+              734,
+              192
+            ],
+            [
+              812,
+              213
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "delivery_date",
+            "items[0].item",
+            "items[1].item",
+            "items[1].quantity",
+            "+name",
+            "+town",
+            "+items[0].price",
+            "+items[0].address",
+            "+items[1].price",
+            "+items[1].address"
+          ],
+          "promptTokens": 286
+        },
+        {
+          "taskId": "JSON_L6_1",
+          "latencyMs": 475,
+          "accuracy": 0,
+          "score": 0,
+          "output": "[JSON_SCALE] Turn this order note into JSON.\n{\n  \"customer\": {\n    \"name\": \"Ezra Winter\",\n    \"town\": \"Fenton\",\n    \"delivery_date\": \"July 4th, 2026\",\n    \"items\": [\n      {\n        \"item\": \"two dozen\",\n        \"quantity\": 8\n      }\n    ],\n    \"delivery_date\": \"7/15/2026\"\n  },\n  \"who placed the order and where they are: Ezra Winter in Fenton, Virginia.\n}",
+          "ttftMs": 22,
+          "completionTokens": 122,
+          "tokensPerSec": 267.1,
+          "finishReason": "stop",
+          "truncated": false,
+          "extracted": "{\"name\":\"Ezra Winter\",\"town\":\"Fenton\",\"delivery_date\":\"7/15/2026\",\"items\":[{\"item\":\"two dozen\",\"quantity\":8}]}",
+          "extraction": "object",
+          "constraintsMet": 0,
+          "constraintsTotal": 9,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 9,
+          "streamMarks": [
+            [
+              137,
+              32
+            ],
+            [
+              253,
+              64
+            ],
+            [
+              371,
+              96
+            ],
+            [
+              475,
+              121
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "delivery_date",
+            "items[0].item",
+            "items[0].quantity",
+            "items[1].item",
+            "items[1].quantity",
+            "items[2].item",
+            "items[2].quantity",
+            "+name",
+            "+town"
+          ],
+          "promptTokens": 283
+        },
+        {
+          "taskId": "JSON_L6_2",
+          "latencyMs": 8017,
+          "accuracy": 0,
+          "score": 0,
+          "output": "[JSON_SCALE] Turn this order note into JSON.\n{\n  \"customer\": {\n    \"name\": \"Tamsin Oakes\",\n    \"town\": \"Thornby\",\n    \"delivery_date\": \"August 11, 2027\",\n    \"items\": [\n      {\n        \"item\": \"two dozen candles\",\n        \"quantity\": 24,\n        \"price\": 5.99,\n        \"cancellation_reason\": \"cancelled\"\n      },\n      {\n        \"item\": \"three dozen saddles\",\n        \"quantity\": 30,\n        \"price\": 18.99,\n        \"cancellation_reason\": \"canceled\"\n      }\n    ],\n    \"delivery_date\": \"August 11, 2027\",\n    \"items\": [\n      {\n        \"item\": \"one dozen candles\",\n        \"quantity\": 45,\n        \"price\": 8.99,\n        \"cancellation_reason\": \"cancelled\"\n      },\n      {\n        \"item\": \"three dozen saddles\",\n        \"quantity\": 30,\n        \"price\": 12.99,\n        \"cancellation_reason\": \"canceled\"\n      }\n    ],\n    \"delivery_date\": \"August 11, 2027\",\n    \"items\": [\n      {\n        \"item\": \"one dozen candles\",\n        \"quantity\": 45,\n        \"price\": 8.99,\n        \"cancellation_reason\": \"cancelled\"\n      },\n      {\n        \"item\": \"three dozen saddles\",\n        \"quantity\": 30,\n        \"price\": 12.99,\n        \"cancellation_reason\": \"canceled\"\n      }\n    ],\n    \"delivery_date\": \"August 11, 2027\",\n    \"items\": [\n      {\n        \"item\": \"one dozen candles\",\n        \"quantity\": 45,\n        \"price\": 8.99,\n        \"cancellation_reason\": \"cancelled\"\n      },\n      {\n        \"item\": \"three dozen saddles\",\n        \"quantity\": 30,\n        \"price\": 12.99,\n        \"cancellation_reason\": \"canceled\"\n      }\n    ],\n    \"delivery_date\": \"August 11, 2027\",\n    \"items\": [\n      {\n        \"item\": \"one dozen candles\",\n        \"quantity\": 45,\n        \"price\": 8.99,\n        \"cancellation_reason\": \"cancelled\"\n      },\n      {\n        \"item\": \"three dozen saddles\",\n        \"quantity\": 30,\n        \"price\": 12.99,\n        \"cancellation_reason\": \"canceled\"\n      }\n    ],\n    \"delivery_date\": \"August 11, 2027\",\n    \"items\": [\n      {\n        \"item\": \"one dozen candles\",\n        \"quantity\": 45,\n        \"price\": 8.99,\n        \"cancellation_reason\": \"cancelled\"\n      },\n      {\n        \"item\": \"three dozen saddles\",\n        \"quantity\": 30,\n        \"price\": 12.99,\n        \"cancellation_reason\": \"canceled\"\n      }\n    ],\n    \"delivery_date\": \"August 11, 2027\",\n    \"items\": [\n      {\n        \"item\": \"one dozen candles\",\n        \"quantity\": 45,\n        \"price\": 8.99,\n        \"cancellation_reason\": \"cancelled\"\n      },\n      {\n        \"item\": \"three dozen saddles\",\n        \"quantity\": 30,\n        \"price\": 12.99,\n        \"cancellation_reason\": \"canceled\"\n      }\n    ],\n    \"delivery_date\": \"August 11, 2027\",\n    \"items\": [\n      {\n        \"item\": \"one dozen candles\",\n        \"quantity\": 45,\n        \"price\": 8.99,\n        \"cancellation_reason\": \"cancelled\"\n      },\n      {\n        \"item\": \"three dozen saddles\",\n        \"quantity\": 30,\n        \"price\": 12.99,\n        \"cancellation_reason\": \"canceled\"\n      }\n    ],\n    \"delivery_date\": \"August 11, 2027\",\n    \"items\": [\n      {\n        \"item\": \"one dozen candles\",\n        \"quantity\": 45,\n        \"price\": 8.99,\n        \"cancellation_reason\": \"cancelled\"\n      },\n      {\n        \"item\": \"three dozen saddles\",\n        \"quantity\": 30,\n        \"price\": 12.99,\n        \"cancellation_reason\": \"canceled\"\n      }\n    ],\n    \"delivery_date\": \"August 11, 2027\",\n    \"items\": [\n      {\n        \"item\": \"one dozen candles\",\n        \"quantity\": 45,\n        \"price\": 8.99,\n        \"cancellation_reason\": \"cancelled\"\n      },\n      {\n        \"item\": \"three dozen saddles\",\n        \"quantity\": 30,\n        \"price\": 12.99,\n        \"cancellation_reason\": \"canceled\"\n      }\n    ],\n    \"delivery_date\": \"August 11, 2027\",\n    \"items\": [\n      {\n        \"item\": \"one dozen candles\",\n        \"quantity\": 45,\n        \"price\": 8.99,\n        \"cancellation_reason\": \"cancelled\"\n      },\n      {\n        \"item\": \"three dozen saddles\",\n        \"quantity\": 30,\n        \"price\": 12.99,\n        \"cancellation_reason\": \"canceled\"\n      }\n    ],\n    \"delivery_date\": \"August 11, 2027\",\n    \"items\": [\n      {\n        \"item\": \"one dozen candles\",\n        \"quantity\": 45,\n        \"price\": 8.99,\n        \"cancellation_reason\": \"cancelled\"\n      },\n      {\n        \"item\": \"three dozen saddles\",\n        \"quantity\": 30,\n        \"price\": 12.99,\n        \"cancellation_reason\": \"canceled\"\n      }\n    ],\n    \"delivery_date\": \"August 11, 2027\",\n    \"items\": [\n      {\n        \"item\": \"one dozen candles\",\n        \"quantity\": 45,\n        \"price\": 8.99,\n        \"cancellation_reason\": \"cancelled\"\n      },\n      {\n        \"item\": \"three dozen saddles\",\n        \"quantity\": 30,\n        \"price\": 12.99,\n        \"cancellation_reason\": \"canceled\"\n      }\n    ],\n    \"delivery_date\": \"August 11, 2027\",\n    \"items\": [\n      {\n        \"item\": \"one dozen candles\",\n        \"quantity\": 45,\n        \"price\": 8.99,\n        \"cancellation_reason\": \"cancelled\"\n      },\n      {\n        \"item\": \"three dozen saddles\",\n        \"quantity\": 30,\n        \"price\": 12.99,\n        \"cancellation_reason\": \"canceled\"\n      }\n    ],\n    \"delivery_date\": \"August 11, 2027\",\n    \"items\": [\n      {\n        \"item\": \"one dozen candles\",\n        \"quantity\": 45,\n        \"price\": 8.99,\n        \"cancellation_reason\": \"cancelled\"\n      },\n      {\n        \"item\": \"three dozen saddles\",\n        \"quantity\": 30,\n        \"price\": 12.99,\n        \"cancellation_reason\": \"canceled\"\n      }\n    ],\n    \"delivery_date\": \"August 11, 2027\",\n    \"items\": [\n      {\n        \"item\": \"one dozen candles\",\n        \"quantity\": 45,\n        \"price\": 8.99,\n        \"cancellation_reason\": \"cancelled\"\n      },\n      {\n        \"item\": \"three dozen saddles\",\n        \"quantity\": 30,\n        \"price\": 12.99,\n        \"cancellation_reason\": \"canceled\"\n      }\n    ],\n    \"delivery_date\": \"August 11, 2027\",\n    \"items\": [\n      {\n        \"item\": \"one dozen candles\",\n        \"quantity\": 45,\n        \"price\": 8.99,\n        \"cancellation_reason\": \"cancelled\"\n      },\n      {\n        \"item\": \"three dozen saddles\",\n        \"quantity\": 30,\n        \"price\": 12.99,\n        \"cancellation_reason\": \"canceled\"\n      }\n    ],\n    \"delivery_date\": \"August 11, 2027\",\n    \"items\": [\n      {\n        \"item\": \"one dozen candles\",\n        \"quantity\": 45,\n        \"price\": 8.99,\n        \"cancellation_reason\": \"cancelled\"\n      },\n      {\n        \"item\": \"three dozen saddles\",\n        \"quantity\": 30,\n       ",
+          "ttftMs": 25,
+          "completionTokens": 2048,
+          "tokensPerSec": 256.1,
+          "finishReason": "length",
+          "truncated": true,
+          "extracted": "{\"item\":\"two dozen candles\",\"quantity\":24,\"price\":5.99,\"cancellation_reason\":\"cancelled\"}",
+          "extraction": "object",
+          "constraintsMet": 0,
+          "constraintsTotal": 9,
+          "constraintsEarned": 0,
+          "constraintsEarnable": 9,
+          "streamMarks": [
+            [
+              161,
+              32
+            ],
+            [
+              300,
+              64
+            ],
+            [
+              432,
+              96
+            ],
+            [
+              559,
+              128
+            ],
+            [
+              679,
+              160
+            ],
+            [
+              797,
+              192
+            ],
+            [
+              915,
+              224
+            ],
+            [
+              1035,
+              256
+            ],
+            [
+              1159,
+              288
+            ],
+            [
+              1276,
+              320
+            ],
+            [
+              1390,
+              352
+            ],
+            [
+              1503,
+              384
+            ],
+            [
+              1616,
+              416
+            ],
+            [
+              1732,
+              448
+            ],
+            [
+              1846,
+              480
+            ],
+            [
+              2070,
+              512
+            ],
+            [
+              2234,
+              544
+            ],
+            [
+              2395,
+              576
+            ],
+            [
+              2534,
+              608
+            ],
+            [
+              2666,
+              640
+            ],
+            [
+              2790,
+              672
+            ],
+            [
+              2910,
+              704
+            ],
+            [
+              3026,
+              736
+            ],
+            [
+              3147,
+              768
+            ],
+            [
+              3263,
+              800
+            ],
+            [
+              3376,
+              832
+            ],
+            [
+              3491,
+              864
+            ],
+            [
+              3606,
+              896
+            ],
+            [
+              3721,
+              928
+            ],
+            [
+              3840,
+              960
+            ],
+            [
+              3960,
+              992
+            ],
+            [
+              4086,
+              1024
+            ],
+            [
+              4209,
+              1056
+            ],
+            [
+              4329,
+              1088
+            ],
+            [
+              4453,
+              1120
+            ],
+            [
+              4575,
+              1152
+            ],
+            [
+              4698,
+              1184
+            ],
+            [
+              4819,
+              1216
+            ],
+            [
+              4939,
+              1248
+            ],
+            [
+              5059,
+              1280
+            ],
+            [
+              5178,
+              1312
+            ],
+            [
+              5293,
+              1344
+            ],
+            [
+              5407,
+              1376
+            ],
+            [
+              5522,
+              1408
+            ],
+            [
+              5637,
+              1440
+            ],
+            [
+              5759,
+              1472
+            ],
+            [
+              5881,
+              1504
+            ],
+            [
+              6000,
+              1536
+            ],
+            [
+              6120,
+              1568
+            ],
+            [
+              6240,
+              1600
+            ],
+            [
+              6361,
+              1632
+            ],
+            [
+              6481,
+              1664
+            ],
+            [
+              6601,
+              1696
+            ],
+            [
+              6724,
+              1728
+            ],
+            [
+              6844,
+              1760
+            ],
+            [
+              7006,
+              1792
+            ],
+            [
+              7133,
+              1824
+            ],
+            [
+              7255,
+              1856
+            ],
+            [
+              7390,
+              1888
+            ],
+            [
+              7514,
+              1920
+            ],
+            [
+              7642,
+              1952
+            ],
+            [
+              7766,
+              1984
+            ],
+            [
+              7890,
+              2016
+            ],
+            [
+              8017,
+              2048
+            ]
+          ],
+          "fieldsWrong": [
+            "customer.name",
+            "customer.town",
+            "delivery_date",
+            "items[0].item",
+            "items[0].quantity",
+            "items[1].item",
+            "items[1].quantity",
+            "items[2].item",
+            "items[2].quantity",
+            "+item",
+            "+quantity",
+            "+price",
+            "+cancellation_reason"
+          ],
+          "promptTokens": 287
+        }
+      ],
+      "runtime": {
+        "modelId": "smollm2-135m-instruct",
+        "format": "gguf",
+        "quantization": "Q8_0",
+        "arch": "llama"
+      },
+      "pedigree": null
+    }
+  ],
+  "verificationProof": {
+    "seedHash": "c1dca81217070c644075d9b8f2faa37b8a5eed696d6d238fbf79dfc2bb6fdfbe",
+    "commitmentHash": null,
+    "revealedSeed": "pony_json_20261202",
+    "revealedSalt": null,
+    "manifestHash": "4913cab29facd4b39ad96b62dd4e40cb040322d0224f983be882cbf8344410fe",
+    "manifest": {
+      "scheme": "hr-manifest-v1",
+      "trackType": "json",
+      "raceClass": "pony",
+      "provider": "lmstudio",
+      "endpoint": "http://Mac-mini.local:1234",
+      "grade": "standard",
+      "generatorVersion": 3,
+      "levels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "scaleVersion": 12,
+      "distance": "mile",
+      "fences": 12,
+      "raceConditions": {
+        "scoringVersion": 3,
+        "order": [
+          "clears",
+          "partial",
+          "tokens",
+          "seconds"
+        ],
+        "faultsPerKnock": 4,
+        "partial": "each clear counts 1; a knocked fence counts constraintsEarned/constraintsEarnable (rules a blank reply would fail) or testsPassed/testsTotal",
+        "tokensBasis": "completion tokens over every fence; a failed call or a missing count is charged the token cap",
+        "unraced": "a horse with no judged fences places behind every horse that ran",
+        "voidRule": "no horse clears a fence or earns partial credit: the race is void",
+        "formAffectsTime": false
+      },
+      "inference": {
+        "temperature": 0,
+        "maxTokens": 2048,
+        "timeoutMs": 300000
+      },
+      "codeVersion": "be0f031095669c5df19af272369c1f41fd724c5b-dirty-54dde9d3b8fd9a62",
+      "field": [
+        {
+          "horseId": "gemma3_270m",
+          "name": "Gemma 3 270M",
+          "modelId": "gemma-3-270m-it-qat",
+          "format": "gguf",
+          "quantization": "Q4_0",
+          "arch": "gemma3"
+        },
+        {
+          "horseId": "llama32_1b",
+          "name": "Llama 3.2 1B",
+          "modelId": "llama-3.2-1b-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "llama"
+        },
+        {
+          "horseId": "qwen25_05b",
+          "name": "Qwen 2.5 0.5B",
+          "modelId": "qwen2.5-0.5b-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "qwen2"
+        },
+        {
+          "horseId": "qwen3_06b",
+          "name": "Qwen 3 0.6B",
+          "modelId": "qwen3-0.6b",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "qwen3"
+        },
+        {
+          "horseId": "smollm2_135m",
+          "name": "SmolLM2 135M",
+          "modelId": "smollm2-135m-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "llama"
+        },
+        {
+          "horseId": "smollm2_360m",
+          "name": "SmolLM2 360M",
+          "modelId": "smollm2-360m-instruct",
+          "format": "gguf",
+          "quantization": "Q8_0",
+          "arch": "llama"
+        }
+      ]
+    },
+    "reproducible": false,
+    "tasks": [
+      {
+        "id": "JSON_L1_1",
+        "kind": "json",
+        "prompt": "[JSON_SCALE] Turn this order note into JSON.\n\nSchema:\n{\n  \"customer\": {\"name\": string, \"town\": string}, who placed the order and where they are,\n  \"delivery_date\": string, the date the order is to be delivered, as YYYY-MM-DD\n}\n\nNote:\nNote for the order desk, from Cosmo Crane in Hartmere. Cash on delivery is fine. The delivery date is 2026-01-16.\n\nRules:\n- Reply with exactly one JSON object and nothing else (a ```json block is fine). It must match the schema: the same field names, the given types, no other fields.",
+        "judging": {
+          "type": "json",
+          "expected": {
+            "customer": {
+              "name": "Cosmo Crane",
+              "town": "Hartmere"
+            },
+            "delivery_date": "2026-01-16"
+          }
+        },
+        "facts": {
+          "customer": {
+            "name": "Cosmo Crane",
+            "town": "Hartmere"
+          },
+          "date": "2026-01-16",
+          "courier": null,
+          "deadline": null,
+          "items": [],
+          "mentionOrder": [],
+          "amendments": [],
+          "prices": false,
+          "nullable": false,
+          "spec": {
+            "items": 0,
+            "proseDate": false,
+            "wordQuantities": false,
+            "courier": false,
+            "deadline": false,
+            "amendments": [],
+            "prices": false,
+            "totalCost": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "```json\n{\n  \"customer\": {\n    \"name\": \"Cosmo Crane\",\n    \"town\": \"Hartmere\"\n  },\n  \"delivery_date\": \"2026-01-16\"\n}\n```",
+        "simWrongAnswer": "{\"customer\":{\"name\":\"Cosmo Crane\",\"town\":\"Ashford\"},\"delivery_date\":\"2026-01-16\"}",
+        "weight": 1.2,
+        "scaleVersion": 1,
+        "level": 1,
+        "rung": "level 1"
+      },
+      {
+        "id": "JSON_L1_2",
+        "kind": "json",
+        "prompt": "[JSON_SCALE] Turn this order note into JSON.\n\nSchema:\n{\n  \"customer\": {\"name\": string, \"town\": string}, who placed the order and where they are,\n  \"delivery_date\": string, the date the order is to be delivered, as YYYY-MM-DD\n}\n\nNote:\nFinn Oakes of Langham rang this morning. Ring twice at the side gate. The delivery date is 2027-04-14.\n\nRules:\n- Reply with exactly one JSON object and nothing else (a ```json block is fine). It must match the schema: the same field names, the given types, no other fields.",
+        "judging": {
+          "type": "json",
+          "expected": {
+            "customer": {
+              "name": "Finn Oakes",
+              "town": "Langham"
+            },
+            "delivery_date": "2027-04-14"
+          }
+        },
+        "facts": {
+          "customer": {
+            "name": "Finn Oakes",
+            "town": "Langham"
+          },
+          "date": "2027-04-14",
+          "courier": null,
+          "deadline": null,
+          "items": [],
+          "mentionOrder": [],
+          "amendments": [],
+          "prices": false,
+          "nullable": false,
+          "spec": {
+            "items": 0,
+            "proseDate": false,
+            "wordQuantities": false,
+            "courier": false,
+            "deadline": false,
+            "amendments": [],
+            "prices": false,
+            "totalCost": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "```json\n{\n  \"customer\": {\n    \"name\": \"Finn Oakes\",\n    \"town\": \"Langham\"\n  },\n  \"delivery_date\": \"2027-04-14\"\n}\n```",
+        "simWrongAnswer": "{\"customer\":{\"name\":\"Finn Oakes\",\"town\":\"Ashford\"},\"delivery_date\":\"2027-04-14\"}",
+        "weight": 1.2,
+        "scaleVersion": 1,
+        "level": 1,
+        "rung": "level 1"
+      },
+      {
+        "id": "JSON_L2_1",
+        "kind": "json",
+        "prompt": "[JSON_SCALE] Turn this order note into JSON.\n\nSchema:\n{\n  \"customer\": {\"name\": string, \"town\": string}, who placed the order and where they are,\n  \"delivery_date\": string, the date the order is to be delivered, as YYYY-MM-DD\n}\n\nNote:\nMessage left by Quill Vale (Carstead): Ring twice at the side gate. The delivery date is 9 September 2026.\n\nRules:\n- Reply with exactly one JSON object and nothing else (a ```json block is fine). It must match the schema: the same field names, the given types, no other fields.\n- Dates are strings in the form YYYY-MM-DD.",
+        "judging": {
+          "type": "json",
+          "expected": {
+            "customer": {
+              "name": "Quill Vale",
+              "town": "Carstead"
+            },
+            "delivery_date": "2026-09-09"
+          }
+        },
+        "facts": {
+          "customer": {
+            "name": "Quill Vale",
+            "town": "Carstead"
+          },
+          "date": "2026-09-09",
+          "courier": null,
+          "deadline": null,
+          "items": [],
+          "mentionOrder": [],
+          "amendments": [],
+          "prices": false,
+          "nullable": false,
+          "spec": {
+            "items": 0,
+            "proseDate": true,
+            "wordQuantities": false,
+            "courier": false,
+            "deadline": false,
+            "amendments": [],
+            "prices": false,
+            "totalCost": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "```json\n{\n  \"customer\": {\n    \"name\": \"Quill Vale\",\n    \"town\": \"Carstead\"\n  },\n  \"delivery_date\": \"2026-09-09\"\n}\n```",
+        "simWrongAnswer": "{\"customer\":{\"name\":\"Quill Vale\",\"town\":\"Ashford\"},\"delivery_date\":\"2026-09-09\"}",
+        "weight": 1.2,
+        "scaleVersion": 1,
+        "level": 2,
+        "rung": "level 2"
+      },
+      {
+        "id": "JSON_L2_2",
+        "kind": "json",
+        "prompt": "[JSON_SCALE] Turn this order note into JSON.\n\nSchema:\n{\n  \"customer\": {\"name\": string, \"town\": string}, who placed the order and where they are,\n  \"delivery_date\": string, the date the order is to be delivered, as YYYY-MM-DD\n}\n\nNote:\nMessage left by Orrin Vale (Elmham): Thanks! Needed on the 3rd of January 2026. Same address as always.\n\nRules:\n- Reply with exactly one JSON object and nothing else (a ```json block is fine). It must match the schema: the same field names, the given types, no other fields.\n- Dates are strings in the form YYYY-MM-DD.",
+        "judging": {
+          "type": "json",
+          "expected": {
+            "customer": {
+              "name": "Orrin Vale",
+              "town": "Elmham"
+            },
+            "delivery_date": "2026-01-03"
+          }
+        },
+        "facts": {
+          "customer": {
+            "name": "Orrin Vale",
+            "town": "Elmham"
+          },
+          "date": "2026-01-03",
+          "courier": null,
+          "deadline": null,
+          "items": [],
+          "mentionOrder": [],
+          "amendments": [],
+          "prices": false,
+          "nullable": false,
+          "spec": {
+            "items": 0,
+            "proseDate": true,
+            "wordQuantities": false,
+            "courier": false,
+            "deadline": false,
+            "amendments": [],
+            "prices": false,
+            "totalCost": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "```json\n{\n  \"customer\": {\n    \"name\": \"Orrin Vale\",\n    \"town\": \"Elmham\"\n  },\n  \"delivery_date\": \"2026-01-03\"\n}\n```",
+        "simWrongAnswer": "{\"customer\":{\"name\":\"Orrin Vale\",\"town\":\"Ashford\"},\"delivery_date\":\"2026-01-03\"}",
+        "weight": 1.2,
+        "scaleVersion": 1,
+        "level": 2,
+        "rung": "level 2"
+      },
+      {
+        "id": "JSON_L3_1",
+        "kind": "json",
+        "prompt": "[JSON_SCALE] Turn this order note into JSON.\n\nSchema:\n{\n  \"customer\": {\"name\": string, \"town\": string}, who placed the order and where they are,\n  \"delivery_date\": string, the date the order is to be delivered, as YYYY-MM-DD,\n  \"items\": [{\"item\": string, \"quantity\": integer}], one entry per order line: the goods as the note names them, how many\n}\n\nNote:\nHi, it's Nell Whitlow from Belford. Ring twice at the side gate. Mind the dog. The delivery date is January 16th 2027. We need 47 jugs.\n\nRules:\n- Reply with exactly one JSON object and nothing else (a ```json block is fine). It must match the schema: the same field names, the given types, no other fields.\n- List the items in the order they are first mentioned, leaving out any line that is cancelled.\n- Dates are strings in the form YYYY-MM-DD.",
+        "judging": {
+          "type": "json",
+          "expected": {
+            "customer": {
+              "name": "Nell Whitlow",
+              "town": "Belford"
+            },
+            "delivery_date": "2027-01-16",
+            "items": [
+              {
+                "item": "jugs",
+                "quantity": 47
+              }
+            ]
+          }
+        },
+        "facts": {
+          "customer": {
+            "name": "Nell Whitlow",
+            "town": "Belford"
+          },
+          "date": "2027-01-16",
+          "courier": null,
+          "deadline": null,
+          "items": [
+            {
+              "item": "jugs",
+              "quantity": 47,
+              "unitPrice": 19
+            }
+          ],
+          "mentionOrder": [
+            0
+          ],
+          "amendments": [],
+          "prices": false,
+          "nullable": false,
+          "spec": {
+            "items": 1,
+            "proseDate": true,
+            "wordQuantities": false,
+            "courier": false,
+            "deadline": false,
+            "amendments": [],
+            "prices": false,
+            "totalCost": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "```json\n{\n  \"customer\": {\n    \"name\": \"Nell Whitlow\",\n    \"town\": \"Belford\"\n  },\n  \"delivery_date\": \"2027-01-16\",\n  \"items\": [\n    {\n      \"item\": \"jugs\",\n      \"quantity\": 47\n    }\n  ]\n}\n```",
+        "simWrongAnswer": "{\"customer\":{\"name\":\"Nell Whitlow\",\"town\":\"Belford\"},\"delivery_date\":\"2027-01-16\",\"items\":[{\"item\":\"jugs\",\"quantity\":48}]}",
+        "weight": 1.2,
+        "scaleVersion": 1,
+        "level": 3,
+        "rung": "level 3"
+      },
+      {
+        "id": "JSON_L3_2",
+        "kind": "json",
+        "prompt": "[JSON_SCALE] Turn this order note into JSON.\n\nSchema:\n{\n  \"customer\": {\"name\": string, \"town\": string}, who placed the order and where they are,\n  \"delivery_date\": string, the date the order is to be delivered, as YYYY-MM-DD,\n  \"items\": [{\"item\": string, \"quantity\": integer}], one entry per order line: the goods as the note names them, how many\n}\n\nNote:\nHi, it's Marlow Tanner from Langmore. Thanks! Also 8 lanterns. Needed on 16 September 2026. Same address as always.\n\nRules:\n- Reply with exactly one JSON object and nothing else (a ```json block is fine). It must match the schema: the same field names, the given types, no other fields.\n- List the items in the order they are first mentioned, leaving out any line that is cancelled.\n- Dates are strings in the form YYYY-MM-DD.",
+        "judging": {
+          "type": "json",
+          "expected": {
+            "customer": {
+              "name": "Marlow Tanner",
+              "town": "Langmore"
+            },
+            "delivery_date": "2026-09-16",
+            "items": [
+              {
+                "item": "lanterns",
+                "quantity": 8
+              }
+            ]
+          }
+        },
+        "facts": {
+          "customer": {
+            "name": "Marlow Tanner",
+            "town": "Langmore"
+          },
+          "date": "2026-09-16",
+          "courier": null,
+          "deadline": null,
+          "items": [
+            {
+              "item": "lanterns",
+              "quantity": 8,
+              "unitPrice": 19
+            }
+          ],
+          "mentionOrder": [
+            0
+          ],
+          "amendments": [],
+          "prices": false,
+          "nullable": false,
+          "spec": {
+            "items": 1,
+            "proseDate": true,
+            "wordQuantities": false,
+            "courier": false,
+            "deadline": false,
+            "amendments": [],
+            "prices": false,
+            "totalCost": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "```json\n{\n  \"customer\": {\n    \"name\": \"Marlow Tanner\",\n    \"town\": \"Langmore\"\n  },\n  \"delivery_date\": \"2026-09-16\",\n  \"items\": [\n    {\n      \"item\": \"lanterns\",\n      \"quantity\": 8\n    }\n  ]\n}\n```",
+        "simWrongAnswer": "{\"customer\":{\"name\":\"Marlow Tanner\",\"town\":\"Langmore\"},\"delivery_date\":\"2026-09-16\",\"items\":[{\"item\":\"lanterns\",\"quantity\":9}]}",
+        "weight": 1.2,
+        "scaleVersion": 1,
+        "level": 3,
+        "rung": "level 3"
+      },
+      {
+        "id": "JSON_L4_1",
+        "kind": "json",
+        "prompt": "[JSON_SCALE] Turn this order note into JSON.\n\nSchema:\n{\n  \"customer\": {\"name\": string, \"town\": string}, who placed the order and where they are,\n  \"delivery_date\": string, the date the order is to be delivered, as YYYY-MM-DD,\n  \"items\": [{\"item\": string, \"quantity\": integer}], one entry per order line: the goods as the note names them, how many\n}\n\nNote:\nNell Pell of Elmby rang this morning. Needed on September 20th 2026. Ring twice at the side gate. Add four bridles.\n\nRules:\n- Reply with exactly one JSON object and nothing else (a ```json block is fine). It must match the schema: the same field names, the given types, no other fields.\n- List the items in the order they are first mentioned, leaving out any line that is cancelled.\n- Quantities are integers: \"two dozen\" is 24.\n- Dates are strings in the form YYYY-MM-DD.",
+        "judging": {
+          "type": "json",
+          "expected": {
+            "customer": {
+              "name": "Nell Pell",
+              "town": "Elmby"
+            },
+            "delivery_date": "2026-09-20",
+            "items": [
+              {
+                "item": "bridles",
+                "quantity": 4
+              }
+            ]
+          }
+        },
+        "facts": {
+          "customer": {
+            "name": "Nell Pell",
+            "town": "Elmby"
+          },
+          "date": "2026-09-20",
+          "courier": null,
+          "deadline": null,
+          "items": [
+            {
+              "item": "bridles",
+              "quantity": 4,
+              "unitPrice": 23
+            }
+          ],
+          "mentionOrder": [
+            0
+          ],
+          "amendments": [],
+          "prices": false,
+          "nullable": false,
+          "spec": {
+            "items": 1,
+            "proseDate": true,
+            "wordQuantities": true,
+            "courier": false,
+            "deadline": false,
+            "amendments": [],
+            "prices": false,
+            "totalCost": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "```json\n{\n  \"customer\": {\n    \"name\": \"Nell Pell\",\n    \"town\": \"Elmby\"\n  },\n  \"delivery_date\": \"2026-09-20\",\n  \"items\": [\n    {\n      \"item\": \"bridles\",\n      \"quantity\": 4\n    }\n  ]\n}\n```",
+        "simWrongAnswer": "{\"customer\":{\"name\":\"Nell Pell\",\"town\":\"Elmby\"},\"delivery_date\":\"2026-09-20\",\"items\":[{\"item\":\"bridles\",\"quantity\":5}]}",
+        "weight": 1.2,
+        "scaleVersion": 1,
+        "level": 4,
+        "rung": "level 4"
+      },
+      {
+        "id": "JSON_L4_2",
+        "kind": "json",
+        "prompt": "[JSON_SCALE] Turn this order note into JSON.\n\nSchema:\n{\n  \"customer\": {\"name\": string, \"town\": string}, who placed the order and where they are,\n  \"delivery_date\": string, the date the order is to be delivered, as YYYY-MM-DD,\n  \"items\": [{\"item\": string, \"quantity\": integer}], one entry per order line: the goods as the note names them, how many\n}\n\nNote:\nHi, it's Rhea Harrow from Langstead. Same address as always. Also six blankets. Needed on 19 March 2026. Thanks!\n\nRules:\n- Reply with exactly one JSON object and nothing else (a ```json block is fine). It must match the schema: the same field names, the given types, no other fields.\n- List the items in the order they are first mentioned, leaving out any line that is cancelled.\n- Quantities are integers: \"two dozen\" is 24.\n- Dates are strings in the form YYYY-MM-DD.",
+        "judging": {
+          "type": "json",
+          "expected": {
+            "customer": {
+              "name": "Rhea Harrow",
+              "town": "Langstead"
+            },
+            "delivery_date": "2026-03-19",
+            "items": [
+              {
+                "item": "blankets",
+                "quantity": 6
+              }
+            ]
+          }
+        },
+        "facts": {
+          "customer": {
+            "name": "Rhea Harrow",
+            "town": "Langstead"
+          },
+          "date": "2026-03-19",
+          "courier": null,
+          "deadline": null,
+          "items": [
+            {
+              "item": "blankets",
+              "quantity": 6,
+              "unitPrice": 30
+            }
+          ],
+          "mentionOrder": [
+            0
+          ],
+          "amendments": [],
+          "prices": false,
+          "nullable": false,
+          "spec": {
+            "items": 1,
+            "proseDate": true,
+            "wordQuantities": true,
+            "courier": false,
+            "deadline": false,
+            "amendments": [],
+            "prices": false,
+            "totalCost": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "```json\n{\n  \"customer\": {\n    \"name\": \"Rhea Harrow\",\n    \"town\": \"Langstead\"\n  },\n  \"delivery_date\": \"2026-03-19\",\n  \"items\": [\n    {\n      \"item\": \"blankets\",\n      \"quantity\": 6\n    }\n  ]\n}\n```",
+        "simWrongAnswer": "{\"customer\":{\"name\":\"Rhea Harrow\",\"town\":\"Langstead\"},\"delivery_date\":\"2026-03-19\",\"items\":[{\"item\":\"blankets\",\"quantity\":7}]}",
+        "weight": 1.2,
+        "scaleVersion": 1,
+        "level": 4,
+        "rung": "level 4"
+      },
+      {
+        "id": "JSON_L5_1",
+        "kind": "json",
+        "prompt": "[JSON_SCALE] Turn this order note into JSON.\n\nSchema:\n{\n  \"customer\": {\"name\": string, \"town\": string}, who placed the order and where they are,\n  \"delivery_date\": string, the date the order is to be delivered, as YYYY-MM-DD,\n  \"items\": [{\"item\": string, \"quantity\": integer}], one entry per order line: the goods as the note names them, how many\n}\n\nNote:\nHi, it's Leif Harrow from Glenmore. Mind the dog. Cash on delivery is fine. Put down four dozen hinges. The delivery date is June 14, 2026. Add three nails.\n\nRules:\n- Reply with exactly one JSON object and nothing else (a ```json block is fine). It must match the schema: the same field names, the given types, no other fields.\n- List the items in the order they are first mentioned, leaving out any line that is cancelled.\n- Quantities are integers: \"two dozen\" is 24.\n- Dates are strings in the form YYYY-MM-DD.",
+        "judging": {
+          "type": "json",
+          "expected": {
+            "customer": {
+              "name": "Leif Harrow",
+              "town": "Glenmore"
+            },
+            "delivery_date": "2026-06-14",
+            "items": [
+              {
+                "item": "hinges",
+                "quantity": 48
+              },
+              {
+                "item": "nails",
+                "quantity": 3
+              }
+            ]
+          }
+        },
+        "facts": {
+          "customer": {
+            "name": "Leif Harrow",
+            "town": "Glenmore"
+          },
+          "date": "2026-06-14",
+          "courier": null,
+          "deadline": null,
+          "items": [
+            {
+              "item": "nails",
+              "quantity": 3,
+              "unitPrice": 11
+            },
+            {
+              "item": "hinges",
+              "quantity": 48,
+              "unitPrice": 29
+            }
+          ],
+          "mentionOrder": [
+            1,
+            0
+          ],
+          "amendments": [],
+          "prices": false,
+          "nullable": false,
+          "spec": {
+            "items": 2,
+            "proseDate": true,
+            "wordQuantities": true,
+            "courier": false,
+            "deadline": false,
+            "amendments": [],
+            "prices": false,
+            "totalCost": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "```json\n{\n  \"customer\": {\n    \"name\": \"Leif Harrow\",\n    \"town\": \"Glenmore\"\n  },\n  \"delivery_date\": \"2026-06-14\",\n  \"items\": [\n    {\n      \"item\": \"hinges\",\n      \"quantity\": 48\n    },\n    {\n      \"item\": \"nails\",\n      \"quantity\": 3\n    }\n  ]\n}\n```",
+        "simWrongAnswer": "{\"customer\":{\"name\":\"Leif Harrow\",\"town\":\"Glenmore\"},\"delivery_date\":\"2026-06-14\",\"items\":[{\"item\":\"hinges\",\"quantity\":49},{\"item\":\"nails\",\"quantity\":3}]}",
+        "weight": 1.2,
+        "scaleVersion": 1,
+        "level": 5,
+        "rung": "level 5"
+      },
+      {
+        "id": "JSON_L5_2",
+        "kind": "json",
+        "prompt": "[JSON_SCALE] Turn this order note into JSON.\n\nSchema:\n{\n  \"customer\": {\"name\": string, \"town\": string}, who placed the order and where they are,\n  \"delivery_date\": string, the date the order is to be delivered, as YYYY-MM-DD,\n  \"items\": [{\"item\": string, \"quantity\": integer}], one entry per order line: the goods as the note names them, how many\n}\n\nNote:\nNote for the order desk, from Imogen Winter in Kingswick. Ring twice at the side gate. Put down 5 sacks. Same address as always. Needed on December 10, 2026. Add 36 candles.\n\nRules:\n- Reply with exactly one JSON object and nothing else (a ```json block is fine). It must match the schema: the same field names, the given types, no other fields.\n- List the items in the order they are first mentioned, leaving out any line that is cancelled.\n- Quantities are integers: \"two dozen\" is 24.\n- Dates are strings in the form YYYY-MM-DD.",
+        "judging": {
+          "type": "json",
+          "expected": {
+            "customer": {
+              "name": "Imogen Winter",
+              "town": "Kingswick"
+            },
+            "delivery_date": "2026-12-10",
+            "items": [
+              {
+                "item": "sacks",
+                "quantity": 5
+              },
+              {
+                "item": "candles",
+                "quantity": 36
+              }
+            ]
+          }
+        },
+        "facts": {
+          "customer": {
+            "name": "Imogen Winter",
+            "town": "Kingswick"
+          },
+          "date": "2026-12-10",
+          "courier": null,
+          "deadline": null,
+          "items": [
+            {
+              "item": "candles",
+              "quantity": 36,
+              "unitPrice": 16
+            },
+            {
+              "item": "sacks",
+              "quantity": 5,
+              "unitPrice": 4
+            }
+          ],
+          "mentionOrder": [
+            1,
+            0
+          ],
+          "amendments": [],
+          "prices": false,
+          "nullable": false,
+          "spec": {
+            "items": 2,
+            "proseDate": true,
+            "wordQuantities": true,
+            "courier": false,
+            "deadline": false,
+            "amendments": [],
+            "prices": false,
+            "totalCost": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "```json\n{\n  \"customer\": {\n    \"name\": \"Imogen Winter\",\n    \"town\": \"Kingswick\"\n  },\n  \"delivery_date\": \"2026-12-10\",\n  \"items\": [\n    {\n      \"item\": \"sacks\",\n      \"quantity\": 5\n    },\n    {\n      \"item\": \"candles\",\n      \"quantity\": 36\n    }\n  ]\n}\n```",
+        "simWrongAnswer": "{\"customer\":{\"name\":\"Imogen Winter\",\"town\":\"Kingswick\"},\"delivery_date\":\"2026-12-10\",\"items\":[{\"item\":\"sacks\",\"quantity\":6},{\"item\":\"candles\",\"quantity\":36}]}",
+        "weight": 1.2,
+        "scaleVersion": 1,
+        "level": 5,
+        "rung": "level 5"
+      },
+      {
+        "id": "JSON_L6_1",
+        "kind": "json",
+        "prompt": "[JSON_SCALE] Turn this order note into JSON.\n\nSchema:\n{\n  \"customer\": {\"name\": string, \"town\": string}, who placed the order and where they are,\n  \"delivery_date\": string, the date the order is to be delivered, as YYYY-MM-DD,\n  \"items\": [{\"item\": string, \"quantity\": integer}], one entry per order line: the goods as the note names them, how many\n}\n\nNote:\nNote for the order desk, from Ezra Winter in Fenton. Add ten lamps. Ring twice at the side gate. We need two ropes. Add 8 ladders. The delivery date is July 4th 2026.\n\nRules:\n- Reply with exactly one JSON object and nothing else (a ```json block is fine). It must match the schema: the same field names, the given types, no other fields.\n- List the items in the order they are first mentioned, leaving out any line that is cancelled.\n- Quantities are integers: \"two dozen\" is 24.\n- Dates are strings in the form YYYY-MM-DD.",
+        "judging": {
+          "type": "json",
+          "expected": {
+            "customer": {
+              "name": "Ezra Winter",
+              "town": "Fenton"
+            },
+            "delivery_date": "2026-07-04",
+            "items": [
+              {
+                "item": "lamps",
+                "quantity": 10
+              },
+              {
+                "item": "ropes",
+                "quantity": 2
+              },
+              {
+                "item": "ladders",
+                "quantity": 8
+              }
+            ]
+          }
+        },
+        "facts": {
+          "customer": {
+            "name": "Ezra Winter",
+            "town": "Fenton"
+          },
+          "date": "2026-07-04",
+          "courier": null,
+          "deadline": null,
+          "items": [
+            {
+              "item": "lamps",
+              "quantity": 10,
+              "unitPrice": 25
+            },
+            {
+              "item": "ladders",
+              "quantity": 8,
+              "unitPrice": 29
+            },
+            {
+              "item": "ropes",
+              "quantity": 2,
+              "unitPrice": 13
+            }
+          ],
+          "mentionOrder": [
+            0,
+            2,
+            1
+          ],
+          "amendments": [],
+          "prices": false,
+          "nullable": false,
+          "spec": {
+            "items": 3,
+            "proseDate": true,
+            "wordQuantities": true,
+            "courier": false,
+            "deadline": false,
+            "amendments": [],
+            "prices": false,
+            "totalCost": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "```json\n{\n  \"customer\": {\n    \"name\": \"Ezra Winter\",\n    \"town\": \"Fenton\"\n  },\n  \"delivery_date\": \"2026-07-04\",\n  \"items\": [\n    {\n      \"item\": \"lamps\",\n      \"quantity\": 10\n    },\n    {\n      \"item\": \"ropes\",\n      \"quantity\": 2\n    },\n    {\n      \"item\": \"ladders\",\n      \"quantity\": 8\n    }\n  ]\n}\n```",
+        "simWrongAnswer": "{\"customer\":{\"name\":\"Ezra Winter\",\"town\":\"Fenton\"},\"delivery_date\":\"2026-07-04\",\"items\":[{\"item\":\"lamps\",\"quantity\":11},{\"item\":\"ropes\",\"quantity\":2},{\"item\":\"ladders\",\"quantity\":8}]}",
+        "weight": 1.2,
+        "scaleVersion": 1,
+        "level": 6,
+        "rung": "level 6"
+      },
+      {
+        "id": "JSON_L6_2",
+        "kind": "json",
+        "prompt": "[JSON_SCALE] Turn this order note into JSON.\n\nSchema:\n{\n  \"customer\": {\"name\": string, \"town\": string}, who placed the order and where they are,\n  \"delivery_date\": string, the date the order is to be delivered, as YYYY-MM-DD,\n  \"items\": [{\"item\": string, \"quantity\": integer}], one entry per order line: the goods as the note names them, how many\n}\n\nNote:\nTamsin Oakes of Thornby rang this morning. Also 18 lamps. Thanks! Needed on August 11, 2027. We need three dozen candles. Cash on delivery is fine. Add 10 saddles.\n\nRules:\n- Reply with exactly one JSON object and nothing else (a ```json block is fine). It must match the schema: the same field names, the given types, no other fields.\n- List the items in the order they are first mentioned, leaving out any line that is cancelled.\n- Quantities are integers: \"two dozen\" is 24.\n- Dates are strings in the form YYYY-MM-DD.",
+        "judging": {
+          "type": "json",
+          "expected": {
+            "customer": {
+              "name": "Tamsin Oakes",
+              "town": "Thornby"
+            },
+            "delivery_date": "2027-08-11",
+            "items": [
+              {
+                "item": "lamps",
+                "quantity": 18
+              },
+              {
+                "item": "candles",
+                "quantity": 36
+              },
+              {
+                "item": "saddles",
+                "quantity": 10
+              }
+            ]
+          }
+        },
+        "facts": {
+          "customer": {
+            "name": "Tamsin Oakes",
+            "town": "Thornby"
+          },
+          "date": "2027-08-11",
+          "courier": null,
+          "deadline": null,
+          "items": [
+            {
+              "item": "saddles",
+              "quantity": 10,
+              "unitPrice": 23
+            },
+            {
+              "item": "lamps",
+              "quantity": 18,
+              "unitPrice": 22
+            },
+            {
+              "item": "candles",
+              "quantity": 36,
+              "unitPrice": 26
+            }
+          ],
+          "mentionOrder": [
+            1,
+            2,
+            0
+          ],
+          "amendments": [],
+          "prices": false,
+          "nullable": false,
+          "spec": {
+            "items": 3,
+            "proseDate": true,
+            "wordQuantities": true,
+            "courier": false,
+            "deadline": false,
+            "amendments": [],
+            "prices": false,
+            "totalCost": false,
+            "distractors": 0
+          }
+        },
+        "simAnswer": "```json\n{\n  \"customer\": {\n    \"name\": \"Tamsin Oakes\",\n    \"town\": \"Thornby\"\n  },\n  \"delivery_date\": \"2027-08-11\",\n  \"items\": [\n    {\n      \"item\": \"lamps\",\n      \"quantity\": 18\n    },\n    {\n      \"item\": \"candles\",\n      \"quantity\": 36\n    },\n    {\n      \"item\": \"saddles\",\n      \"quantity\": 10\n    }\n  ]\n}\n```",
+        "simWrongAnswer": "{\"customer\":{\"name\":\"Tamsin Oakes\",\"town\":\"Thornby\"},\"delivery_date\":\"2027-08-11\",\"items\":[{\"item\":\"lamps\",\"quantity\":19},{\"item\":\"candles\",\"quantity\":36},{\"item\":\"saddles\",\"quantity\":10}]}",
+        "weight": 1.2,
+        "scaleVersion": 1,
+        "level": 6,
+        "rung": "level 6"
+      }
+    ]
+  }
+}
